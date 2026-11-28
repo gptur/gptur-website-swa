@@ -1,0 +1,62 @@
+{
+  "query": "Villa Amalie & Villa Curiel Willemstad",
+  "name": "Villa Amalie",
+  "address": "21 Scharlooweg, Willemstad, Curaçao",
+  "city": "Willemstad",
+  "country": "Curaçao",
+  "location": {
+    "latitude": 12.1068199,
+    "longitude": -68.9278757
+  },
+  "rating": 4.7,
+  "ratingCount": 166,
+  "website": "https://www.villacurielresort.com/villa-amalie/",
+  "phone": "+599 9 683 9564",
+  "googleMaps": "https://maps.google.com/?cid=2060646799723674912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJZ6F8mtWDhI4RID0TuVjjmBw",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/villa-amalie/1.jpg",
+      "width": 1070,
+      "height": 734,
+      "credit": "Villa Amalie",
+      "creditUri": "https://maps.google.com/maps/contrib/100133062507943690995"
+    },
+    {
+      "file": "/hoteis/villa-amalie/2.jpg",
+      "width": 4582,
+      "height": 3055,
+      "credit": "Villa Amalie",
+      "creditUri": "https://maps.google.com/maps/contrib/100133062507943690995"
+    },
+    {
+      "file": "/hoteis/villa-amalie/3.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Pedro Leonardo Linares",
+      "creditUri": "https://maps.google.com/maps/contrib/104437581977205109985"
+    },
+    {
+      "file": "/hoteis/villa-amalie/4.jpg",
+      "width": 3872,
+      "height": 2581,
+      "credit": "Villa Amalie",
+      "creditUri": "https://maps.google.com/maps/contrib/100133062507943690995"
+    },
+    {
+      "file": "/hoteis/villa-amalie/5.jpg",
+      "width": 4582,
+      "height": 3055,
+      "credit": "Villa Amalie",
+      "creditUri": "https://maps.google.com/maps/contrib/100133062507943690995"
+    },
+    {
+      "file": "/hoteis/villa-amalie/6.jpg",
+      "width": 3055,
+      "height": 4582,
+      "credit": "Villa Amalie",
+      "creditUri": "https://maps.google.com/maps/contrib/100133062507943690995"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "query": "Komune Living Kuala Lumpur",
+  "name": "Komune Living Bangsar South",
+  "address": "20, Jln Kerinchi Kiri 3, Bangsar South, 59200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malásia",
+  "city": "Kuala Lumpur",
+  "country": "Malásia",
+  "location": {
+    "latitude": 3.1141156,
+    "longitude": 101.6652673
+  },
+  "rating": 4,
+  "ratingCount": 2410,
+  "website": "http://komuneliving.com/",
+  "phone": "+60 3-2742 5788",
+  "summary": "Simple rooms & suites in a contemporary hotel featuring a hip cafe, a rooftop infinity pool & a gym.",
+  "googleMaps": "https://maps.google.com/?cid=149701791835735211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJffEv2otJzDERq8SbjPzYEwI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/komune-living-bangsar-south/1.jpg",
+      "width": 1800,
+      "height": 1200,
+      "credit": "Komune Living",
+      "creditUri": "https://maps.google.com/maps/contrib/102976334041805142623"
+    },
+    {
+      "file": "/hoteis/komune-living-bangsar-south/2.jpg",
+      "width": 1800,
+      "height": 1200,
+      "credit": "Komune Living",
+      "creditUri": "https://maps.google.com/maps/contrib/102976334041805142623"
+    },
+    {
+      "file": "/hoteis/komune-living-bangsar-south/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Seddi",
+      "creditUri": "https://maps.google.com/maps/contrib/112873874381126512954"
+    },
+    {
+      "file": "/hoteis/komune-living-bangsar-south/4.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "diem my",
+      "creditUri": "https://maps.google.com/maps/contrib/110290083818657497440"
+    },
+    {
+      "file": "/hoteis/komune-living-bangsar-south/5.jpg",
+      "width": 1800,
+      "height": 1200,
+      "credit": "Komune Living",
+      "creditUri": "https://maps.google.com/maps/contrib/102976334041805142623"
+    },
+    {
+      "file": "/hoteis/komune-living-bangsar-south/6.jpg",
+      "width": 1800,
+      "height": 1200,
+      "credit": "Komune Living",
+      "creditUri": "https://maps.google.com/maps/contrib/102976334041805142623"
+    }
+  ]
+}

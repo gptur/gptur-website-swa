@@ -1,0 +1,64 @@
+{
+  "query": "Silvan Garden Cameron Highlands Cameron Highlands",
+  "name": "Silvan Garden",
+  "address": "No. 29, Jalan Persiaran Royal Lily, Taman Royal Lily, 39000 Tanah Rata, Pahang, Malásia",
+  "city": "Tanah Rata",
+  "country": "Malásia",
+  "location": {
+    "latitude": 4.4655568,
+    "longitude": 101.3727726
+  },
+  "rating": 4.7,
+  "ratingCount": 106,
+  "website": "https://silvangarden.top/",
+  "phone": "+60 10-388 6636",
+  "googleMaps": "https://maps.google.com/?cid=4840892171258131038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJzxsGCQBXyjERXnLPF8hNLkM",
+  "otherMatches": [
+    "Silvan Garden Cameron Highlands - King Room with Spa Bath — Tanah Rata, 39000 Tanah Rata, Pahang, Malásia"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/silvan-garden/1.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Sek Munn Choy",
+      "creditUri": "https://maps.google.com/maps/contrib/118367810515227648498"
+    },
+    {
+      "file": "/hoteis/silvan-garden/2.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Sek Munn Choy",
+      "creditUri": "https://maps.google.com/maps/contrib/118367810515227648498"
+    },
+    {
+      "file": "/hoteis/silvan-garden/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Václav Krutilek",
+      "creditUri": "https://maps.google.com/maps/contrib/109389729778630384411"
+    },
+    {
+      "file": "/hoteis/silvan-garden/4.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Wong Seow Hui",
+      "creditUri": "https://maps.google.com/maps/contrib/102313031439543214481"
+    },
+    {
+      "file": "/hoteis/silvan-garden/5.jpg",
+      "width": 3072,
+      "height": 4096,
+      "credit": "KM C",
+      "creditUri": "https://maps.google.com/maps/contrib/112915922250195451126"
+    },
+    {
+      "file": "/hoteis/silvan-garden/6.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Aini Nazihah Hasin Hassan",
+      "creditUri": "https://maps.google.com/maps/contrib/117469662237710857596"
+    }
+  ]
+}

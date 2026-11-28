@@ -1,0 +1,63 @@
+{
+  "query": "Jose Antonio Deluxe Lima",
+  "name": "Hotel José Antonio | Deluxe",
+  "address": "C. Bellavista 133, Miraflores 15074, Peru",
+  "city": "Miraflores",
+  "country": "Peru",
+  "location": {
+    "latitude": -12.119793999999999,
+    "longitude": -77.031852
+  },
+  "rating": 4.5,
+  "ratingCount": 2590,
+  "website": "https://www.hotelesjoseantonio.com/",
+  "phone": "+51 1 6415050",
+  "summary": "Quartos refinados em uma propriedade de luxo com piscina, restaurante, bar e academia.",
+  "googleMaps": "https://maps.google.com/?cid=6299165987268221311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJyXrFIhjIBZERf1lYTBcia1c",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-jose-antonio-deluxe/1.jpg",
+      "width": 3024,
+      "height": 3417,
+      "credit": "Sandy Ruyack",
+      "creditUri": "https://maps.google.com/maps/contrib/116996625187864840775"
+    },
+    {
+      "file": "/hoteis/hotel-jose-antonio-deluxe/2.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Francis Ducreux",
+      "creditUri": "https://maps.google.com/maps/contrib/107356079563206978328"
+    },
+    {
+      "file": "/hoteis/hotel-jose-antonio-deluxe/3.jpg",
+      "width": 1080,
+      "height": 690,
+      "credit": "Luis Agreda vargas",
+      "creditUri": "https://maps.google.com/maps/contrib/113119142767902862611"
+    },
+    {
+      "file": "/hoteis/hotel-jose-antonio-deluxe/4.jpg",
+      "width": 3766,
+      "height": 3456,
+      "credit": "Francis Ducreux",
+      "creditUri": "https://maps.google.com/maps/contrib/107356079563206978328"
+    },
+    {
+      "file": "/hoteis/hotel-jose-antonio-deluxe/5.jpg",
+      "width": 2992,
+      "height": 2992,
+      "credit": "SOLEDAD MARTINEZ GOENAGA",
+      "creditUri": "https://maps.google.com/maps/contrib/102203112575208236476"
+    },
+    {
+      "file": "/hoteis/hotel-jose-antonio-deluxe/6.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Enrique Loayza",
+      "creditUri": "https://maps.google.com/maps/contrib/115108292974796237662"
+    }
+  ]
+}

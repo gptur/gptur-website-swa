@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Classic by Venue Singapore",
+  "name": "Hotel Classic by Venue",
+  "address": "12 Joo Chiat Rd, Singapura 427353",
+  "city": "Singapore",
+  "country": "Singapura",
+  "location": {
+    "latitude": 1.3156946999999999,
+    "longitude": 103.8977558
+  },
+  "rating": 4.2,
+  "ratingCount": 801,
+  "website": "https://www.wwhotels.com/venue-hotel/hotel-classic/?utm_source=google&utm_medium=organic&utm_campaign=hotelclassicbyvenue&utm_term=gbp",
+  "phone": "+65 6881 3131",
+  "summary": "Relaxed rooms in a casual hotel offering complimentary Wi-Fi & a lobby sitting area.",
+  "googleMaps": "https://maps.google.com/?cid=11000332874830386665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJq6NC6HYZ2jER6RVRp3cIqZg",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-classic-by-venue/1.jpg",
+      "width": 2362,
+      "height": 1576,
+      "credit": "Hotel Classic by Venue",
+      "creditUri": "https://maps.google.com/maps/contrib/107778746307248402713"
+    },
+    {
+      "file": "/hoteis/hotel-classic-by-venue/2.jpg",
+      "width": 2362,
+      "height": 1575,
+      "credit": "Hotel Classic by Venue",
+      "creditUri": "https://maps.google.com/maps/contrib/107778746307248402713"
+    },
+    {
+      "file": "/hoteis/hotel-classic-by-venue/3.jpg",
+      "width": 2362,
+      "height": 1575,
+      "credit": "Hotel Classic by Venue",
+      "creditUri": "https://maps.google.com/maps/contrib/107778746307248402713"
+    },
+    {
+      "file": "/hoteis/hotel-classic-by-venue/4.jpg",
+      "width": 2362,
+      "height": 1575,
+      "credit": "Hotel Classic by Venue",
+      "creditUri": "https://maps.google.com/maps/contrib/107778746307248402713"
+    },
+    {
+      "file": "/hoteis/hotel-classic-by-venue/5.jpg",
+      "width": 2362,
+      "height": 1575,
+      "credit": "Hotel Classic by Venue",
+      "creditUri": "https://maps.google.com/maps/contrib/107778746307248402713"
+    },
+    {
+      "file": "/hoteis/hotel-classic-by-venue/6.jpg",
+      "width": 2362,
+      "height": 1575,
+      "credit": "Hotel Classic by Venue",
+      "creditUri": "https://maps.google.com/maps/contrib/107778746307248402713"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "query": "Somerset Palace Seoul Seoul",
+  "name": "Somerset Palace Seoul",
+  "address": "7 Yulgok-ro 2-gil, Jongno District, Seoul, Coreia do Sul",
+  "city": "Seoul",
+  "country": "Coreia do Sul",
+  "location": {
+    "latitude": 37.575091199999996,
+    "longitude": 126.9811574
+  },
+  "rating": 4.3,
+  "ratingCount": 1994,
+  "website": "https://www.discoverasr.com/en/somerset-serviced-residence/korea-south/somerset-palace-seoul?utm_source=google&utm_medium=maps&utm_campaign=hq-google-maps-alwayson--all-en-kr-kr-somersetpalaceseoul--gbp&--&cid=map::gg::hq:ind:::all:en:kr:kr:somersetpalaceseoul:0:gbp:0:::",
+  "phone": "+82 2-6730-8888",
+  "summary": "Casual studios in a laid-back apartment hotel offering multiple eateries, an outdoor pool & a gym.",
+  "googleMaps": "https://maps.google.com/?cid=14950709324697394241&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJsSgTA8KifDURQVy1JuuWe88",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/somerset-palace-seoul/1.jpg",
+      "width": 1680,
+      "height": 1120,
+      "credit": "Somerset Palace Seoul",
+      "creditUri": "https://maps.google.com/maps/contrib/111087555867365348161"
+    },
+    {
+      "file": "/hoteis/somerset-palace-seoul/2.jpg",
+      "width": 1000,
+      "height": 667,
+      "credit": "Somerset Palace Seoul",
+      "creditUri": "https://maps.google.com/maps/contrib/111087555867365348161"
+    },
+    {
+      "file": "/hoteis/somerset-palace-seoul/3.jpg",
+      "width": 4128,
+      "height": 3096,
+      "credit": "Viatcheslav Gavrilov",
+      "creditUri": "https://maps.google.com/maps/contrib/117100080434912409401"
+    },
+    {
+      "file": "/hoteis/somerset-palace-seoul/4.jpg",
+      "width": 1000,
+      "height": 667,
+      "credit": "Somerset Palace Seoul",
+      "creditUri": "https://maps.google.com/maps/contrib/111087555867365348161"
+    },
+    {
+      "file": "/hoteis/somerset-palace-seoul/5.jpg",
+      "width": 720,
+      "height": 482,
+      "credit": "Somerset Palace Seoul",
+      "creditUri": "https://maps.google.com/maps/contrib/111087555867365348161"
+    },
+    {
+      "file": "/hoteis/somerset-palace-seoul/6.jpg",
+      "width": 1680,
+      "height": 1120,
+      "credit": "Somerset Palace Seoul",
+      "creditUri": "https://maps.google.com/maps/contrib/111087555867365348161"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "query": "Inti Punku Machupicchu Hotel & Suites Aguas Calientes",
+  "name": "Inti Punku MachuPicchu Hotel & Suites",
+  "address": "Ca. Kori Wakanki N° 209, Aguas Calientes 08681, Peru",
+  "city": "Aguas Calientes",
+  "country": "Peru",
+  "location": {
+    "latitude": -13.155712699999999,
+    "longitude": -72.52387639999999
+  },
+  "rating": 4.1,
+  "ratingCount": 617,
+  "website": "https://www.intipunku.pe/#/home",
+  "phone": "+51 84 211388",
+  "summary": "Hotel casual com quartos e suítes aconchegantes, vista para a montanha, restaurante e café da manhã.",
+  "googleMaps": "https://maps.google.com/?cid=17089745461368475894&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ_XSU6oOabZER9lC2pvP4Ku0",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/inti-punku-machupicchu-hotel-suites/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Inti Punku MachuPicchu Hotel & Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/113995885277483622500"
+    },
+    {
+      "file": "/hoteis/inti-punku-machupicchu-hotel-suites/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Inti Punku MachuPicchu Hotel & Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/113995885277483622500"
+    },
+    {
+      "file": "/hoteis/inti-punku-machupicchu-hotel-suites/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Clinton Tran",
+      "creditUri": "https://maps.google.com/maps/contrib/113590370633616751978"
+    },
+    {
+      "file": "/hoteis/inti-punku-machupicchu-hotel-suites/4.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Inti Punku MachuPicchu Hotel & Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/113995885277483622500"
+    },
+    {
+      "file": "/hoteis/inti-punku-machupicchu-hotel-suites/5.jpg",
+      "width": 1375,
+      "height": 2242,
+      "credit": "Inti Punku MachuPicchu Hotel & Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/113995885277483622500"
+    },
+    {
+      "file": "/hoteis/inti-punku-machupicchu-hotel-suites/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Inti Punku MachuPicchu Hotel & Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/113995885277483622500"
+    }
+  ]
+}

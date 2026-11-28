@@ -1,0 +1,28 @@
+{
+  "query": "Bonito Paraiso Beach House Ilha Grande",
+  "name": "Bonito Paraíso Beach House",
+  "address": "praia do - Parque Estadual de Ilha Grande - Abraãozinho, Angra dos Reis - RJ, 23968-970, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.1344337,
+    "longitude": -44.150936099999996
+  },
+  "rating": 4.8,
+  "ratingCount": 578,
+  "website": "https://www.bonitoilhagrande.com/",
+  "phone": "+55 24 99907-0307",
+  "summary": "Quartos aconchegantes em hospedaria descontraída à beira-mar com café da manhã incluso.",
+  "googleMaps": "https://maps.google.com/?cid=3610643230545811698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJy_ZFVkJcnAAR8hhaX-OUGzI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/bonito-paraiso-beach-house/1.jpg",
+      "width": 3060,
+      "height": 2040,
+      "credit": "Pousada Bonito Paraiso Ilha Grande",
+      "creditUri": "https://maps.google.com/maps/contrib/100924957197552527636"
+    }
+  ]
+}

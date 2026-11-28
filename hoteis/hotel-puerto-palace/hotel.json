@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Puerto Palace Puerto de la Cruz",
+  "name": "Hotel Puerto Palace",
+  "address": "Calle Doctor Cobiella Zaera, 2, 38400 Puerto de la Cruz, Santa Cruz de Tenerife, Espanha",
+  "city": "Puerto de la Cruz",
+  "country": "Espanha",
+  "location": {
+    "latitude": 28.4081694,
+    "longitude": -16.550527199999998
+  },
+  "rating": 4.3,
+  "ratingCount": 4193,
+  "website": "https://www.puertopalace.com/?utm_medium=organic&utm_source=google&utm_campaign=google-my-business&utm_term=google-local",
+  "phone": "+34 922 37 24 60",
+  "summary": "Hotel tropical informal com piscinas exteriores, restaurante de buffet, jacúzi no telhado e pequeno-almoço grátis.",
+  "googleMaps": "https://maps.google.com/?cid=11779725804648832977&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ7d03xeV_agwR0Z-YKTX-eaM",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-puerto-palace/1.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "Hotel Puerto Palace",
+      "creditUri": "https://maps.google.com/maps/contrib/101891104650912992617"
+    },
+    {
+      "file": "/hoteis/hotel-puerto-palace/2.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "Oliver Albrecht (Mentor & Unternehmer)",
+      "creditUri": "https://maps.google.com/maps/contrib/115352671569514309043"
+    },
+    {
+      "file": "/hoteis/hotel-puerto-palace/3.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "Hotel Puerto Palace",
+      "creditUri": "https://maps.google.com/maps/contrib/101891104650912992617"
+    },
+    {
+      "file": "/hoteis/hotel-puerto-palace/4.jpg",
+      "width": 4080,
+      "height": 3072,
+      "credit": "АR. MeGa.",
+      "creditUri": "https://maps.google.com/maps/contrib/100924676960644944580"
+    },
+    {
+      "file": "/hoteis/hotel-puerto-palace/5.jpg",
+      "width": 4800,
+      "height": 3193,
+      "credit": "Hotel Puerto Palace",
+      "creditUri": "https://maps.google.com/maps/contrib/101891104650912992617"
+    },
+    {
+      "file": "/hoteis/hotel-puerto-palace/6.jpg",
+      "width": 3978,
+      "height": 2238,
+      "credit": "Hotel Puerto Palace",
+      "creditUri": "https://maps.google.com/maps/contrib/101891104650912992617"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "query": "Pousada Arrastão da Ilha Abraão",
+  "name": "Arrastão da Ilha Pousada",
+  "address": "R. Getúlio Vargas, 420 - B - Vila do Abraão, Angra dos Reis - RJ, 23968-000, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.143205899999998,
+    "longitude": -44.1663626
+  },
+  "rating": 4.8,
+  "ratingCount": 123,
+  "website": "http://www.ilhagrande.org/pagina/arrastao-da-ilha-abraao-ilha-grande-rj",
+  "phone": "+55 24 99303-0248",
+  "googleMaps": "https://maps.google.com/?cid=6322062501057695209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJjVN7-m5dnAAR6Y1cV1l6vFc",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/arrastao-da-ilha-pousada/1.jpg",
+      "width": 2160,
+      "height": 3840,
+      "credit": "Arrastão da Ilha Pousada",
+      "creditUri": "https://maps.google.com/maps/contrib/113256904181403050958"
+    },
+    {
+      "file": "/hoteis/arrastao-da-ilha-pousada/2.jpg",
+      "width": 4160,
+      "height": 3120,
+      "credit": "Arrastão da Ilha Pousada",
+      "creditUri": "https://maps.google.com/maps/contrib/113256904181403050958"
+    },
+    {
+      "file": "/hoteis/arrastao-da-ilha-pousada/3.jpg",
+      "width": 1280,
+      "height": 720,
+      "credit": "Arrastão da Ilha Pousada",
+      "creditUri": "https://maps.google.com/maps/contrib/113256904181403050958"
+    },
+    {
+      "file": "/hoteis/arrastao-da-ilha-pousada/4.jpg",
+      "width": 1280,
+      "height": 1280,
+      "credit": "Arrastão da Ilha Pousada",
+      "creditUri": "https://maps.google.com/maps/contrib/113256904181403050958"
+    },
+    {
+      "file": "/hoteis/arrastao-da-ilha-pousada/5.jpg",
+      "width": 4160,
+      "height": 3120,
+      "credit": "Arrastão da Ilha Pousada",
+      "creditUri": "https://maps.google.com/maps/contrib/113256904181403050958"
+    },
+    {
+      "file": "/hoteis/arrastao-da-ilha-pousada/6.jpg",
+      "width": 2160,
+      "height": 3840,
+      "credit": "Arrastão da Ilha Pousada",
+      "creditUri": "https://maps.google.com/maps/contrib/113256904181403050958"
+    }
+  ]
+}

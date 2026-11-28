@@ -1,0 +1,90 @@
+{
+  "query": "Pousada Rubi Abraão Ilha Grande",
+  "name": "Pousada Rubi",
+  "address": "Rua da Praia do Abraão, 333 - Ilha Grande RJ - R. da Praia, 333 - Vila do Abraão, Angra dos Reis - RJ, 23968-000, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.1423244,
+    "longitude": -44.164264599999996
+  },
+  "rating": 4.9,
+  "ratingCount": 265,
+  "website": "http://rubipousada.com.br/",
+  "phone": "+55 24 99940-2039",
+  "googleMaps": "https://maps.google.com/?cid=13689890031026062871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJZ3ZEg6ldnAARF0Z4eXNC_L0",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/pousada-rubi/1.jpg",
+      "width": 1024,
+      "height": 768,
+      "credit": "Pousada Rubi",
+      "creditUri": "https://maps.google.com/maps/contrib/110779106636983004820"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/2.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Manoela Caiado",
+      "creditUri": "https://maps.google.com/maps/contrib/105498090665650886829"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Manoela Caiado",
+      "creditUri": "https://maps.google.com/maps/contrib/105498090665650886829"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/4.jpg",
+      "width": 1024,
+      "height": 768,
+      "credit": "Pousada Rubi",
+      "creditUri": "https://maps.google.com/maps/contrib/110779106636983004820"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/5.jpg",
+      "width": 576,
+      "height": 768,
+      "credit": "Pousada Rubi",
+      "creditUri": "https://maps.google.com/maps/contrib/110779106636983004820"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/6.jpg",
+      "width": 1200,
+      "height": 1600,
+      "credit": "Pousada Rubi",
+      "creditUri": "https://maps.google.com/maps/contrib/110779106636983004820"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/7.jpg",
+      "width": 1024,
+      "height": 768,
+      "credit": "Pousada Rubi",
+      "creditUri": "https://maps.google.com/maps/contrib/110779106636983004820"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/8.jpg",
+      "width": 576,
+      "height": 768,
+      "credit": "Pousada Rubi",
+      "creditUri": "https://maps.google.com/maps/contrib/110779106636983004820"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/9.jpg",
+      "width": 576,
+      "height": 768,
+      "credit": "Pousada Rubi",
+      "creditUri": "https://maps.google.com/maps/contrib/110779106636983004820"
+    },
+    {
+      "file": "/hoteis/pousada-rubi/10.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Emanuel Alvaredo",
+      "creditUri": "https://maps.google.com/maps/contrib/118237293759205864239"
+    }
+  ]
+}

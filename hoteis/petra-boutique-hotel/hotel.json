@@ -1,0 +1,79 @@
+{
+  "query": "Petra Boutique Hotel Petra",
+  "name": "Petra Boutique Hotel",
+  "address": "Tourism St, وادي موسى، Jordânia",
+  "city": "وادي موسى",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 30.3251994,
+    "longitude": 35.4713418
+  },
+  "rating": 4.7,
+  "ratingCount": 210,
+  "website": "http://petraboutiquehotel.com/",
+  "phone": "+962 7 9177 7800",
+  "googleMaps": "https://maps.google.com/?cid=8708668017917703366&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJy1_IjaVvARURxjTK-mtn23g",
+  "otherMatches": [
+    "Bytra Boutique Hotel - Adults Only — Carrer Major, 1, 07520 Petra, Illes Balears, Espanha",
+    "Petra boutique homes and villas — Arginonta 852 00, Grécia"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/petra-boutique-hotel/1.jpg",
+      "width": 1122,
+      "height": 1402,
+      "credit": "Petra Boutique Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113454992239170963640"
+    },
+    {
+      "file": "/hoteis/petra-boutique-hotel/2.jpg",
+      "width": 702,
+      "height": 887,
+      "credit": "Petra Boutique Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113454992239170963640"
+    },
+    {
+      "file": "/hoteis/petra-boutique-hotel/3.jpg",
+      "width": 3200,
+      "height": 4800,
+      "credit": "Petra Boutique Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113454992239170963640"
+    },
+    {
+      "file": "/hoteis/petra-boutique-hotel/4.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Petra Boutique Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113454992239170963640"
+    },
+    {
+      "file": "/hoteis/petra-boutique-hotel/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Petra Boutique Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113454992239170963640"
+    },
+    {
+      "file": "/hoteis/petra-boutique-hotel/6.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "Petra Boutique Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113454992239170963640"
+    },
+    {
+      "file": "/hoteis/petra-boutique-hotel/7.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Petra Boutique Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113454992239170963640"
+    },
+    {
+      "file": "/hoteis/petra-boutique-hotel/8.jpg",
+      "width": 3200,
+      "height": 4800,
+      "credit": "Petra Boutique Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113454992239170963640"
+    }
+  ]
+}

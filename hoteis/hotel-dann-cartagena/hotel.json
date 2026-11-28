@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Dann Cartagena Cartagena",
+  "name": "Hotel Dann Cartagena",
+  "address": "130001, Cra. 1 #° 1-60, El Laguito, Cartagena de Indias, Bolívar, Colômbia",
+  "city": "Cartagena de Indias",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 10.3974721,
+    "longitude": -75.5631566
+  },
+  "rating": 4.5,
+  "ratingCount": 2740,
+  "website": "http://www.hoteldanncartagena.com/",
+  "phone": "+57 605 6932222",
+  "summary": "Quartos bem iluminados em refúgio casual em frente à praia com restaurante/bar, piscina externa e Wi-Fi.",
+  "googleMaps": "https://maps.google.com/?cid=543221813692679773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJz-4vynYv9o4RXUZlh1zpiQc",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-dann-cartagena/1.jpg",
+      "width": 3199,
+      "height": 4800,
+      "credit": "Hotel Dann Cartagena",
+      "creditUri": "https://maps.google.com/maps/contrib/108934028164604941521"
+    },
+    {
+      "file": "/hoteis/hotel-dann-cartagena/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Nathalie MOGENSEN",
+      "creditUri": "https://maps.google.com/maps/contrib/116007910254312651856"
+    },
+    {
+      "file": "/hoteis/hotel-dann-cartagena/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Nathalie MOGENSEN",
+      "creditUri": "https://maps.google.com/maps/contrib/116007910254312651856"
+    },
+    {
+      "file": "/hoteis/hotel-dann-cartagena/4.jpg",
+      "width": 2048,
+      "height": 1367,
+      "credit": "Mario Carvajal",
+      "creditUri": "https://maps.google.com/maps/contrib/113951095098596871777"
+    },
+    {
+      "file": "/hoteis/hotel-dann-cartagena/5.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "FiorellaM",
+      "creditUri": "https://maps.google.com/maps/contrib/101104124533616629396"
+    },
+    {
+      "file": "/hoteis/hotel-dann-cartagena/6.jpg",
+      "width": 4618,
+      "height": 3464,
+      "credit": "Maribel Urra",
+      "creditUri": "https://maps.google.com/maps/contrib/102339202244529666580"
+    }
+  ]
+}

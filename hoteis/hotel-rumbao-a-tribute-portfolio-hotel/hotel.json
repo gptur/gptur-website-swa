@@ -1,0 +1,62 @@
+{
+  "query": "Hotel Rumbao San Juan Puerto Rico",
+  "name": "Hotel Rumbao, a Tribute Portfolio Hotel",
+  "address": "100 C. Brumbaugh, San Juan, 00901, Porto Rico",
+  "city": "San Juan",
+  "country": "Porto Rico",
+  "location": {
+    "latitude": 18.464098200000002,
+    "longitude": -66.11207519999999
+  },
+  "rating": 4.2,
+  "ratingCount": 676,
+  "website": "https://www.marriott.com/en-us/hotels/sjutx-hotel-rumbao-a-tribute-portfolio-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+  "phone": "+1 787-721-5100",
+  "googleMaps": "https://maps.google.com/?cid=6974910322501829147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ9RZNhDFvA4wRG0Lt0Pvby2A",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-rumbao-a-tribute-portfolio-hotel/1.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Hotel Rumbao, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104141304414872373453"
+    },
+    {
+      "file": "/hoteis/hotel-rumbao-a-tribute-portfolio-hotel/2.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Hotel Rumbao, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104141304414872373453"
+    },
+    {
+      "file": "/hoteis/hotel-rumbao-a-tribute-portfolio-hotel/3.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Hotel Rumbao, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104141304414872373453"
+    },
+    {
+      "file": "/hoteis/hotel-rumbao-a-tribute-portfolio-hotel/4.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Hotel Rumbao, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104141304414872373453"
+    },
+    {
+      "file": "/hoteis/hotel-rumbao-a-tribute-portfolio-hotel/5.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Hotel Rumbao, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104141304414872373453"
+    },
+    {
+      "file": "/hoteis/hotel-rumbao-a-tribute-portfolio-hotel/6.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Hotel Rumbao, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104141304414872373453"
+    }
+  ]
+}

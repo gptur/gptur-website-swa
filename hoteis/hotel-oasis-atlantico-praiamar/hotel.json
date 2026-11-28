@@ -1,0 +1,63 @@
+{
+  "query": "Oasis Praiamar Praia",
+  "name": "Hotel Oásis Atlântico Praiamar",
+  "address": "Praia, Cabo Verde",
+  "city": "Praia",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 14.902900599999999,
+    "longitude": -23.512768599999998
+  },
+  "rating": 4.3,
+  "ratingCount": 1627,
+  "website": "https://oasisatlantico.com/en/destinos/cabo-verde/ilha-de-santiago/oasis-praiamar/",
+  "phone": "+238 260 84 40",
+  "summary": "Hotel informal com piscina exterior de água salgada, restaurante e ginásio, além de praia privada.",
+  "googleMaps": "https://maps.google.com/?cid=9633592287394798078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ4RedhO2YNQkR_hkc-SRlsYU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-praiamar/1.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Holger Heerdegen",
+      "creditUri": "https://maps.google.com/maps/contrib/103155835550325945592"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-praiamar/2.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Silva Anete",
+      "creditUri": "https://maps.google.com/maps/contrib/114256560905951238205"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-praiamar/3.jpg",
+      "width": 4000,
+      "height": 2992,
+      "credit": "Ярослав Василенко",
+      "creditUri": "https://maps.google.com/maps/contrib/117807452035148615500"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-praiamar/4.jpg",
+      "width": 3500,
+      "height": 2623,
+      "credit": "Hotel Oasis Atlântico Praiamar",
+      "creditUri": "https://maps.google.com/maps/contrib/111579834116892665415"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-praiamar/5.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Natascha Ivad",
+      "creditUri": "https://maps.google.com/maps/contrib/103515390204770567889"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-praiamar/6.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Rob Stiles",
+      "creditUri": "https://maps.google.com/maps/contrib/106062058166888337285"
+    }
+  ]
+}

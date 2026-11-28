@@ -1,0 +1,63 @@
+{
+  "query": "ENA Suite Hotel Namdaemun Seoul",
+  "name": "ENA Suite Hotel Namdaemun",
+  "address": "36 Sejong-daero 11-gil, Jung District, Seoul, Coreia do Sul",
+  "city": "Seoul",
+  "country": "Coreia do Sul",
+  "location": {
+    "latitude": 37.5622611,
+    "longitude": 126.97387339999997
+  },
+  "rating": 4.4,
+  "ratingCount": 1372,
+  "website": "http://www.enahotel.co.kr/",
+  "phone": "+82 2-6020-7000",
+  "summary": "Understated quarters in a high-rise hotel offering city views, Italian dining & an indoor pool.",
+  "googleMaps": "https://maps.google.com/?cid=12102962049739629741&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJw0c6a4uifDURraTDKNxb9qc",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/ena-suite-hotel-namdaemun/1.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Jaeyeok Yoon Kang",
+      "creditUri": "https://maps.google.com/maps/contrib/102280553401264249001"
+    },
+    {
+      "file": "/hoteis/ena-suite-hotel-namdaemun/2.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "HOTEL ENA",
+      "creditUri": "https://maps.google.com/maps/contrib/113813367549181062835"
+    },
+    {
+      "file": "/hoteis/ena-suite-hotel-namdaemun/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Simon “White Bear” K",
+      "creditUri": "https://maps.google.com/maps/contrib/112107259413805348601"
+    },
+    {
+      "file": "/hoteis/ena-suite-hotel-namdaemun/4.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Jamie Palliser",
+      "creditUri": "https://maps.google.com/maps/contrib/112354773682274852381"
+    },
+    {
+      "file": "/hoteis/ena-suite-hotel-namdaemun/5.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "HOTEL ENA",
+      "creditUri": "https://maps.google.com/maps/contrib/113813367549181062835"
+    },
+    {
+      "file": "/hoteis/ena-suite-hotel-namdaemun/6.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "PY",
+      "creditUri": "https://maps.google.com/maps/contrib/113217734072608037869"
+    }
+  ]
+}

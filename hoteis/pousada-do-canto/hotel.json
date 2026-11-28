@@ -1,0 +1,63 @@
+{
+  "query": "Pousada do Canto Abraão",
+  "name": "Pousada do Canto",
+  "address": "Rua Praia do Abraão, 121 - Vila do Abraão, Angra dos Reis - RJ, 23960-000, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.1424542,
+    "longitude": -44.1621884
+  },
+  "rating": 4.6,
+  "ratingCount": 227,
+  "website": "http://www.pousadadocantoabraao.com.br/",
+  "phone": "+55 21 97098-3060",
+  "summary": "Quartos simples em hospedaria à beira-mar com piscina externa e café da manhã gratuito.",
+  "googleMaps": "https://maps.google.com/?cid=17028152513388951973&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ5VyVSglcnAARpTm57X0mUOw",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/pousada-do-canto/1.jpg",
+      "width": 1200,
+      "height": 1600,
+      "credit": "Pousada do Canto",
+      "creditUri": "https://maps.google.com/maps/contrib/102376927428097636399"
+    },
+    {
+      "file": "/hoteis/pousada-do-canto/2.jpg",
+      "width": 1200,
+      "height": 1600,
+      "credit": "Pousada do Canto",
+      "creditUri": "https://maps.google.com/maps/contrib/102376927428097636399"
+    },
+    {
+      "file": "/hoteis/pousada-do-canto/3.jpg",
+      "width": 1299,
+      "height": 1107,
+      "credit": "Pousada do Canto",
+      "creditUri": "https://maps.google.com/maps/contrib/102376927428097636399"
+    },
+    {
+      "file": "/hoteis/pousada-do-canto/4.jpg",
+      "width": 1200,
+      "height": 1600,
+      "credit": "Pousada do Canto",
+      "creditUri": "https://maps.google.com/maps/contrib/102376927428097636399"
+    },
+    {
+      "file": "/hoteis/pousada-do-canto/5.jpg",
+      "width": 1200,
+      "height": 1600,
+      "credit": "Pousada do Canto",
+      "creditUri": "https://maps.google.com/maps/contrib/102376927428097636399"
+    },
+    {
+      "file": "/hoteis/pousada-do-canto/6.jpg",
+      "width": 1256,
+      "height": 707,
+      "credit": "Pousada do Canto",
+      "creditUri": "https://maps.google.com/maps/contrib/102376927428097636399"
+    }
+  ]
+}

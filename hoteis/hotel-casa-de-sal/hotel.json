@@ -1,0 +1,62 @@
+{
+  "query": "Casa de Sal Salt Hotel Uyuni",
+  "name": "HOTEL CASA DE SAL",
+  "address": "Av. Potosí 61, Uyuni, Bolívia",
+  "city": "Uyuni",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -20.4657479,
+    "longitude": -66.82664749999999
+  },
+  "rating": 4.5,
+  "ratingCount": 350,
+  "website": "https://casadesalhotel.com/",
+  "phone": "+591 2 6932174",
+  "googleMaps": "https://maps.google.com/?cid=13273275548426253252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJT8q9zxy7_5MRxDPTVcklNLg",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-casa-de-sal/1.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Gualberto Alvarado",
+      "creditUri": "https://maps.google.com/maps/contrib/113025803489822761270"
+    },
+    {
+      "file": "/hoteis/hotel-casa-de-sal/2.jpg",
+      "width": 4032,
+      "height": 2268,
+      "credit": "Gerardo Dopaso",
+      "creditUri": "https://maps.google.com/maps/contrib/116058160802201275715"
+    },
+    {
+      "file": "/hoteis/hotel-casa-de-sal/3.jpg",
+      "width": 4080,
+      "height": 1836,
+      "credit": "Linda Brown",
+      "creditUri": "https://maps.google.com/maps/contrib/117704144637485870822"
+    },
+    {
+      "file": "/hoteis/hotel-casa-de-sal/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "William C",
+      "creditUri": "https://maps.google.com/maps/contrib/107297130053776365426"
+    },
+    {
+      "file": "/hoteis/hotel-casa-de-sal/5.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Anna Darvasi",
+      "creditUri": "https://maps.google.com/maps/contrib/103649640906670353302"
+    },
+    {
+      "file": "/hoteis/hotel-casa-de-sal/6.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Tak OKU",
+      "creditUri": "https://maps.google.com/maps/contrib/113325217940092735615"
+    }
+  ]
+}

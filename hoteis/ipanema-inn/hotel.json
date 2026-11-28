@@ -1,0 +1,63 @@
+{
+  "query": "Ipanema Inn Rio de Janeiro",
+  "name": "Ipanema Inn",
+  "address": "R. Maria Quitéria, 27 - Ipanema, Rio de Janeiro - RJ, 22410-040, Brasil",
+  "city": "Rio de Janeiro",
+  "country": "Brasil",
+  "location": {
+    "latitude": -22.985453699999997,
+    "longitude": -43.2073715
+  },
+  "rating": 4.6,
+  "ratingCount": 1238,
+  "website": "http://ipanemainn.com.br/",
+  "phone": "+55 21 2529-1000",
+  "summary": "Quartos e suítes chiques da década de 1950, alguns com vista para o mar, em hotel com restaurante elegante.",
+  "googleMaps": "https://maps.google.com/?cid=3069152868060358881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJR5_wQATVmwAR4egbvkXSlyo",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/ipanema-inn/1.jpg",
+      "width": 1595,
+      "height": 1993,
+      "credit": "Ipanema Inn",
+      "creditUri": "https://maps.google.com/maps/contrib/104192892873562435466"
+    },
+    {
+      "file": "/hoteis/ipanema-inn/2.jpg",
+      "width": 4800,
+      "height": 3101,
+      "credit": "Ipanema Inn",
+      "creditUri": "https://maps.google.com/maps/contrib/104192892873562435466"
+    },
+    {
+      "file": "/hoteis/ipanema-inn/3.jpg",
+      "width": 720,
+      "height": 407,
+      "credit": "Marcin Zuchowski",
+      "creditUri": "https://maps.google.com/maps/contrib/110262729465841560439"
+    },
+    {
+      "file": "/hoteis/ipanema-inn/4.jpg",
+      "width": 1600,
+      "height": 1200,
+      "credit": "Simone Simon",
+      "creditUri": "https://maps.google.com/maps/contrib/111350344887796120914"
+    },
+    {
+      "file": "/hoteis/ipanema-inn/5.jpg",
+      "width": 2670,
+      "height": 4000,
+      "credit": "Ipanema Inn",
+      "creditUri": "https://maps.google.com/maps/contrib/104192892873562435466"
+    },
+    {
+      "file": "/hoteis/ipanema-inn/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Ipanema Inn",
+      "creditUri": "https://maps.google.com/maps/contrib/104192892873562435466"
+    }
+  ]
+}

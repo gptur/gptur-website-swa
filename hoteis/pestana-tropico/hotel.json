@@ -1,0 +1,63 @@
+{
+  "query": "Pestana Tropico Praia, Cabo Verde",
+  "name": "Pestana Trópico",
+  "address": "Av. Rotary International 413, Praia 7600, Cabo Verde",
+  "city": "Praia",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 14.906419999999999,
+    "longitude": -23.511046999999998
+  },
+  "rating": 4.4,
+  "ratingCount": 1418,
+  "website": "https://www.pestana.com/en/hotel/pestana-tropico?utm_source=google-my-business&utm_medium=organicsearch&utm_campaign=pestana-tropico-partoo",
+  "phone": "+238 261 42 00",
+  "summary": "Airy rooms in a laid-back hotel with a restaurant & a bar, plus harbor views & a saltwater pool.",
+  "googleMaps": "https://maps.google.com/?cid=12123711333206413860&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJOZUnZe6YNQkRJFIlLzkTQKg",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/pestana-tropico/1.jpg",
+      "width": 1907,
+      "height": 1075,
+      "credit": "Pestana Trópico",
+      "creditUri": "https://maps.google.com/maps/contrib/102089000261114819558"
+    },
+    {
+      "file": "/hoteis/pestana-tropico/2.jpg",
+      "width": 2957,
+      "height": 1968,
+      "credit": "Pestana Trópico",
+      "creditUri": "https://maps.google.com/maps/contrib/102089000261114819558"
+    },
+    {
+      "file": "/hoteis/pestana-tropico/3.jpg",
+      "width": 3928,
+      "height": 2212,
+      "credit": "Miguel Amaral",
+      "creditUri": "https://maps.google.com/maps/contrib/100237140064950469223"
+    },
+    {
+      "file": "/hoteis/pestana-tropico/4.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Ilia Kuriakim",
+      "creditUri": "https://maps.google.com/maps/contrib/106297546096602455550"
+    },
+    {
+      "file": "/hoteis/pestana-tropico/5.jpg",
+      "width": 2957,
+      "height": 1968,
+      "credit": "Pestana Trópico",
+      "creditUri": "https://maps.google.com/maps/contrib/102089000261114819558"
+    },
+    {
+      "file": "/hoteis/pestana-tropico/6.jpg",
+      "width": 2000,
+      "height": 1331,
+      "credit": "Pestana Trópico",
+      "creditUri": "https://maps.google.com/maps/contrib/102089000261114819558"
+    }
+  ]
+}

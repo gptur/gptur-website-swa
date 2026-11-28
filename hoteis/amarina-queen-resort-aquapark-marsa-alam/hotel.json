@@ -1,0 +1,76 @@
+{
+  "query": "Amarina Queen Resort",
+  "name": "Amarina Queen Resort & AquaPark Marsa Alam",
+  "address": "KM 18 north from, Al Qusair - Marsa Allam Rd, Road, مرسى علم، محافظة البحر الأحمر 84721, Egito",
+  "city": "مرسى علم",
+  "country": "Egito",
+  "location": {
+    "latitude": 25.222586099999997,
+    "longitude": 34.798026899999996
+  },
+  "rating": 4.1,
+  "ratingCount": 1226,
+  "website": "https://www.amarinagroup.com/",
+  "phone": "+20 65 3380202",
+  "googleMaps": "https://maps.google.com/?cid=10136653884560331261&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJl8gjAfq_tBUR_VFNcAChrIw",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/amarina-queen-resort-aquapark-marsa-alam/1.jpg",
+      "width": 4800,
+      "height": 3204,
+      "credit": "Amarina Queen Resort & AquaPark Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/118089814252963424017"
+    },
+    {
+      "file": "/hoteis/amarina-queen-resort-aquapark-marsa-alam/2.jpg",
+      "width": 4032,
+      "height": 1816,
+      "credit": "Amarina Queen Resort & AquaPark Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/118089814252963424017"
+    },
+    {
+      "file": "/hoteis/amarina-queen-resort-aquapark-marsa-alam/3.jpg",
+      "width": 4800,
+      "height": 3204,
+      "credit": "Amarina Queen Resort & AquaPark Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/118089814252963424017"
+    },
+    {
+      "file": "/hoteis/amarina-queen-resort-aquapark-marsa-alam/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Sandro Schulz",
+      "creditUri": "https://maps.google.com/maps/contrib/112689446356046852961"
+    },
+    {
+      "file": "/hoteis/amarina-queen-resort-aquapark-marsa-alam/5.jpg",
+      "width": 1280,
+      "height": 720,
+      "credit": "Amarina Queen Resort & AquaPark Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/118089814252963424017"
+    },
+    {
+      "file": "/hoteis/amarina-queen-resort-aquapark-marsa-alam/6.jpg",
+      "width": 1280,
+      "height": 739,
+      "credit": "Amarina Queen Resort & AquaPark Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/118089814252963424017"
+    },
+    {
+      "file": "/hoteis/amarina-queen-resort-aquapark-marsa-alam/7.jpg",
+      "width": 4800,
+      "height": 3204,
+      "credit": "Amarina Queen Resort & AquaPark Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/118089814252963424017"
+    },
+    {
+      "file": "/hoteis/amarina-queen-resort-aquapark-marsa-alam/8.jpg",
+      "width": 4032,
+      "height": 1816,
+      "credit": "Amarina Queen Resort & AquaPark Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/118089814252963424017"
+    }
+  ]
+}

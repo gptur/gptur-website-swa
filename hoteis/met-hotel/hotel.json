@@ -1,0 +1,62 @@
+{
+  "query": "Met Hotel La Paz La Paz",
+  "name": "MET Hotel",
+  "address": "Av. de la Fuerza Naval 1626, La Paz, Bolívia",
+  "city": "La Paz",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -16.536993,
+    "longitude": -68.07493
+  },
+  "rating": 4.7,
+  "ratingCount": 294,
+  "website": "http://www.metlapaz.com/home",
+  "phone": "+591 77786600",
+  "googleMaps": "https://maps.google.com/?cid=4258270533833517290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ1X6rHDkhX5ER6uioPn1qGDs",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/met-hotel/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "MET Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/105440979270066047577"
+    },
+    {
+      "file": "/hoteis/met-hotel/2.jpg",
+      "width": 4559,
+      "height": 3366,
+      "credit": "MET Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/105440979270066047577"
+    },
+    {
+      "file": "/hoteis/met-hotel/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Ami Galíndez",
+      "creditUri": "https://maps.google.com/maps/contrib/117705551554777870350"
+    },
+    {
+      "file": "/hoteis/met-hotel/4.jpg",
+      "width": 2000,
+      "height": 3000,
+      "credit": "MET Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/105440979270066047577"
+    },
+    {
+      "file": "/hoteis/met-hotel/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "MET Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/105440979270066047577"
+    },
+    {
+      "file": "/hoteis/met-hotel/6.jpg",
+      "width": 3000,
+      "height": 2062,
+      "credit": "MET Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/105440979270066047577"
+    }
+  ]
+}

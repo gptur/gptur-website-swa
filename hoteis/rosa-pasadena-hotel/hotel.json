@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Rosa Passadena Cameron Highlands",
+  "name": "Rosa Pasadena Hotel",
+  "address": "No. 1, Brinchang, 39100 Brinchang, Pahang, Malásia",
+  "city": "Brinchang",
+  "country": "Malásia",
+  "location": {
+    "latitude": 4.4914217999999995,
+    "longitude": 101.3880251
+  },
+  "rating": 3.9,
+  "ratingCount": 1411,
+  "website": "http://www.hotelrosapsdn.com.my/",
+  "phone": "+60 5-491 2288",
+  "summary": "Unpretentious hotel featuring no-frills rooms, plus a restaurant & a lobby lounge.",
+  "googleMaps": "https://maps.google.com/?cid=6498265905438943731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJvZMTMTVYyjER82m4ZWl6Llo",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/rosa-pasadena-hotel/1.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "HOO CHON SEONG",
+      "creditUri": "https://maps.google.com/maps/contrib/107105888461000661419"
+    },
+    {
+      "file": "/hoteis/rosa-pasadena-hotel/2.jpg",
+      "width": 900,
+      "height": 675,
+      "credit": "Ksmurthy 5999",
+      "creditUri": "https://maps.google.com/maps/contrib/106082552170787348519"
+    },
+    {
+      "file": "/hoteis/rosa-pasadena-hotel/3.jpg",
+      "width": 768,
+      "height": 576,
+      "credit": "Ksmurthy 5999",
+      "creditUri": "https://maps.google.com/maps/contrib/106082552170787348519"
+    },
+    {
+      "file": "/hoteis/rosa-pasadena-hotel/4.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Pushpender Singh",
+      "creditUri": "https://maps.google.com/maps/contrib/105321503454537196619"
+    },
+    {
+      "file": "/hoteis/rosa-pasadena-hotel/5.jpg",
+      "width": 4800,
+      "height": 2700,
+      "credit": "wong mun yoong",
+      "creditUri": "https://maps.google.com/maps/contrib/108302960951670410220"
+    },
+    {
+      "file": "/hoteis/rosa-pasadena-hotel/6.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "mc",
+      "creditUri": "https://maps.google.com/maps/contrib/115937084442012816790"
+    }
+  ]
+}

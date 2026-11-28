@@ -1,0 +1,63 @@
+{
+  "query": "Miraflores Colon Hotel Lima",
+  "name": "Miraflores Colón Hotel",
+  "address": "C. Colón 600, Miraflores 15074, Peru",
+  "city": "Miraflores",
+  "country": "Peru",
+  "location": {
+    "latitude": -12.1292492,
+    "longitude": -77.0318009
+  },
+  "rating": 4.3,
+  "ratingCount": 2001,
+  "website": "http://www.miraflorescolonhotel.com/",
+  "phone": "+51 1 6100900",
+  "summary": "Hotel modesto com quartos e suítes simples, café da manhã, piscina e restaurante.",
+  "googleMaps": "https://maps.google.com/?cid=2844824461964740102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJVzsuxx_IBZERBgbAj8bYeic",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/miraflores-colon-hotel/1.jpg",
+      "width": 4146,
+      "height": 2233,
+      "credit": "Miraflores Colón Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118226272946380953487"
+    },
+    {
+      "file": "/hoteis/miraflores-colon-hotel/2.jpg",
+      "width": 4800,
+      "height": 3840,
+      "credit": "Miraflores Colón Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118226272946380953487"
+    },
+    {
+      "file": "/hoteis/miraflores-colon-hotel/3.jpg",
+      "width": 4032,
+      "height": 2268,
+      "credit": "Miguel Orrego",
+      "creditUri": "https://maps.google.com/maps/contrib/112736844292864582158"
+    },
+    {
+      "file": "/hoteis/miraflores-colon-hotel/4.jpg",
+      "width": 4080,
+      "height": 3060,
+      "credit": "German Priegnitz",
+      "creditUri": "https://maps.google.com/maps/contrib/112183093659431238934"
+    },
+    {
+      "file": "/hoteis/miraflores-colon-hotel/5.jpg",
+      "width": 4800,
+      "height": 3059,
+      "credit": "Miraflores Colón Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118226272946380953487"
+    },
+    {
+      "file": "/hoteis/miraflores-colon-hotel/6.jpg",
+      "width": 1600,
+      "height": 1066,
+      "credit": "Miraflores Colón Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118226272946380953487"
+    }
+  ]
+}

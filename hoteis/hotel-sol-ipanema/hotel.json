@@ -1,0 +1,63 @@
+{
+  "query": "Sol Ipanema Hotel Rio de Janeiro",
+  "name": "Hotel Sol Ipanema",
+  "address": "Av. Vieira Souto, 320 - Ipanema, Rio de Janeiro - RJ, 22420-004, Brasil",
+  "city": "Rio de Janeiro",
+  "country": "Brasil",
+  "location": {
+    "latitude": -22.9862453,
+    "longitude": -43.2033029
+  },
+  "rating": 4.4,
+  "ratingCount": 1767,
+  "website": "http://www.solipanema.com.br/",
+  "phone": "+55 21 2101-8383",
+  "summary": "Quartos arejados em hotel casual com restaurante sofisticado e uma piscina na cobertura com serviço de bar.",
+  "googleMaps": "https://maps.google.com/?cid=3942562746502569565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJRyWALxvVmwARXV756e3LtjY",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-sol-ipanema/1.jpg",
+      "width": 4800,
+      "height": 3124,
+      "credit": "Hotel Sol Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/110906237490779157623"
+    },
+    {
+      "file": "/hoteis/hotel-sol-ipanema/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Sol Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/110906237490779157623"
+    },
+    {
+      "file": "/hoteis/hotel-sol-ipanema/3.jpg",
+      "width": 4800,
+      "height": 3124,
+      "credit": "Hotel Sol Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/110906237490779157623"
+    },
+    {
+      "file": "/hoteis/hotel-sol-ipanema/4.jpg",
+      "width": 4800,
+      "height": 3204,
+      "credit": "Hotel Sol Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/110906237490779157623"
+    },
+    {
+      "file": "/hoteis/hotel-sol-ipanema/5.jpg",
+      "width": 4800,
+      "height": 3124,
+      "credit": "Hotel Sol Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/110906237490779157623"
+    },
+    {
+      "file": "/hoteis/hotel-sol-ipanema/6.jpg",
+      "width": 825,
+      "height": 1280,
+      "credit": "Hotel Sol Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/110906237490779157623"
+    }
+  ]
+}

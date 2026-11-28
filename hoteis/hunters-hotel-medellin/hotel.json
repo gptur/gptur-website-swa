@@ -1,0 +1,62 @@
+{
+  "query": "Hunters Hotel Medellin Medellin",
+  "name": "Hunters Hotel Medellín",
+  "address": "Cl 10 #36-37, El Poblado, Medellín, El Poblado, Medellín, Antioquia, Colômbia",
+  "city": "Medellín",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 6.208898899999999,
+    "longitude": -75.5664345
+  },
+  "rating": 4.6,
+  "ratingCount": 263,
+  "website": "http://www.hunters.com.co/",
+  "phone": "+57 311 6810440",
+  "googleMaps": "https://maps.google.com/?cid=9992003425793660253&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJpaDnuikoRI4RXdXqBC26qoo",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hunters-hotel-medellin/1.jpg",
+      "width": 2896,
+      "height": 2168,
+      "credit": "Hunters Hotel Medellín",
+      "creditUri": "https://maps.google.com/maps/contrib/100572600600836509636"
+    },
+    {
+      "file": "/hoteis/hunters-hotel-medellin/2.jpg",
+      "width": 2400,
+      "height": 1601,
+      "credit": "Hunters Hotel Medellín",
+      "creditUri": "https://maps.google.com/maps/contrib/100572600600836509636"
+    },
+    {
+      "file": "/hoteis/hunters-hotel-medellin/3.jpg",
+      "width": 4800,
+      "height": 3599,
+      "credit": "Hunters Hotel Medellín",
+      "creditUri": "https://maps.google.com/maps/contrib/100572600600836509636"
+    },
+    {
+      "file": "/hoteis/hunters-hotel-medellin/4.jpg",
+      "width": 2168,
+      "height": 2896,
+      "credit": "Hunters Hotel Medellín",
+      "creditUri": "https://maps.google.com/maps/contrib/100572600600836509636"
+    },
+    {
+      "file": "/hoteis/hunters-hotel-medellin/5.jpg",
+      "width": 2400,
+      "height": 1600,
+      "credit": "Hunters Hotel Medellín",
+      "creditUri": "https://maps.google.com/maps/contrib/100572600600836509636"
+    },
+    {
+      "file": "/hoteis/hunters-hotel-medellin/6.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Hunters Hotel Medellín",
+      "creditUri": "https://maps.google.com/maps/contrib/100572600600836509636"
+    }
+  ]
+}

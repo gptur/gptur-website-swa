@@ -1,0 +1,62 @@
+{
+  "query": "Tierra Viva Machu Picchu Hotel Machu Picchu",
+  "name": "Tierra Viva Cusco Machu Picchu",
+  "address": "Avenida Hermanos Ayar 401, Aguas Calientes 08681, Peru",
+  "city": "Aguas Calientes",
+  "country": "Peru",
+  "location": {
+    "latitude": -13.1543145,
+    "longitude": -72.5270504
+  },
+  "rating": 4.5,
+  "ratingCount": 793,
+  "website": "https://tierravivahoteles.com/en/tierra-viva-cusco-machu-picchu/",
+  "phone": "+51 84 600037",
+  "googleMaps": "https://maps.google.com/?cid=15286571384246684175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJqdYIe4SabZERD8qsp67PJNQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/tierra-viva-cusco-machu-picchu/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Tierra Viva Cusco Machu Picchu",
+      "creditUri": "https://maps.google.com/maps/contrib/109543526970735633223"
+    },
+    {
+      "file": "/hoteis/tierra-viva-cusco-machu-picchu/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Tierra Viva Cusco Machu Picchu",
+      "creditUri": "https://maps.google.com/maps/contrib/109543526970735633223"
+    },
+    {
+      "file": "/hoteis/tierra-viva-cusco-machu-picchu/3.jpg",
+      "width": 640,
+      "height": 427,
+      "credit": "Tierra Viva Cusco Machu Picchu",
+      "creditUri": "https://maps.google.com/maps/contrib/109543526970735633223"
+    },
+    {
+      "file": "/hoteis/tierra-viva-cusco-machu-picchu/4.jpg",
+      "width": 3500,
+      "height": 2333,
+      "credit": "Tierra Viva Cusco Machu Picchu",
+      "creditUri": "https://maps.google.com/maps/contrib/109543526970735633223"
+    },
+    {
+      "file": "/hoteis/tierra-viva-cusco-machu-picchu/5.jpg",
+      "width": 3456,
+      "height": 4608,
+      "credit": "Lingzhao Xie",
+      "creditUri": "https://maps.google.com/maps/contrib/117850468088733375415"
+    },
+    {
+      "file": "/hoteis/tierra-viva-cusco-machu-picchu/6.jpg",
+      "width": 3072,
+      "height": 2304,
+      "credit": "GiorGio Farina",
+      "creditUri": "https://maps.google.com/maps/contrib/101454020902970418682"
+    }
+  ]
+}

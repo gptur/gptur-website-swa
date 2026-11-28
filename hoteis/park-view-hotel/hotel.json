@@ -1,0 +1,62 @@
+{
+  "query": "Park View Hotel Singapore",
+  "name": "Park View Hotel",
+  "address": "81 Beach Rd, Singapura 189692",
+  "city": "Singapore",
+  "country": "Singapura",
+  "location": {
+    "latitude": 1.2972135999999999,
+    "longitude": 103.85646179999999
+  },
+  "rating": 3.9,
+  "ratingCount": 716,
+  "website": "http://www.parkview.com.sg/",
+  "summary": "Simple rooms in a straightforward business hotel with a casual restaurant, plus free breakfast.",
+  "googleMaps": "https://maps.google.com/?cid=17785946804310090685&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJSXENi68Z2jERvaPlcGJg1PY",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/park-view-hotel/1.jpg",
+      "width": 1400,
+      "height": 974,
+      "credit": "Amit Mehra",
+      "creditUri": "https://maps.google.com/maps/contrib/112488490760691126491"
+    },
+    {
+      "file": "/hoteis/park-view-hotel/2.jpg",
+      "width": 2133,
+      "height": 1600,
+      "credit": "Bruno Brd",
+      "creditUri": "https://maps.google.com/maps/contrib/100107773844461089505"
+    },
+    {
+      "file": "/hoteis/park-view-hotel/3.jpg",
+      "width": 3456,
+      "height": 4608,
+      "credit": "Hong Aun",
+      "creditUri": "https://maps.google.com/maps/contrib/112607907989565035047"
+    },
+    {
+      "file": "/hoteis/park-view-hotel/4.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Syed Adnan",
+      "creditUri": "https://maps.google.com/maps/contrib/101509630541738451698"
+    },
+    {
+      "file": "/hoteis/park-view-hotel/5.jpg",
+      "width": 3096,
+      "height": 4128,
+      "credit": "Beni Santoso",
+      "creditUri": "https://maps.google.com/maps/contrib/107798971773314401956"
+    },
+    {
+      "file": "/hoteis/park-view-hotel/6.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Arshad Ansari",
+      "creditUri": "https://maps.google.com/maps/contrib/114360104013472174524"
+    }
+  ]
+}

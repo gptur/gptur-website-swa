@@ -1,0 +1,62 @@
+{
+  "query": "Falls Galli Hotel Foz do Iguaçu",
+  "name": "Falls Galli Hotel",
+  "address": "Av. Costa e Silva, 1602 - Campos Do Iguaçu, Foz do Iguaçu - PR, 85863-000, Brasil",
+  "city": "Foz do Iguaçu",
+  "country": "Brasil",
+  "location": {
+    "latitude": -25.524770999999998,
+    "longitude": -54.5641944
+  },
+  "rating": 4.2,
+  "ratingCount": 3814,
+  "phone": "+55 45 3520-1015",
+  "summary": "Acomodações discretas em hotel descontraído com restaurante e bar na piscina, além de café da manhã incluso.",
+  "googleMaps": "https://maps.google.com/?cid=12121793708182599239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJk7-4bPaQ9pQRR_bJUCdDOag",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/falls-galli-hotel/1.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Lucas Asafe",
+      "creditUri": "https://maps.google.com/maps/contrib/114498103497181827753"
+    },
+    {
+      "file": "/hoteis/falls-galli-hotel/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "André Borges",
+      "creditUri": "https://maps.google.com/maps/contrib/106923772502796165299"
+    },
+    {
+      "file": "/hoteis/falls-galli-hotel/3.jpg",
+      "width": 4624,
+      "height": 2136,
+      "credit": "Ligia Stulp Testoni",
+      "creditUri": "https://maps.google.com/maps/contrib/107999040742578672672"
+    },
+    {
+      "file": "/hoteis/falls-galli-hotel/4.jpg",
+      "width": 2700,
+      "height": 4800,
+      "credit": "Jose R C",
+      "creditUri": "https://maps.google.com/maps/contrib/103907529729766564884"
+    },
+    {
+      "file": "/hoteis/falls-galli-hotel/5.jpg",
+      "width": 3000,
+      "height": 3000,
+      "credit": "Romi Sagen",
+      "creditUri": "https://maps.google.com/maps/contrib/100744067307668054762"
+    },
+    {
+      "file": "/hoteis/falls-galli-hotel/6.jpg",
+      "width": 678,
+      "height": 452,
+      "credit": "Marco Rocca - poeta",
+      "creditUri": "https://maps.google.com/maps/contrib/100695370933536061800"
+    }
+  ]
+}

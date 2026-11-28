@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Palacio de Sal Colchani",
+  "name": "Hotel Palacio de Sal",
+  "address": "A 25 Km de Uyuni, Colchani, Bolívia",
+  "city": "Colchani",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -20.3053976,
+    "longitude": -66.97389009999999
+  },
+  "rating": 4.5,
+  "ratingCount": 1166,
+  "website": "http://www.palaciodesal.com.bo/",
+  "phone": "+591 71741255",
+  "summary": "Hotel remoto em um prédio de sal com vista para o Salar de Uyuni, além de restaurante e bar.",
+  "googleMaps": "https://maps.google.com/?cid=3368016602244950680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJu_uq0J6Bn5URmKptVkGZvS4",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-palacio-de-sal/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Palacio de Sal",
+      "creditUri": "https://maps.google.com/maps/contrib/113333462970141960677"
+    },
+    {
+      "file": "/hoteis/hotel-palacio-de-sal/2.jpg",
+      "width": 1080,
+      "height": 608,
+      "credit": "Hotel Palacio de Sal",
+      "creditUri": "https://maps.google.com/maps/contrib/113333462970141960677"
+    },
+    {
+      "file": "/hoteis/hotel-palacio-de-sal/3.jpg",
+      "width": 4800,
+      "height": 2700,
+      "credit": "emma ho",
+      "creditUri": "https://maps.google.com/maps/contrib/109618419931470298571"
+    },
+    {
+      "file": "/hoteis/hotel-palacio-de-sal/4.jpg",
+      "width": 2784,
+      "height": 1252,
+      "credit": "Hotel Palacio de Sal",
+      "creditUri": "https://maps.google.com/maps/contrib/113333462970141960677"
+    },
+    {
+      "file": "/hoteis/hotel-palacio-de-sal/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Palacio de Sal",
+      "creditUri": "https://maps.google.com/maps/contrib/113333462970141960677"
+    },
+    {
+      "file": "/hoteis/hotel-palacio-de-sal/6.jpg",
+      "width": 2880,
+      "height": 1920,
+      "credit": "Hotel Palacio de Sal",
+      "creditUri": "https://maps.google.com/maps/contrib/113333462970141960677"
+    }
+  ]
+}

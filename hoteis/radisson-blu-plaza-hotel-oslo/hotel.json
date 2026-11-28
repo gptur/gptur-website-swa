@@ -1,0 +1,63 @@
+{
+  "query": "Radisson Blu Plaza Hotel Oslo Oslo",
+  "name": "Radisson Blu Plaza Hotel, Oslo",
+  "address": "Sonja Henies plass 3, 0185 Oslo, Noruega",
+  "city": "Oslo",
+  "country": "Noruega",
+  "location": {
+    "latitude": 59.91240399999999,
+    "longitude": 10.755937099999999
+  },
+  "rating": 4.2,
+  "ratingCount": 6967,
+  "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-oslo?cid=a:se+b:gmb+c:emea+i:local+e:rdb+d:nob+h:NOOSLPLZ",
+  "phone": "+47 22 05 80 00",
+  "summary": "Modern hotel with upscale dining, plus an upper-floor fitness center with a sauna & an indoor pool.",
+  "googleMaps": "https://maps.google.com/?cid=16952836887241703173&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJIQtoNGBuQUYRBT8uN1STROs",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/radisson-blu-plaza-hotel-oslo/1.jpg",
+      "width": 3839,
+      "height": 2389,
+      "credit": "Radisson Blu Plaza Hotel, Oslo",
+      "creditUri": "https://maps.google.com/maps/contrib/105202674549108739613"
+    },
+    {
+      "file": "/hoteis/radisson-blu-plaza-hotel-oslo/2.jpg",
+      "width": 1536,
+      "height": 1024,
+      "credit": "Radisson Blu Plaza Hotel, Oslo",
+      "creditUri": "https://maps.google.com/maps/contrib/105202674549108739613"
+    },
+    {
+      "file": "/hoteis/radisson-blu-plaza-hotel-oslo/3.jpg",
+      "width": 3839,
+      "height": 2559,
+      "credit": "Radisson Blu Plaza Hotel, Oslo",
+      "creditUri": "https://maps.google.com/maps/contrib/105202674549108739613"
+    },
+    {
+      "file": "/hoteis/radisson-blu-plaza-hotel-oslo/4.jpg",
+      "width": 1024,
+      "height": 682,
+      "credit": "Radisson Blu Plaza Hotel, Oslo",
+      "creditUri": "https://maps.google.com/maps/contrib/105202674549108739613"
+    },
+    {
+      "file": "/hoteis/radisson-blu-plaza-hotel-oslo/5.jpg",
+      "width": 3840,
+      "height": 2560,
+      "credit": "Radisson Blu Plaza Hotel, Oslo",
+      "creditUri": "https://maps.google.com/maps/contrib/105202674549108739613"
+    },
+    {
+      "file": "/hoteis/radisson-blu-plaza-hotel-oslo/6.jpg",
+      "width": 1536,
+      "height": 1024,
+      "credit": "Radisson Blu Plaza Hotel, Oslo",
+      "creditUri": "https://maps.google.com/maps/contrib/105202674549108739613"
+    }
+  ]
+}

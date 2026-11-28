@@ -1,0 +1,62 @@
+{
+  "query": "Hotel Milano San Juan Puerto Rico",
+  "name": "The Hotel Milano - Bar & Restaurant",
+  "address": "307 C. de la Fortaleza, San Juan, 00901, Porto Rico",
+  "city": "San Juan",
+  "country": "Porto Rico",
+  "location": {
+    "latitude": 18.465467,
+    "longitude": -66.113827
+  },
+  "rating": 4.1,
+  "ratingCount": 42,
+  "website": "http://hotelmilanopr.com/",
+  "phone": "+1 787-422-4001",
+  "googleMaps": "https://maps.google.com/?cid=17362922631755378096&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ0cDMWiFvA4wRsK1eECR-9fA",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/the-hotel-milano-bar-restaurant/1.jpg",
+      "width": 4000,
+      "height": 1848,
+      "credit": "DelvisD",
+      "creditUri": "https://maps.google.com/maps/contrib/111667569301956894297"
+    },
+    {
+      "file": "/hoteis/the-hotel-milano-bar-restaurant/2.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "MarciLynn",
+      "creditUri": "https://maps.google.com/maps/contrib/106670881380019667601"
+    },
+    {
+      "file": "/hoteis/the-hotel-milano-bar-restaurant/3.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "MarciLynn",
+      "creditUri": "https://maps.google.com/maps/contrib/106670881380019667601"
+    },
+    {
+      "file": "/hoteis/the-hotel-milano-bar-restaurant/4.jpg",
+      "width": 1848,
+      "height": 4000,
+      "credit": "DelvisD",
+      "creditUri": "https://maps.google.com/maps/contrib/111667569301956894297"
+    },
+    {
+      "file": "/hoteis/the-hotel-milano-bar-restaurant/5.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "September GirlAbby",
+      "creditUri": "https://maps.google.com/maps/contrib/106152028075137116524"
+    },
+    {
+      "file": "/hoteis/the-hotel-milano-bar-restaurant/6.jpg",
+      "width": 2252,
+      "height": 4000,
+      "credit": "Mysterious Adventures Tours LLC",
+      "creditUri": "https://maps.google.com/maps/contrib/117241415519741092429"
+    }
+  ]
+}

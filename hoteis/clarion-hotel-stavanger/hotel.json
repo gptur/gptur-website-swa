@@ -1,0 +1,65 @@
+{
+  "query": "Clarion Hotel Stavanger Stavanger",
+  "name": "Clarion Hotel Stavanger",
+  "address": "Arne Rettedals gt. 14, 4008 Stavanger, Noruega",
+  "city": "Stavanger",
+  "country": "Noruega",
+  "location": {
+    "latitude": 58.9675281,
+    "longitude": 5.7286585
+  },
+  "rating": 4.3,
+  "ratingCount": 1956,
+  "website": "https://www.strawberry.no/hotell/norge/stavanger/clarion-hotel-stavanger/?utm_campaign=gmb-listing&utm_medium=organic&utm_source=google",
+  "phone": "+47 51 50 25 00",
+  "summary": "Contemporary hotel featuring casual rooms with minibars, plus a gym, dining & free breakfast.",
+  "googleMaps": "https://maps.google.com/?cid=14820642480298188876&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJW5Y9jUg1OkYRTOA8DdB_rc0",
+  "otherMatches": [
+    "Clarion Hotel Energy — Ishockeyveien 2, 4021 Stavanger, Noruega"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/clarion-hotel-stavanger/1.jpg",
+      "width": 3203,
+      "height": 4800,
+      "credit": "Clarion Hotel Stavanger",
+      "creditUri": "https://maps.google.com/maps/contrib/102342041296693367559"
+    },
+    {
+      "file": "/hoteis/clarion-hotel-stavanger/2.jpg",
+      "width": 985,
+      "height": 549,
+      "credit": "Clarion Hotel Stavanger",
+      "creditUri": "https://maps.google.com/maps/contrib/102342041296693367559"
+    },
+    {
+      "file": "/hoteis/clarion-hotel-stavanger/3.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Jessie M.",
+      "creditUri": "https://maps.google.com/maps/contrib/112245796512307867360"
+    },
+    {
+      "file": "/hoteis/clarion-hotel-stavanger/4.jpg",
+      "width": 985,
+      "height": 549,
+      "credit": "Clarion Hotel Stavanger",
+      "creditUri": "https://maps.google.com/maps/contrib/102342041296693367559"
+    },
+    {
+      "file": "/hoteis/clarion-hotel-stavanger/5.jpg",
+      "width": 985,
+      "height": 549,
+      "credit": "Clarion Hotel Stavanger",
+      "creditUri": "https://maps.google.com/maps/contrib/102342041296693367559"
+    },
+    {
+      "file": "/hoteis/clarion-hotel-stavanger/6.jpg",
+      "width": 3199,
+      "height": 4800,
+      "credit": "Clarion Hotel Stavanger",
+      "creditUri": "https://maps.google.com/maps/contrib/102342041296693367559"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "query": "LionsDive Beach Resort Willemstad Curacao",
+  "name": "LionsDive Beach Resort Curacao",
+  "address": "34P3+74R, Bapor Kibrá, Willemstad, Curaçao",
+  "city": "Willemstad",
+  "country": "Curaçao",
+  "location": {
+    "latitude": 12.0857116,
+    "longitude": -68.8972472
+  },
+  "rating": 4.6,
+  "ratingCount": 1714,
+  "website": "https://www.lionsdive.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+  "phone": "+599 9 434 8888",
+  "summary": "Resort tranquilo à beira-mar com 4 restaurantes/bares, piscina, spa e centro de mergulho.",
+  "googleMaps": "https://maps.google.com/?cid=10048496499534863525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJV4bZoHaChI4RpRyIvVNuc4s",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/lionsdive-beach-resort-curacao/1.jpg",
+      "width": 3720,
+      "height": 3024,
+      "credit": "Photos are copyrighted by their owners"
+    },
+    {
+      "file": "/hoteis/lionsdive-beach-resort-curacao/2.jpg",
+      "width": 4241,
+      "height": 2832,
+      "credit": "Photos are copyrighted by their owners"
+    },
+    {
+      "file": "/hoteis/lionsdive-beach-resort-curacao/3.jpg",
+      "width": 3000,
+      "height": 2247,
+      "credit": "Photos are copyrighted by their owners"
+    },
+    {
+      "file": "/hoteis/lionsdive-beach-resort-curacao/4.jpg",
+      "width": 4241,
+      "height": 2833,
+      "credit": "Photos are copyrighted by their owners"
+    },
+    {
+      "file": "/hoteis/lionsdive-beach-resort-curacao/5.jpg",
+      "width": 3000,
+      "height": 2247,
+      "credit": "Photos are copyrighted by their owners"
+    }
+  ]
+}

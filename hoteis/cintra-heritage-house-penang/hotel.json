@@ -1,0 +1,61 @@
+{
+  "query": "Cintra House Penang George Town",
+  "name": "Cintra Heritage House Penang",
+  "address": "3, Lebuh Cintra, George Town, 10100 George Town, Pulau Pinang, Malásia",
+  "city": "George Town",
+  "country": "Malásia",
+  "location": {
+    "latitude": 5.418984600000001,
+    "longitude": 100.3341817
+  },
+  "rating": 4.2,
+  "ratingCount": 86,
+  "phone": "+60 18-384 4538",
+  "googleMaps": "https://maps.google.com/?cid=7145737772434755633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJiWXkwkzDSjARMZAQ8KTCKmM",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/cintra-heritage-house-penang/1.jpg",
+      "width": 1080,
+      "height": 1440,
+      "credit": "Cintra House Penang",
+      "creditUri": "https://maps.google.com/maps/contrib/110281506020361435153"
+    },
+    {
+      "file": "/hoteis/cintra-heritage-house-penang/2.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Julanop Santipong",
+      "creditUri": "https://maps.google.com/maps/contrib/102679550150911459721"
+    },
+    {
+      "file": "/hoteis/cintra-heritage-house-penang/3.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Cintra House Penang",
+      "creditUri": "https://maps.google.com/maps/contrib/110281506020361435153"
+    },
+    {
+      "file": "/hoteis/cintra-heritage-house-penang/4.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Cintra House Penang",
+      "creditUri": "https://maps.google.com/maps/contrib/110281506020361435153"
+    },
+    {
+      "file": "/hoteis/cintra-heritage-house-penang/5.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Cintra House Penang",
+      "creditUri": "https://maps.google.com/maps/contrib/110281506020361435153"
+    },
+    {
+      "file": "/hoteis/cintra-heritage-house-penang/6.jpg",
+      "width": 4096,
+      "height": 2304,
+      "credit": "Cintra House Penang",
+      "creditUri": "https://maps.google.com/maps/contrib/110281506020361435153"
+    }
+  ]
+}

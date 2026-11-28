@@ -1,0 +1,62 @@
+{
+  "query": "Hotel Campestre Cordillera de los Andes Villa de Leyva",
+  "name": "Hotel Campestre Cordillera De Los Andes",
+  "address": "vía club fuerza aérea, km 0,8, Villa de Leyva, Boyacá, Colômbia",
+  "city": "Villa de Leyva",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 5.646004,
+    "longitude": -73.5328584
+  },
+  "rating": 4.6,
+  "ratingCount": 288,
+  "website": "https://www.hotelcordilleradelosandes.com/es/index.html",
+  "phone": "+57 317 8222280",
+  "googleMaps": "https://maps.google.com/?cid=12861665521919063400&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJs7fY4D7XQY4RaPXf7aXQfbI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-campestre-cordillera-de-los-andes/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Campestre Cordillera De Los Andes",
+      "creditUri": "https://maps.google.com/maps/contrib/101027453285210219159"
+    },
+    {
+      "file": "/hoteis/hotel-campestre-cordillera-de-los-andes/2.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "PGC Company",
+      "creditUri": "https://maps.google.com/maps/contrib/113340227818625709569"
+    },
+    {
+      "file": "/hoteis/hotel-campestre-cordillera-de-los-andes/3.jpg",
+      "width": 4000,
+      "height": 2252,
+      "credit": "Jhon Lopez",
+      "creditUri": "https://maps.google.com/maps/contrib/113419572304064672923"
+    },
+    {
+      "file": "/hoteis/hotel-campestre-cordillera-de-los-andes/4.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Hotel Campestre Cordillera De Los Andes",
+      "creditUri": "https://maps.google.com/maps/contrib/101027453285210219159"
+    },
+    {
+      "file": "/hoteis/hotel-campestre-cordillera-de-los-andes/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Campestre Cordillera De Los Andes",
+      "creditUri": "https://maps.google.com/maps/contrib/101027453285210219159"
+    },
+    {
+      "file": "/hoteis/hotel-campestre-cordillera-de-los-andes/6.jpg",
+      "width": 1600,
+      "height": 899,
+      "credit": "Hotel Campestre Cordillera De Los Andes",
+      "creditUri": "https://maps.google.com/maps/contrib/101027453285210219159"
+    }
+  ]
+}

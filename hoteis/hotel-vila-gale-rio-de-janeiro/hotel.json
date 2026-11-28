@@ -1,0 +1,63 @@
+{
+  "query": "Vila Galé Rio de Janeiro Rio de Janeiro",
+  "name": "Hotel Vila Galé Rio de Janeiro",
+  "address": "R. Riachuelo, 124 - Centro, Rio de Janeiro - RJ, 20230-014, Brasil",
+  "city": "Rio de Janeiro",
+  "country": "Brasil",
+  "location": {
+    "latitude": -22.9144444,
+    "longitude": -43.184722199999996
+  },
+  "rating": 4.6,
+  "ratingCount": 6715,
+  "website": "https://www.vilagale.com/pt-pt/hoteis-brasil/hoteis-rio-de-janeiro/vila-gale-rio-de-janeiro/",
+  "phone": "+55 21 2460-4500",
+  "summary": "Hotel de luxo num antigo palácio do séc. XIX com quartos e suites requintados, restaurantes e piscina.",
+  "googleMaps": "https://maps.google.com/?cid=15967600653025672337&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJW32dDHB_mQARkfzjpjFQmN0",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-vila-gale-rio-de-janeiro/1.jpg",
+      "width": 1500,
+      "height": 1001,
+      "credit": "Hotel Vila Galé Rio de Janeiro",
+      "creditUri": "https://maps.google.com/maps/contrib/100485970477115307371"
+    },
+    {
+      "file": "/hoteis/hotel-vila-gale-rio-de-janeiro/2.jpg",
+      "width": 2048,
+      "height": 1367,
+      "credit": "Hotel Vila Galé Rio de Janeiro",
+      "creditUri": "https://maps.google.com/maps/contrib/100485970477115307371"
+    },
+    {
+      "file": "/hoteis/hotel-vila-gale-rio-de-janeiro/3.jpg",
+      "width": 4160,
+      "height": 3120,
+      "credit": "Flávio Pessoa",
+      "creditUri": "https://maps.google.com/maps/contrib/113482639870421249200"
+    },
+    {
+      "file": "/hoteis/hotel-vila-gale-rio-de-janeiro/4.jpg",
+      "width": 1500,
+      "height": 999,
+      "credit": "Hotel Vila Galé Rio de Janeiro",
+      "creditUri": "https://maps.google.com/maps/contrib/100485970477115307371"
+    },
+    {
+      "file": "/hoteis/hotel-vila-gale-rio-de-janeiro/5.jpg",
+      "width": 1500,
+      "height": 1001,
+      "credit": "Hotel Vila Galé Rio de Janeiro",
+      "creditUri": "https://maps.google.com/maps/contrib/100485970477115307371"
+    },
+    {
+      "file": "/hoteis/hotel-vila-gale-rio-de-janeiro/6.jpg",
+      "width": 1500,
+      "height": 1006,
+      "credit": "Hotel Vila Galé Rio de Janeiro",
+      "creditUri": "https://maps.google.com/maps/contrib/100485970477115307371"
+    }
+  ]
+}

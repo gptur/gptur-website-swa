@@ -1,0 +1,62 @@
+{
+  "query": "Hotel La Caracola Salento Salento Colombia",
+  "name": "La Caracola Hotel",
+  "address": "Cl 7 #1-56, Salento, Quindío, Colômbia",
+  "city": "Salento",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 4.6395589,
+    "longitude": -75.57267940000001
+  },
+  "rating": 4.7,
+  "ratingCount": 120,
+  "website": "http://www.lacaracolahotel.com/",
+  "phone": "+57 311 7288004",
+  "googleMaps": "https://maps.google.com/?cid=2500691680114994574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ-xJDMkiNOI4Rjm0HdtU9tCI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/la-caracola-hotel/1.jpg",
+      "width": 1024,
+      "height": 1024,
+      "credit": "La Caracola Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107295576392916652378"
+    },
+    {
+      "file": "/hoteis/la-caracola-hotel/2.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "La Caracola Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107295576392916652378"
+    },
+    {
+      "file": "/hoteis/la-caracola-hotel/3.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "La Caracola Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107295576392916652378"
+    },
+    {
+      "file": "/hoteis/la-caracola-hotel/4.jpg",
+      "width": 4000,
+      "height": 2252,
+      "credit": "La Caracola Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107295576392916652378"
+    },
+    {
+      "file": "/hoteis/la-caracola-hotel/5.jpg",
+      "width": 4000,
+      "height": 2252,
+      "credit": "La Caracola Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107295576392916652378"
+    },
+    {
+      "file": "/hoteis/la-caracola-hotel/6.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "La Caracola Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107295576392916652378"
+    }
+  ]
+}

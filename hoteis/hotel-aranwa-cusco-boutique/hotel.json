@@ -1,0 +1,63 @@
+{
+  "query": "Aranwa Cusco Boutique Hotel Cusco",
+  "name": "Hotel Aranwa Cusco Boutique",
+  "address": "C. San Juan de Dios 255, Cusco 08000, Peru",
+  "city": "Cusco",
+  "country": "Peru",
+  "location": {
+    "latitude": -13.5170579,
+    "longitude": -71.98124
+  },
+  "rating": 4.7,
+  "ratingCount": 716,
+  "website": "https://www.aranwahotels.com/es/aranwa-cusco-boutique-hotel/",
+  "phone": "+51 84 604444",
+  "summary": "Hotel boutique de luxo com restaurante elegante, galeria de arte e café da manhã incluso.",
+  "googleMaps": "https://maps.google.com/?cid=14420082543503995222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJH5sK_HPWbZERVvFdJaxsHsg",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-aranwa-cusco-boutique/1.jpg",
+      "width": 1159,
+      "height": 784,
+      "credit": "Hotel Aranwa Cusco Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/117687403042228216514"
+    },
+    {
+      "file": "/hoteis/hotel-aranwa-cusco-boutique/2.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "Hotel Aranwa Cusco Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/117687403042228216514"
+    },
+    {
+      "file": "/hoteis/hotel-aranwa-cusco-boutique/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "COLIN FENN",
+      "creditUri": "https://maps.google.com/maps/contrib/101358396893939312495"
+    },
+    {
+      "file": "/hoteis/hotel-aranwa-cusco-boutique/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Dmitry Danilenko",
+      "creditUri": "https://maps.google.com/maps/contrib/102187056632970799570"
+    },
+    {
+      "file": "/hoteis/hotel-aranwa-cusco-boutique/5.jpg",
+      "width": 768,
+      "height": 512,
+      "credit": "Hotel Aranwa Cusco Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/117687403042228216514"
+    },
+    {
+      "file": "/hoteis/hotel-aranwa-cusco-boutique/6.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "Hotel Aranwa Cusco Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/117687403042228216514"
+    }
+  ]
+}

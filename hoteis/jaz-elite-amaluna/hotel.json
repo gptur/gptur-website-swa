@@ -1,0 +1,62 @@
+{
+  "query": "JAZ Elite Amaluna Uroa Zanzibar",
+  "name": "JAZ Elite Amaluna",
+  "address": "Uroa, Zanzibar, Tanzânia",
+  "city": "Zanzibar",
+  "country": "Tanzânia",
+  "location": {
+    "latitude": -6.0875487,
+    "longitude": 39.4242859
+  },
+  "rating": 4.8,
+  "ratingCount": 321,
+  "website": "https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-amaluna",
+  "phone": "+255 699 110 004",
+  "googleMaps": "https://maps.google.com/?cid=9547555234261086634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJRw2Nd58uXRgRqrGNg-a6f4Q",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/jaz-elite-amaluna/1.jpg",
+      "width": 1600,
+      "height": 900,
+      "credit": "JAZ Amaluna",
+      "creditUri": "https://maps.google.com/maps/contrib/118089436347927892212"
+    },
+    {
+      "file": "/hoteis/jaz-elite-amaluna/2.jpg",
+      "width": 1600,
+      "height": 900,
+      "credit": "JAZ Amaluna",
+      "creditUri": "https://maps.google.com/maps/contrib/118089436347927892212"
+    },
+    {
+      "file": "/hoteis/jaz-elite-amaluna/3.jpg",
+      "width": 1537,
+      "height": 1023,
+      "credit": "JAZ Amaluna",
+      "creditUri": "https://maps.google.com/maps/contrib/118089436347927892212"
+    },
+    {
+      "file": "/hoteis/jaz-elite-amaluna/4.jpg",
+      "width": 1537,
+      "height": 1023,
+      "credit": "JAZ Amaluna",
+      "creditUri": "https://maps.google.com/maps/contrib/118089436347927892212"
+    },
+    {
+      "file": "/hoteis/jaz-elite-amaluna/5.jpg",
+      "width": 1448,
+      "height": 1086,
+      "credit": "JAZ Amaluna",
+      "creditUri": "https://maps.google.com/maps/contrib/118089436347927892212"
+    },
+    {
+      "file": "/hoteis/jaz-elite-amaluna/6.jpg",
+      "width": 1600,
+      "height": 900,
+      "credit": "JAZ Amaluna",
+      "creditUri": "https://maps.google.com/maps/contrib/118089436347927892212"
+    }
+  ]
+}

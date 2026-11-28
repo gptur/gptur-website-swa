@@ -1,0 +1,63 @@
+{
+  "query": "1825 Gallery Hotel Malacca",
+  "name": "1825 Gallery Hotel",
+  "address": "27, Jln. Bunga Raya, Kampung Jawa, 75100 Melaka, Malásia",
+  "city": "Melaka",
+  "country": "Malásia",
+  "location": {
+    "latitude": 2.1970639999999997,
+    "longitude": 102.251047
+  },
+  "rating": 4.2,
+  "ratingCount": 1050,
+  "website": "http://www.1825galleryhotel.com/",
+  "phone": "+60 6-288 2868",
+  "summary": "Polished riverfront property offering casual rooms & suites, plus a restaurant/bar with gardens.",
+  "googleMaps": "https://maps.google.com/?cid=11855190270435777092&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJU8cVzd7x0TERRNr9Tb0YhqQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/1825-gallery-hotel/1.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "1825 Gallery Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/113436853159374738241"
+    },
+    {
+      "file": "/hoteis/1825-gallery-hotel/2.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "adriana hasnan",
+      "creditUri": "https://maps.google.com/maps/contrib/111832385827837217384"
+    },
+    {
+      "file": "/hoteis/1825-gallery-hotel/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Jo-anne Wee",
+      "creditUri": "https://maps.google.com/maps/contrib/117130032588046861599"
+    },
+    {
+      "file": "/hoteis/1825-gallery-hotel/4.jpg",
+      "width": 4624,
+      "height": 2608,
+      "credit": "Xingpei Ng",
+      "creditUri": "https://maps.google.com/maps/contrib/116722588544554520146"
+    },
+    {
+      "file": "/hoteis/1825-gallery-hotel/5.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Derrick Lee",
+      "creditUri": "https://maps.google.com/maps/contrib/100567586686302345319"
+    },
+    {
+      "file": "/hoteis/1825-gallery-hotel/6.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "T L",
+      "creditUri": "https://maps.google.com/maps/contrib/104931339903865381282"
+    }
+  ]
+}

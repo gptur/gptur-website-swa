@@ -1,0 +1,63 @@
+{
+  "query": "Hotel RIU Garoe Puerto de la Cruz",
+  "name": "Hotel Riu Garoe",
+  "address": "Calle Dr. Celestino Gonzàlez Padrón, 3, 38400 Puerto de la Cruz, Santa Cruz de Tenerife, Espanha",
+  "city": "Puerto de la Cruz",
+  "country": "Espanha",
+  "location": {
+    "latitude": 28.4127252,
+    "longitude": -16.5316617
+  },
+  "rating": 4.7,
+  "ratingCount": 2116,
+  "website": "https://www.riu.com/en/hotel/spain/tenerife/hotel-riu-garoe?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=GAR",
+  "phone": "+34 922 38 29 88",
+  "summary": "Aposentos requintados em resort de luxo com piscinas interior e exterior, restaurante, ténis e Wi-Fi grátis.",
+  "googleMaps": "https://maps.google.com/?cid=10115406316284449492&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJz0yr3l7VQQwR1JLgcHMkYYw",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-riu-garoe/1.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "Hotel Riu Garoe",
+      "creditUri": "https://maps.google.com/maps/contrib/100269003542635729554"
+    },
+    {
+      "file": "/hoteis/hotel-riu-garoe/2.jpg",
+      "width": 1200,
+      "height": 800,
+      "credit": "Hotel Riu Garoe",
+      "creditUri": "https://maps.google.com/maps/contrib/100269003542635729554"
+    },
+    {
+      "file": "/hoteis/hotel-riu-garoe/3.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Riu Garoe",
+      "creditUri": "https://maps.google.com/maps/contrib/100269003542635729554"
+    },
+    {
+      "file": "/hoteis/hotel-riu-garoe/4.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "Hotel Riu Garoe",
+      "creditUri": "https://maps.google.com/maps/contrib/100269003542635729554"
+    },
+    {
+      "file": "/hoteis/hotel-riu-garoe/5.jpg",
+      "width": 1800,
+      "height": 1199,
+      "credit": "Hotel Riu Garoe",
+      "creditUri": "https://maps.google.com/maps/contrib/100269003542635729554"
+    },
+    {
+      "file": "/hoteis/hotel-riu-garoe/6.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "Hotel Riu Garoe",
+      "creditUri": "https://maps.google.com/maps/contrib/100269003542635729554"
+    }
+  ]
+}

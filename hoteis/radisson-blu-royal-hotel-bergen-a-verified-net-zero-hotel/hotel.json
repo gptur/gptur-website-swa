@@ -1,0 +1,63 @@
+{
+  "query": "Radisson Blu Royal Hotel Bergen Bergen",
+  "name": "Radisson Blu Royal Hotel, Bergen, A Verified Net Zero Hotel",
+  "address": "Dreggsallmenningen 1, 5003 Bergen, Noruega",
+  "city": "Bergen",
+  "country": "Noruega",
+  "location": {
+    "latitude": 60.397970199999996,
+    "longitude": 5.3222162
+  },
+  "rating": 4.2,
+  "ratingCount": 2923,
+  "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-bergen-net-zero?cid=a:se+b:gmb+c:emea+i:local+e:rdb+d:nob+h:NOBGOROY",
+  "phone": "+47 55 54 30 00",
+  "summary": "Polished hotel along Bryggen wharf, offering 2 restaurants, a fitness center & free breakfast.",
+  "googleMaps": "https://maps.google.com/?cid=13050355573285255749&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ8-PzlKf-PEYRRfo0CkAtHLU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/radisson-blu-royal-hotel-bergen-a-verified-net-zero-hotel/1.jpg",
+      "width": 1023,
+      "height": 682,
+      "credit": "Radisson Blu Royal Hotel, Bergen, A Verified Net Zero Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118023323812152235275"
+    },
+    {
+      "file": "/hoteis/radisson-blu-royal-hotel-bergen-a-verified-net-zero-hotel/2.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "CHRISTOPHE DION",
+      "creditUri": "https://maps.google.com/maps/contrib/107972222284901150175"
+    },
+    {
+      "file": "/hoteis/radisson-blu-royal-hotel-bergen-a-verified-net-zero-hotel/3.jpg",
+      "width": 4032,
+      "height": 1908,
+      "credit": "Bassam Jradi",
+      "creditUri": "https://maps.google.com/maps/contrib/114613546946854222297"
+    },
+    {
+      "file": "/hoteis/radisson-blu-royal-hotel-bergen-a-verified-net-zero-hotel/4.jpg",
+      "width": 1023,
+      "height": 682,
+      "credit": "Radisson Blu Royal Hotel, Bergen, A Verified Net Zero Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118023323812152235275"
+    },
+    {
+      "file": "/hoteis/radisson-blu-royal-hotel-bergen-a-verified-net-zero-hotel/5.jpg",
+      "width": 4800,
+      "height": 3202,
+      "credit": "Radisson Blu Royal Hotel, Bergen, A Verified Net Zero Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118023323812152235275"
+    },
+    {
+      "file": "/hoteis/radisson-blu-royal-hotel-bergen-a-verified-net-zero-hotel/6.jpg",
+      "width": 1023,
+      "height": 682,
+      "credit": "Radisson Blu Royal Hotel, Bergen, A Verified Net Zero Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118023323812152235275"
+    }
+  ]
+}

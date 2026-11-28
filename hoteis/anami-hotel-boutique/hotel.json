@@ -1,0 +1,63 @@
+{
+  "query": "Anami Hotel Boutique La Paz",
+  "name": "Anami Hotel Boutique",
+  "address": "Ecuador &, Aspiazu, La Paz, Bolívia",
+  "city": "La Paz",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -16.5082461,
+    "longitude": -68.1308166
+  },
+  "rating": 4.6,
+  "ratingCount": 247,
+  "website": "https://anamihotel.com/",
+  "phone": "+591 76222382",
+  "summary": "Hotel casual em uma casa da década de 20 com quartos simples, jardim no pátio e restaurante.",
+  "googleMaps": "https://maps.google.com/?cid=12633672619536953029&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ29z1TmMgX5ERxS4UuE_SU68",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/anami-hotel-boutique/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Anami Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/114874161965473103195"
+    },
+    {
+      "file": "/hoteis/anami-hotel-boutique/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Anami Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/114874161965473103195"
+    },
+    {
+      "file": "/hoteis/anami-hotel-boutique/3.jpg",
+      "width": 600,
+      "height": 463,
+      "credit": "Anami Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/114874161965473103195"
+    },
+    {
+      "file": "/hoteis/anami-hotel-boutique/4.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Anami Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/114874161965473103195"
+    },
+    {
+      "file": "/hoteis/anami-hotel-boutique/5.jpg",
+      "width": 600,
+      "height": 438,
+      "credit": "Anami Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/114874161965473103195"
+    },
+    {
+      "file": "/hoteis/anami-hotel-boutique/6.jpg",
+      "width": 450,
+      "height": 600,
+      "credit": "Anami Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/114874161965473103195"
+    }
+  ]
+}

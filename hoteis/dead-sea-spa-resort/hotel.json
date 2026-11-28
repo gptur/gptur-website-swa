@@ -1,0 +1,77 @@
+{
+  "query": "Dead Sea Spa Hotel Dead Sea Jordan",
+  "name": "Dead Sea Spa Resort",
+  "address": "Dead Sea Road, Swemeh, Jordânia",
+  "city": "Swemeh",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 31.713901,
+    "longitude": 35.5868939
+  },
+  "rating": 4.1,
+  "ratingCount": 5777,
+  "website": "https://www.dssh.jo/",
+  "phone": "+962 5 356 1000",
+  "summary": "Unpretentious resort on a Dead Sea beach, featuring a spa, 5 outdoor pools & dining.",
+  "googleMaps": "https://maps.google.com/?cid=1429734382896216986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ2f-ItxVKAxURmvuwn9hv1xM",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/dead-sea-spa-resort/1.jpg",
+      "width": 4800,
+      "height": 2694,
+      "credit": "Dead Sea Spa Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/109788901178597367971"
+    },
+    {
+      "file": "/hoteis/dead-sea-spa-resort/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Dead Sea Spa Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/109788901178597367971"
+    },
+    {
+      "file": "/hoteis/dead-sea-spa-resort/3.jpg",
+      "width": 2992,
+      "height": 2992,
+      "credit": "Vaclovas Valauskas",
+      "creditUri": "https://maps.google.com/maps/contrib/102146692455196507053"
+    },
+    {
+      "file": "/hoteis/dead-sea-spa-resort/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Gerhard Klünger",
+      "creditUri": "https://maps.google.com/maps/contrib/104039008516401627589"
+    },
+    {
+      "file": "/hoteis/dead-sea-spa-resort/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Dead Sea Spa Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/109788901178597367971"
+    },
+    {
+      "file": "/hoteis/dead-sea-spa-resort/6.jpg",
+      "width": 4800,
+      "height": 3254,
+      "credit": "Dead Sea Spa Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/109788901178597367971"
+    },
+    {
+      "file": "/hoteis/dead-sea-spa-resort/7.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Dead Sea Spa Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/109788901178597367971"
+    },
+    {
+      "file": "/hoteis/dead-sea-spa-resort/8.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Dead Sea Spa Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/109788901178597367971"
+    }
+  ]
+}

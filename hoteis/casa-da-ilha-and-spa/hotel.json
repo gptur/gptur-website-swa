@@ -1,0 +1,65 @@
+{
+  "query": "Casa da Ilha inn and SPA Abraão Ilha Grande",
+  "name": "Casa da Ilha and SPA",
+  "address": "Praia da Bica, s/n - Vila do Abraão, Angra dos Reis - RJ, 23968-970, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.1408161,
+    "longitude": -44.1590941
+  },
+  "rating": 4.5,
+  "ratingCount": 213,
+  "website": "https://www.booking.com/Share-ouxDdj",
+  "phone": "+55 24 99942-8884",
+  "googleMaps": "https://maps.google.com/?cid=18281918985402901408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJq6qqaglcnAARoONomXRstv0",
+  "otherMatches": [
+    "Casa da Ilha - Ilha Grande Rj — R. Francisco Inácio Nascimento, S. n - Vila do Abraão, Angra dos Reis - RJ, 23968-000, Brasil",
+    "CASA DA ILHA INN and SPA Anexo2 - Double Room — Vila do Abraão, Angra dos Reis - RJ, Brasil"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/casa-da-ilha-and-spa/1.jpg",
+      "width": 1600,
+      "height": 720,
+      "credit": "Casa da Ilha and SPA",
+      "creditUri": "https://maps.google.com/maps/contrib/103887233522371324388"
+    },
+    {
+      "file": "/hoteis/casa-da-ilha-and-spa/2.jpg",
+      "width": 4000,
+      "height": 1800,
+      "credit": "Casa da Ilha and SPA",
+      "creditUri": "https://maps.google.com/maps/contrib/103887233522371324388"
+    },
+    {
+      "file": "/hoteis/casa-da-ilha-and-spa/3.jpg",
+      "width": 4208,
+      "height": 3120,
+      "credit": "Mauro B",
+      "creditUri": "https://maps.google.com/maps/contrib/110901283800099197192"
+    },
+    {
+      "file": "/hoteis/casa-da-ilha-and-spa/4.jpg",
+      "width": 1800,
+      "height": 4000,
+      "credit": "Casa da Ilha and SPA",
+      "creditUri": "https://maps.google.com/maps/contrib/103887233522371324388"
+    },
+    {
+      "file": "/hoteis/casa-da-ilha-and-spa/5.jpg",
+      "width": 1800,
+      "height": 4000,
+      "credit": "Casa da Ilha and SPA",
+      "creditUri": "https://maps.google.com/maps/contrib/103887233522371324388"
+    },
+    {
+      "file": "/hoteis/casa-da-ilha-and-spa/6.jpg",
+      "width": 1800,
+      "height": 4000,
+      "credit": "Casa da Ilha and SPA",
+      "creditUri": "https://maps.google.com/maps/contrib/103887233522371324388"
+    }
+  ]
+}

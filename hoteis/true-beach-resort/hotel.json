@@ -1,0 +1,77 @@
+{
+  "query": "True Beach Resort",
+  "name": "True Beach Resort",
+  "address": "Marsa Alam, Red Sea Governorate 1923301, Egito",
+  "city": "Marsa Alam",
+  "country": "Egito",
+  "location": {
+    "latitude": 24.9209037,
+    "longitude": 34.9647062
+  },
+  "rating": 4.7,
+  "ratingCount": 806,
+  "website": "https://www.truebeachresort.com/",
+  "googleMaps": "https://maps.google.com/?cid=17510878118366752489&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJj-y4Dz7ltBUR6S5pPt8iA_M",
+  "otherMatches": [
+    "True Beach Village — WXC7+WWQ, Marsa Alam, Red Sea Governorate 1923302, Egito"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/true-beach-resort/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "True Beach Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117009695037347859170"
+    },
+    {
+      "file": "/hoteis/true-beach-resort/2.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "True Beach Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117009695037347859170"
+    },
+    {
+      "file": "/hoteis/true-beach-resort/3.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Ingo Gutjahr",
+      "creditUri": "https://maps.google.com/maps/contrib/112325485672011286606"
+    },
+    {
+      "file": "/hoteis/true-beach-resort/4.jpg",
+      "width": 3456,
+      "height": 4608,
+      "credit": "True Beach Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117009695037347859170"
+    },
+    {
+      "file": "/hoteis/true-beach-resort/5.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "True Beach Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117009695037347859170"
+    },
+    {
+      "file": "/hoteis/true-beach-resort/6.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Julia Estermaier",
+      "creditUri": "https://maps.google.com/maps/contrib/102927338472814811749"
+    },
+    {
+      "file": "/hoteis/true-beach-resort/7.jpg",
+      "width": 1284,
+      "height": 1284,
+      "credit": "Elia Zakaria",
+      "creditUri": "https://maps.google.com/maps/contrib/108789556065147729688"
+    },
+    {
+      "file": "/hoteis/true-beach-resort/8.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Marko",
+      "creditUri": "https://maps.google.com/maps/contrib/110563308334515989573"
+    }
+  ]
+}

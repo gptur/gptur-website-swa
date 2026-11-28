@@ -1,0 +1,76 @@
+{
+  "query": "Hilton Amman Amman",
+  "name": "Hilton Amman",
+  "address": "Elia Abu Madi St. 7، عمّان، Jordânia",
+  "city": "عمّان",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 31.966742,
+    "longitude": 35.8994996
+  },
+  "rating": 4.6,
+  "ratingCount": 3044,
+  "website": "https://www.hilton.com/en/hotels/ammhlhi-hilton-amman/?SEO_id=GMB-EMEA-HI-AMMHLHI",
+  "phone": "+962 6 500 4500",
+  "googleMaps": "https://maps.google.com/?cid=2973738924166041372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJR4iy082hHBURHE-rxcvXRCk",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hilton-amman/1.jpg",
+      "width": 2630,
+      "height": 2480,
+      "credit": "Hilton Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/101637000157033259835"
+    },
+    {
+      "file": "/hoteis/hilton-amman/2.jpg",
+      "width": 1785,
+      "height": 1112,
+      "credit": "Hilton Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/101637000157033259835"
+    },
+    {
+      "file": "/hoteis/hilton-amman/3.jpg",
+      "width": 2248,
+      "height": 1500,
+      "credit": "Hilton Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/101637000157033259835"
+    },
+    {
+      "file": "/hoteis/hilton-amman/4.jpg",
+      "width": 1943,
+      "height": 1500,
+      "credit": "Hilton Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/101637000157033259835"
+    },
+    {
+      "file": "/hoteis/hilton-amman/5.jpg",
+      "width": 2666,
+      "height": 1500,
+      "credit": "Hilton Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/101637000157033259835"
+    },
+    {
+      "file": "/hoteis/hilton-amman/6.jpg",
+      "width": 2337,
+      "height": 1500,
+      "credit": "Hilton Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/101637000157033259835"
+    },
+    {
+      "file": "/hoteis/hilton-amman/7.jpg",
+      "width": 1671,
+      "height": 1026,
+      "credit": "Hilton Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/101637000157033259835"
+    },
+    {
+      "file": "/hoteis/hilton-amman/8.jpg",
+      "width": 2250,
+      "height": 1500,
+      "credit": "Hilton Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/101637000157033259835"
+    }
+  ]
+}

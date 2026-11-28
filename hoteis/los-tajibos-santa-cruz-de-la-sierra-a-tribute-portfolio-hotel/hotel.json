@@ -1,0 +1,63 @@
+{
+  "query": "Los Tajibos Santa Cruz de la Sierra Santa Cruz de la Sierra",
+  "name": "Los Tajibos, Santa Cruz de la Sierra, a Tribute Portfolio Hotel",
+  "address": "a Tribute Portfolio Hotel, Los Tajibos 455, Santa Cruz de la Sierra, Bolívia",
+  "city": "Santa Cruz de la Sierra",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -17.7646671,
+    "longitude": -63.196492199999994
+  },
+  "rating": 4.6,
+  "ratingCount": 5858,
+  "website": "https://www.marriott.com/en-us/hotels/vvitx-los-tajibos-santa-cruz-de-la-sierra-a-tribute-portfolio-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+  "phone": "+591 3 3421000",
+  "summary": "Hotel refinado que oferece 3 restaurantes, um spa e uma piscina externa, além de uma academia e um centro para conferências.",
+  "googleMaps": "https://maps.google.com/?cid=1965486854430113695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJY_WVoBzo8ZMRn78BaeHPRhs",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/los-tajibos-santa-cruz-de-la-sierra-a-tribute-portfolio-hotel/1.jpg",
+      "width": 569,
+      "height": 320,
+      "credit": "Los Tajibos, Santa Cruz de la Sierra, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104608982731859405897"
+    },
+    {
+      "file": "/hoteis/los-tajibos-santa-cruz-de-la-sierra-a-tribute-portfolio-hotel/2.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Los Tajibos, Santa Cruz de la Sierra, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104608982731859405897"
+    },
+    {
+      "file": "/hoteis/los-tajibos-santa-cruz-de-la-sierra-a-tribute-portfolio-hotel/3.jpg",
+      "width": 992,
+      "height": 660,
+      "credit": "Hiroyuki Hayafune",
+      "creditUri": "https://maps.google.com/maps/contrib/103919998395253890848"
+    },
+    {
+      "file": "/hoteis/los-tajibos-santa-cruz-de-la-sierra-a-tribute-portfolio-hotel/4.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "sergio napolitano",
+      "creditUri": "https://maps.google.com/maps/contrib/109446588422432313606"
+    },
+    {
+      "file": "/hoteis/los-tajibos-santa-cruz-de-la-sierra-a-tribute-portfolio-hotel/5.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Los Tajibos, Santa Cruz de la Sierra, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104608982731859405897"
+    },
+    {
+      "file": "/hoteis/los-tajibos-santa-cruz-de-la-sierra-a-tribute-portfolio-hotel/6.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Los Tajibos, Santa Cruz de la Sierra, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104608982731859405897"
+    }
+  ]
+}

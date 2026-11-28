@@ -1,0 +1,62 @@
+{
+  "query": "Pousada Tagomago Abraão Ilha Grande",
+  "name": "Pousada Tagomago",
+  "address": "R. da Praia, 121 - Vila do Abraão, Angra dos Reis - RJ, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.1429357,
+    "longitude": -44.162329299999996
+  },
+  "rating": 4.4,
+  "ratingCount": 150,
+  "phone": "+55 21 98070-5228",
+  "summary": "Simple quarters in a serene guesthouse featuring a garden, a restaurant & ocean views.",
+  "googleMaps": "https://maps.google.com/?cid=1380549909572323035&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ89qjZAlcnAAR24bBCtSyKBM",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/pousada-tagomago/1.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Noelia Arce",
+      "creditUri": "https://maps.google.com/maps/contrib/114678770720372378842"
+    },
+    {
+      "file": "/hoteis/pousada-tagomago/2.jpg",
+      "width": 2700,
+      "height": 4800,
+      "credit": "Iván P.B",
+      "creditUri": "https://maps.google.com/maps/contrib/103976575480394113920"
+    },
+    {
+      "file": "/hoteis/pousada-tagomago/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Andres Salas",
+      "creditUri": "https://maps.google.com/maps/contrib/103604528861419122663"
+    },
+    {
+      "file": "/hoteis/pousada-tagomago/4.jpg",
+      "width": 1125,
+      "height": 1500,
+      "credit": "agade",
+      "creditUri": "https://maps.google.com/maps/contrib/116793733569535990214"
+    },
+    {
+      "file": "/hoteis/pousada-tagomago/5.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Olivier Laonet",
+      "creditUri": "https://maps.google.com/maps/contrib/114876274742371668449"
+    },
+    {
+      "file": "/hoteis/pousada-tagomago/6.jpg",
+      "width": 3264,
+      "height": 1632,
+      "credit": "Maria Badini",
+      "creditUri": "https://maps.google.com/maps/contrib/104139447481970168351"
+    }
+  ]
+}

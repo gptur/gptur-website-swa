@@ -1,0 +1,63 @@
+{
+  "query": "Dos Aguas Rio Grande Puerto Rico",
+  "name": "Dos Aguas",
+  "address": "Carretera #3, Km. 24.9,, Río Grande, 00721, Porto Rico",
+  "city": "Río Grande",
+  "country": "Porto Rico",
+  "location": {
+    "latitude": 18.3757667,
+    "longitude": -65.8231399
+  },
+  "rating": 4.9,
+  "ratingCount": 40,
+  "website": "http://www.dosaguasriogrande.com/",
+  "phone": "+1 787-585-7010",
+  "summary": "Traditional rooms in a relaxed B&B offering hammocks & a bar, plus a kitchen & woodland views.",
+  "googleMaps": "https://maps.google.com/?cid=15561384291233215106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJC6CDh0WeBIwRgrJMrJAk9dc",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/dos-aguas/1.jpg",
+      "width": 750,
+      "height": 563,
+      "credit": "Dos Aguas",
+      "creditUri": "https://maps.google.com/maps/contrib/105262038815735749591"
+    },
+    {
+      "file": "/hoteis/dos-aguas/2.jpg",
+      "width": 750,
+      "height": 487,
+      "credit": "Dos Aguas",
+      "creditUri": "https://maps.google.com/maps/contrib/105262038815735749591"
+    },
+    {
+      "file": "/hoteis/dos-aguas/3.jpg",
+      "width": 1600,
+      "height": 1200,
+      "credit": "Dos Aguas",
+      "creditUri": "https://maps.google.com/maps/contrib/105262038815735749591"
+    },
+    {
+      "file": "/hoteis/dos-aguas/4.jpg",
+      "width": 2448,
+      "height": 3264,
+      "credit": "Dos Aguas",
+      "creditUri": "https://maps.google.com/maps/contrib/105262038815735749591"
+    },
+    {
+      "file": "/hoteis/dos-aguas/5.jpg",
+      "width": 1600,
+      "height": 1067,
+      "credit": "Dos Aguas",
+      "creditUri": "https://maps.google.com/maps/contrib/105262038815735749591"
+    },
+    {
+      "file": "/hoteis/dos-aguas/6.jpg",
+      "width": 2845,
+      "height": 3552,
+      "credit": "Dos Aguas",
+      "creditUri": "https://maps.google.com/maps/contrib/105262038815735749591"
+    }
+  ]
+}

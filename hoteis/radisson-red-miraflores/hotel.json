@@ -1,0 +1,56 @@
+{
+  "query": "Radisson RED Miraflores Lima",
+  "name": "Radisson RED Miraflores",
+  "address": "Calle Bolivar 210-230-236, Calle Alcanfores 601, Miraflores 15074, Peru",
+  "city": "Miraflores",
+  "country": "Peru",
+  "location": {
+    "latitude": -12.1257811,
+    "longitude": -77.027948
+  },
+  "rating": 4.5,
+  "ratingCount": 1350,
+  "website": "https://www.choicehotels.com/peru/miraflores/radisson-red-hotels/pe005?mc=llgoxxpx",
+  "phone": "+51 1 7029393",
+  "summary": "Quartos modernos em hotel contemporâneo com bar na cobertura, restaurante casual e academia.",
+  "googleMaps": "https://maps.google.com/?cid=12746280492594233885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ62VNo53JBZERHQKSSJPi47A",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/radisson-red-miraflores/1.jpg",
+      "width": 4800,
+      "height": 3204,
+      "credit": "Radisson RED Miraflores",
+      "creditUri": "https://maps.google.com/maps/contrib/107482448138390324500"
+    },
+    {
+      "file": "/hoteis/radisson-red-miraflores/2.jpg",
+      "width": 900,
+      "height": 600,
+      "credit": "Radisson RED Miraflores",
+      "creditUri": "https://maps.google.com/maps/contrib/107482448138390324500"
+    },
+    {
+      "file": "/hoteis/radisson-red-miraflores/3.jpg",
+      "width": 4800,
+      "height": 3285,
+      "credit": "Radisson RED Miraflores",
+      "creditUri": "https://maps.google.com/maps/contrib/107482448138390324500"
+    },
+    {
+      "file": "/hoteis/radisson-red-miraflores/4.jpg",
+      "width": 931,
+      "height": 600,
+      "credit": "Radisson RED Miraflores",
+      "creditUri": "https://maps.google.com/maps/contrib/107482448138390324500"
+    },
+    {
+      "file": "/hoteis/radisson-red-miraflores/5.jpg",
+      "width": 3839,
+      "height": 2563,
+      "credit": "Radisson RED Miraflores",
+      "creditUri": "https://maps.google.com/maps/contrib/107482448138390324500"
+    }
+  ]
+}

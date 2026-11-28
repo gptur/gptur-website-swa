@@ -1,0 +1,63 @@
+{
+  "query": "Hyatt Regency Grand Reserve Puerto Rico Rio Grande",
+  "name": "Hyatt Regency Grand Reserve Puerto Rico",
+  "address": "200 Coco Beach Blvd. Highway, 955-I, Río Grande, 00745, Porto Rico",
+  "city": "Río Grande",
+  "country": "Porto Rico",
+  "location": {
+    "latitude": 18.417651199999998,
+    "longitude": -65.79368629999999
+  },
+  "rating": 4.2,
+  "ratingCount": 2750,
+  "website": "https://www.hyatt.com/hyatt-regency/en-US/sjurc-hyatt-regency-grand-reserve-puerto-rico?src=corp_lclb_google_seo_sjurc&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+  "phone": "+1 787-657-1234",
+  "summary": "Polished hotel featuring a lagoon-style pool & golf courses, plus a private area on the beach.",
+  "googleMaps": "https://maps.google.com/?cid=16401569840788920355&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJNXOa0CScBIwRI9j79t4UnuM",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hyatt-regency-grand-reserve-puerto-rico/1.jpg",
+      "width": 2880,
+      "height": 1920,
+      "credit": "Hyatt Regency Grand Reserve Puerto Rico",
+      "creditUri": "https://maps.google.com/maps/contrib/116016813271301969958"
+    },
+    {
+      "file": "/hoteis/hyatt-regency-grand-reserve-puerto-rico/2.jpg",
+      "width": 2880,
+      "height": 1920,
+      "credit": "Hyatt Regency Grand Reserve Puerto Rico",
+      "creditUri": "https://maps.google.com/maps/contrib/116016813271301969958"
+    },
+    {
+      "file": "/hoteis/hyatt-regency-grand-reserve-puerto-rico/3.jpg",
+      "width": 2880,
+      "height": 1920,
+      "credit": "Hyatt Regency Grand Reserve Puerto Rico",
+      "creditUri": "https://maps.google.com/maps/contrib/116016813271301969958"
+    },
+    {
+      "file": "/hoteis/hyatt-regency-grand-reserve-puerto-rico/4.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Patrick Petronje",
+      "creditUri": "https://maps.google.com/maps/contrib/109635398541302776786"
+    },
+    {
+      "file": "/hoteis/hyatt-regency-grand-reserve-puerto-rico/5.jpg",
+      "width": 4800,
+      "height": 3201,
+      "credit": "Hyatt Regency Grand Reserve Puerto Rico",
+      "creditUri": "https://maps.google.com/maps/contrib/116016813271301969958"
+    },
+    {
+      "file": "/hoteis/hyatt-regency-grand-reserve-puerto-rico/6.jpg",
+      "width": 2880,
+      "height": 1920,
+      "credit": "Hyatt Regency Grand Reserve Puerto Rico",
+      "creditUri": "https://maps.google.com/maps/contrib/116016813271301969958"
+    }
+  ]
+}

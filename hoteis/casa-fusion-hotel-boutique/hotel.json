@@ -1,0 +1,63 @@
+{
+  "query": "Casa Fusion Hotel Boutique La Paz",
+  "name": "Casa Fusión Hotel Boutique",
+  "address": "Calle Miguel de Cervantes 2725, La Paz, Bolívia",
+  "city": "La Paz",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -16.5152408,
+    "longitude": -68.1298035
+  },
+  "rating": 4.4,
+  "ratingCount": 249,
+  "website": "https://casafusion.com.bo/",
+  "phone": "+591 2 2141372",
+  "summary": "Simply furnished rooms in a modest hotel offering a glass-enclosed patio & breakfast.",
+  "googleMaps": "https://maps.google.com/?cid=7233271431100084009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ2e1naIggX5ERKa-zBgu-YWQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/casa-fusion-hotel-boutique/1.jpg",
+      "width": 2880,
+      "height": 1620,
+      "credit": "Casa Fusión Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/101982334675182349530"
+    },
+    {
+      "file": "/hoteis/casa-fusion-hotel-boutique/2.jpg",
+      "width": 700,
+      "height": 490,
+      "credit": "Casa Fusión Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/101982334675182349530"
+    },
+    {
+      "file": "/hoteis/casa-fusion-hotel-boutique/3.jpg",
+      "width": 700,
+      "height": 490,
+      "credit": "Casa Fusión Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/101982334675182349530"
+    },
+    {
+      "file": "/hoteis/casa-fusion-hotel-boutique/4.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Casa Fusión Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/101982334675182349530"
+    },
+    {
+      "file": "/hoteis/casa-fusion-hotel-boutique/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Casa Fusión Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/101982334675182349530"
+    },
+    {
+      "file": "/hoteis/casa-fusion-hotel-boutique/6.jpg",
+      "width": 871,
+      "height": 653,
+      "credit": "Casa Fusión Hotel Boutique",
+      "creditUri": "https://maps.google.com/maps/contrib/101982334675182349530"
+    }
+  ]
+}

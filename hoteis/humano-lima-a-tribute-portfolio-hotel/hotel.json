@@ -1,0 +1,62 @@
+{
+  "query": "Humano Lima a Tribute Portfolio Hotel Lima",
+  "name": "Humano, Lima, a Tribute Portfolio Hotel",
+  "address": "Mal. Balta 710, Miraflores 15074, Peru",
+  "city": "Miraflores",
+  "country": "Peru",
+  "location": {
+    "latitude": -12.123332,
+    "longitude": -77.032395
+  },
+  "rating": 4.9,
+  "ratingCount": 66,
+  "website": "https://www.marriott.com/en-us/hotels/limtx-humano-lima-a-tribute-portfolio-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+  "phone": "+51 1 9041400",
+  "googleMaps": "https://maps.google.com/?cid=16886399273730578190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJKViiY8bJBZERDhcg5quKWOo",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/humano-lima-a-tribute-portfolio-hotel/1.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Humano, Lima, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104192699028497450702"
+    },
+    {
+      "file": "/hoteis/humano-lima-a-tribute-portfolio-hotel/2.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Humano, Lima, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104192699028497450702"
+    },
+    {
+      "file": "/hoteis/humano-lima-a-tribute-portfolio-hotel/3.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Humano, Lima, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104192699028497450702"
+    },
+    {
+      "file": "/hoteis/humano-lima-a-tribute-portfolio-hotel/4.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Humano, Lima, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104192699028497450702"
+    },
+    {
+      "file": "/hoteis/humano-lima-a-tribute-portfolio-hotel/5.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Humano, Lima, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104192699028497450702"
+    },
+    {
+      "file": "/hoteis/humano-lima-a-tribute-portfolio-hotel/6.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Humano, Lima, a Tribute Portfolio Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104192699028497450702"
+    }
+  ]
+}

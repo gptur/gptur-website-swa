@@ -1,0 +1,78 @@
+{
+  "query": "Petra Moon Luxury Hotel Petra",
+  "name": "Petra Moon Luxury Hotel",
+  "address": "8FGC+F36, Tourism St, وادي موسى، Jordânia",
+  "city": "وادي موسى",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 30.3267335,
+    "longitude": 35.4688966
+  },
+  "rating": 4.7,
+  "ratingCount": 464,
+  "website": "https://petramoonluxury.com/",
+  "phone": "+962 3 215 6633",
+  "googleMaps": "https://maps.google.com/?cid=13653849321929624344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ1d04feBvARURGMtS-p03fL0",
+  "otherMatches": [
+    "Petra Moon Hotel — Visitors center street, Tourism St, وادي موسى، Jordânia"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/petra-moon-luxury-hotel/1.jpg",
+      "width": 1440,
+      "height": 811,
+      "credit": "Petra Moon Luxury Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104236539604750233032"
+    },
+    {
+      "file": "/hoteis/petra-moon-luxury-hotel/2.jpg",
+      "width": 1600,
+      "height": 900,
+      "credit": "Petra Moon Luxury Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104236539604750233032"
+    },
+    {
+      "file": "/hoteis/petra-moon-luxury-hotel/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Theo Brunel",
+      "creditUri": "https://maps.google.com/maps/contrib/112263019133948865369"
+    },
+    {
+      "file": "/hoteis/petra-moon-luxury-hotel/4.jpg",
+      "width": 3468,
+      "height": 4624,
+      "credit": "Sonya Miteva",
+      "creditUri": "https://maps.google.com/maps/contrib/117619676438661502036"
+    },
+    {
+      "file": "/hoteis/petra-moon-luxury-hotel/5.jpg",
+      "width": 1600,
+      "height": 900,
+      "credit": "Petra Moon Luxury Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/104236539604750233032"
+    },
+    {
+      "file": "/hoteis/petra-moon-luxury-hotel/6.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Ulrich Piepel",
+      "creditUri": "https://maps.google.com/maps/contrib/109545449337698238793"
+    },
+    {
+      "file": "/hoteis/petra-moon-luxury-hotel/7.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Soula Hadjistylli",
+      "creditUri": "https://maps.google.com/maps/contrib/111893616817543775373"
+    },
+    {
+      "file": "/hoteis/petra-moon-luxury-hotel/8.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "In S",
+      "creditUri": "https://maps.google.com/maps/contrib/113917145374084822049"
+    }
+  ]
+}

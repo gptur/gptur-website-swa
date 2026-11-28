@@ -1,0 +1,63 @@
+{
+  "query": "Voila Signature Casa Isabel Cartagena Colombia",
+  "name": "Hotel Boutique Casa Isabel",
+  "address": "Getsemani, Avenida El Pedregal (Carrerra 11) #29-159, Getsemaní, Cartagena de Indias, Bolívar, Colômbia",
+  "city": "Cartagena de Indias",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 10.4216909,
+    "longitude": -75.54394529999999
+  },
+  "rating": 4.7,
+  "ratingCount": 334,
+  "website": "http://www.hotelboutiquecasaisabel.com/",
+  "phone": "+57 310 5144685",
+  "summary": "Bright hotel offering a humble lounge, plus an informal bar with a furnished terrace & lagoon views.",
+  "googleMaps": "https://maps.google.com/?cid=15715436175065606094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJG_zkHnYv9o4Rzucb8e9xGNo",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-boutique-casa-isabel/1.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Voilá Signature Casa Isabel by Huespedia Hoteles",
+      "creditUri": "https://maps.google.com/maps/contrib/109612855015164072509"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-casa-isabel/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Claudia Rüster",
+      "creditUri": "https://maps.google.com/maps/contrib/115694905937738062036"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-casa-isabel/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Daniel Keel",
+      "creditUri": "https://maps.google.com/maps/contrib/104885917563924681466"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-casa-isabel/4.jpg",
+      "width": 4000,
+      "height": 2250,
+      "credit": "Voilá Signature Casa Isabel by Huespedia Hoteles",
+      "creditUri": "https://maps.google.com/maps/contrib/109612855015164072509"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-casa-isabel/5.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Voilá Signature Casa Isabel by Huespedia Hoteles",
+      "creditUri": "https://maps.google.com/maps/contrib/109612855015164072509"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-casa-isabel/6.jpg",
+      "width": 1600,
+      "height": 1079,
+      "credit": "Voilá Signature Casa Isabel by Huespedia Hoteles",
+      "creditUri": "https://maps.google.com/maps/contrib/109612855015164072509"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "query": "Oasis Porto Grande Mindelo",
+  "name": "Hotel Oásis Atlântico Porto Grande",
+  "address": "Mindelo, Cabo Verde",
+  "city": "Mindelo",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 16.8894163,
+    "longitude": -24.9874266
+  },
+  "rating": 4.2,
+  "ratingCount": 555,
+  "website": "https://oasisatlantico.com/en/destinos/cabo-verde/ilha-de-sao-vicente/oasis-porto-grande/",
+  "phone": "+238 232 31 90",
+  "googleMaps": "https://maps.google.com/?cid=1889991924669152575&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJF_xJA68eTwkRP_1CUqSZOho",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-porto-grande/1.jpg",
+      "width": 4500,
+      "height": 2528,
+      "credit": "Hotel Porto Grande",
+      "creditUri": "https://maps.google.com/maps/contrib/116340563082137153274"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-porto-grande/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Porto Grande",
+      "creditUri": "https://maps.google.com/maps/contrib/116340563082137153274"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-porto-grande/3.jpg",
+      "width": 4000,
+      "height": 1800,
+      "credit": "Adriano Carvalho",
+      "creditUri": "https://maps.google.com/maps/contrib/111039273777952517780"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-porto-grande/4.jpg",
+      "width": 4500,
+      "height": 2528,
+      "credit": "Hotel Porto Grande",
+      "creditUri": "https://maps.google.com/maps/contrib/116340563082137153274"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-porto-grande/5.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Hotel Porto Grande",
+      "creditUri": "https://maps.google.com/maps/contrib/116340563082137153274"
+    },
+    {
+      "file": "/hoteis/hotel-oasis-atlantico-porto-grande/6.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Hotel Porto Grande",
+      "creditUri": "https://maps.google.com/maps/contrib/116340563082137153274"
+    }
+  ]
+}

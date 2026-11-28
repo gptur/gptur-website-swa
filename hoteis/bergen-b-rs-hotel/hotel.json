@@ -1,0 +1,63 @@
+{
+  "query": "Bergen Børs Hotel Bergen",
+  "name": "Bergen Børs Hotel",
+  "address": "Vågsallmenningen 1, 5014 Bergen, Noruega",
+  "city": "Bergen",
+  "country": "Noruega",
+  "location": {
+    "latitude": 60.3938693,
+    "longitude": 5.326277999999999
+  },
+  "rating": 4.4,
+  "ratingCount": 1071,
+  "website": "https://link.debergenske.no/gbp/hotel/bergen-bors-hotel",
+  "phone": "+47 55 33 64 00",
+  "summary": "Stately hotel in an 1800s stock exchange featuring a trendy restaurant/bar & a lounge, plus a gym.",
+  "googleMaps": "https://maps.google.com/?cid=5640024114075391168&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ8xQA5a7-PEYRwNQZtAxkRU4",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/bergen-b-rs-hotel/1.jpg",
+      "width": 4800,
+      "height": 3201,
+      "credit": "Bergen Børs Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107810245878557164368"
+    },
+    {
+      "file": "/hoteis/bergen-b-rs-hotel/2.jpg",
+      "width": 640,
+      "height": 428,
+      "credit": "Bergen Børs Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107810245878557164368"
+    },
+    {
+      "file": "/hoteis/bergen-b-rs-hotel/3.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "Bergen Børs Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107810245878557164368"
+    },
+    {
+      "file": "/hoteis/bergen-b-rs-hotel/4.jpg",
+      "width": 640,
+      "height": 430,
+      "credit": "Bergen Børs Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107810245878557164368"
+    },
+    {
+      "file": "/hoteis/bergen-b-rs-hotel/5.jpg",
+      "width": 640,
+      "height": 536,
+      "credit": "Bergen Børs Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107810245878557164368"
+    },
+    {
+      "file": "/hoteis/bergen-b-rs-hotel/6.jpg",
+      "width": 4800,
+      "height": 3175,
+      "credit": "Bergen Børs Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107810245878557164368"
+    }
+  ]
+}

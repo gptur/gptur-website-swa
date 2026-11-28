@@ -1,0 +1,63 @@
+{
+  "query": "The Royal Sea Aquarium Resort Willemstad",
+  "name": "Royal Sea Aquarium Resort",
+  "address": "Bapor Kibrá, Willemstad, Curaçao",
+  "city": "Willemstad",
+  "country": "Curaçao",
+  "location": {
+    "latitude": 12.0842285,
+    "longitude": -68.897548
+  },
+  "rating": 4.5,
+  "ratingCount": 617,
+  "website": "https://royalseaquariumresort.com/",
+  "phone": "+599 9 465 6699",
+  "summary": "Beachfront lodging offering a restaurant & a bar, plus an outdoor pool & BBQ facilities.",
+  "googleMaps": "https://maps.google.com/?cid=16083065882636554444&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJo1VcSYx9g44RzJDBYTWHMt8",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/royal-sea-aquarium-resort/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "The Royal Sea Aquarium Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/103935766810178034821"
+    },
+    {
+      "file": "/hoteis/royal-sea-aquarium-resort/2.jpg",
+      "width": 3810,
+      "height": 2240,
+      "credit": "The Royal Sea Aquarium Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/103935766810178034821"
+    },
+    {
+      "file": "/hoteis/royal-sea-aquarium-resort/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "John Escaleira",
+      "creditUri": "https://maps.google.com/maps/contrib/101609460732585890601"
+    },
+    {
+      "file": "/hoteis/royal-sea-aquarium-resort/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "The Royal Sea Aquarium Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/103935766810178034821"
+    },
+    {
+      "file": "/hoteis/royal-sea-aquarium-resort/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "The Royal Sea Aquarium Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/103935766810178034821"
+    },
+    {
+      "file": "/hoteis/royal-sea-aquarium-resort/6.jpg",
+      "width": 1600,
+      "height": 1200,
+      "credit": "The Royal Sea Aquarium Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/103935766810178034821"
+    }
+  ]
+}

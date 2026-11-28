@@ -1,0 +1,56 @@
+{
+  "query": "Stannum Boutique Hotel & Spa La Paz",
+  "name": "Stannum Boutique Hotel & Spa",
+  "address": "Piso 5 y 12, Torre Multicine, Av. Arce 2631, La Paz, Bolívia",
+  "city": "La Paz",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -16.5109226,
+    "longitude": -68.1224048
+  },
+  "rating": 4.5,
+  "ratingCount": 1224,
+  "website": "http://www.stannumhotels.com/",
+  "phone": "+591 2 2148393",
+  "summary": "Sleek quarters, some with mountain views, in a contemporary hotel offering a spa & a restaurant.",
+  "googleMaps": "https://maps.google.com/?cid=512831992576326192&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJZyiTtWEgX5ERMLr36vrxHQc",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/stannum-boutique-hotel-spa/1.jpg",
+      "width": 1920,
+      "height": 1080,
+      "credit": "Stannum Boutique Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/118087341581790228744"
+    },
+    {
+      "file": "/hoteis/stannum-boutique-hotel-spa/2.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Stannum Boutique Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/118087341581790228744"
+    },
+    {
+      "file": "/hoteis/stannum-boutique-hotel-spa/3.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Stannum Boutique Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/118087341581790228744"
+    },
+    {
+      "file": "/hoteis/stannum-boutique-hotel-spa/4.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Stannum Boutique Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/118087341581790228744"
+    },
+    {
+      "file": "/hoteis/stannum-boutique-hotel-spa/5.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Stannum Boutique Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/118087341581790228744"
+    }
+  ]
+}

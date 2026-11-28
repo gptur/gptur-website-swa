@@ -1,0 +1,63 @@
+{
+  "query": "HOVIMA La Pinta Beachfront Family Hotel Adeje",
+  "name": "HOVIMA La Pinta Beachfront Family Hotel",
+  "address": "Av. de España, 5, 38660 Costa Adeje, Santa Cruz de Tenerife, Espanha",
+  "city": "Costa Adeje",
+  "country": "Espanha",
+  "location": {
+    "latitude": 28.0804159,
+    "longitude": -16.733947999999998
+  },
+  "rating": 4.6,
+  "ratingCount": 2720,
+  "website": "https://www.hovimalapinta.com/?utm_medium=organic&utm_source=google&utm_campaign=google-my-business&utm_term=google-local",
+  "phone": "+34 922 71 55 58",
+  "summary": "Laid-back apartments in a relaxed hotel with pools, a restaurant & entertainment, plus ocean views.",
+  "googleMaps": "https://maps.google.com/?cid=2834210653052572885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJvSjjT1uXagwR1ZTTmZIjVSc",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hovima-la-pinta-beachfront-family-hotel/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "HOVIMA La Pinta Beachfront Family Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/100223743946248172477"
+    },
+    {
+      "file": "/hoteis/hovima-la-pinta-beachfront-family-hotel/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "HOVIMA La Pinta Beachfront Family Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/100223743946248172477"
+    },
+    {
+      "file": "/hoteis/hovima-la-pinta-beachfront-family-hotel/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Jose Miguel Ruiz",
+      "creditUri": "https://maps.google.com/maps/contrib/105559689859519374992"
+    },
+    {
+      "file": "/hoteis/hovima-la-pinta-beachfront-family-hotel/4.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "HOVIMA La Pinta Beachfront Family Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/100223743946248172477"
+    },
+    {
+      "file": "/hoteis/hovima-la-pinta-beachfront-family-hotel/5.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "HOVIMA La Pinta Beachfront Family Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/100223743946248172477"
+    },
+    {
+      "file": "/hoteis/hovima-la-pinta-beachfront-family-hotel/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "HOVIMA La Pinta Beachfront Family Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/100223743946248172477"
+    }
+  ]
+}

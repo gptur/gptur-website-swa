@@ -1,0 +1,63 @@
+{
+  "query": "Grand Carimã Resort Foz do Iguaçu",
+  "name": "Grand Carimã Resort & Convention Center",
+  "address": "Av. das Cataratas, 4790 - Carimã, Foz do Iguaçu - PR, 85851-300, Brasil",
+  "city": "Foz do Iguaçu",
+  "country": "Brasil",
+  "location": {
+    "latitude": -25.576921499999997,
+    "longitude": -54.5485148
+  },
+  "rating": 4.5,
+  "ratingCount": 11861,
+  "website": "https://www.grandcarima.com.br/",
+  "phone": "+55 45 3521-3060",
+  "summary": "Hotel descontraído com restaurante, lagos, piscina externa e um amplo espaço de conferências.",
+  "googleMaps": "https://maps.google.com/?cid=7887715220787602142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJWzfbRK-R9pQR3qJ80DPLdm0",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/grand-carima-resort-convention-center/1.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Grand Carimã Resort & Convention Center",
+      "creditUri": "https://maps.google.com/maps/contrib/106371422993585630108"
+    },
+    {
+      "file": "/hoteis/grand-carima-resort-convention-center/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Grand Carimã Resort & Convention Center",
+      "creditUri": "https://maps.google.com/maps/contrib/106371422993585630108"
+    },
+    {
+      "file": "/hoteis/grand-carima-resort-convention-center/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Grand Carimã Resort & Convention Center",
+      "creditUri": "https://maps.google.com/maps/contrib/106371422993585630108"
+    },
+    {
+      "file": "/hoteis/grand-carima-resort-convention-center/4.jpg",
+      "width": 1600,
+      "height": 1200,
+      "credit": "Grand Carimã Resort & Convention Center",
+      "creditUri": "https://maps.google.com/maps/contrib/106371422993585630108"
+    },
+    {
+      "file": "/hoteis/grand-carima-resort-convention-center/5.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Dirceu O H",
+      "creditUri": "https://maps.google.com/maps/contrib/117847042369842534476"
+    },
+    {
+      "file": "/hoteis/grand-carima-resort-convention-center/6.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Grand Carimã Resort & Convention Center",
+      "creditUri": "https://maps.google.com/maps/contrib/106371422993585630108"
+    }
+  ]
+}

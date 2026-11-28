@@ -1,0 +1,76 @@
+{
+  "query": "Sataya Resort Marsa Alam",
+  "name": "Sataya Resort Marsa Alam",
+  "address": "30 Km South Of, International Airport, مرسى علم، محافظة البحر الأحمر 17012, Egito",
+  "city": "مرسى علم",
+  "country": "Egito",
+  "location": {
+    "latitude": 25.312178,
+    "longitude": 34.7444972
+  },
+  "rating": 4.7,
+  "ratingCount": 6139,
+  "website": "http://www.satayaresort.com/",
+  "phone": "+20 12 02220912",
+  "googleMaps": "https://maps.google.com/?cid=16812865531739298831&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJyR8AAPTptBURD9y6ax9MU-k",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/sataya-resort-marsa-alam/1.jpg",
+      "width": 4800,
+      "height": 3193,
+      "credit": "Sataya Resort Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/113712788440636576592"
+    },
+    {
+      "file": "/hoteis/sataya-resort-marsa-alam/2.jpg",
+      "width": 4800,
+      "height": 2700,
+      "credit": "Sataya Resort Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/113712788440636576592"
+    },
+    {
+      "file": "/hoteis/sataya-resort-marsa-alam/3.jpg",
+      "width": 4800,
+      "height": 3193,
+      "credit": "Sataya Resort Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/113712788440636576592"
+    },
+    {
+      "file": "/hoteis/sataya-resort-marsa-alam/4.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Mat Fra",
+      "creditUri": "https://maps.google.com/maps/contrib/104372113652093400440"
+    },
+    {
+      "file": "/hoteis/sataya-resort-marsa-alam/5.jpg",
+      "width": 4800,
+      "height": 3046,
+      "credit": "Sataya Resort Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/113712788440636576592"
+    },
+    {
+      "file": "/hoteis/sataya-resort-marsa-alam/6.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Sataya Resort Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/113712788440636576592"
+    },
+    {
+      "file": "/hoteis/sataya-resort-marsa-alam/7.jpg",
+      "width": 4800,
+      "height": 3193,
+      "credit": "Sataya Resort Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/113712788440636576592"
+    },
+    {
+      "file": "/hoteis/sataya-resort-marsa-alam/8.jpg",
+      "width": 4800,
+      "height": 3193,
+      "credit": "Sataya Resort Marsa Alam",
+      "creditUri": "https://maps.google.com/maps/contrib/113712788440636576592"
+    }
+  ]
+}

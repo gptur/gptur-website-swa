@@ -1,0 +1,74 @@
+{
+  "query": "Aethera Sky Retreat Wadi Rum Village",
+  "name": "Aethera Sky Retreat Wadi Rum",
+  "address": "Wadi Rum Rd, قرية وادي رم، Jordânia",
+  "city": "قرية وادي رم",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 29.6391855,
+    "longitude": 35.4343566
+  },
+  "website": "https://www.booking.com/Share-1VvE3C",
+  "phone": "+962 7 7570 4172",
+  "googleMaps": "https://maps.google.com/?cid=15738834129806648659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJAzgUpZ3tABURU2XrzUCSa9o",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/aethera-sky-retreat-wadi-rum/1.jpg",
+      "width": 1282,
+      "height": 1737,
+      "credit": "Aethera Sky Retreat Wadi Rum",
+      "creditUri": "https://maps.google.com/maps/contrib/105441061998970271549"
+    },
+    {
+      "file": "/hoteis/aethera-sky-retreat-wadi-rum/2.jpg",
+      "width": 1283,
+      "height": 2511,
+      "credit": "Aethera Sky Retreat Wadi Rum",
+      "creditUri": "https://maps.google.com/maps/contrib/105441061998970271549"
+    },
+    {
+      "file": "/hoteis/aethera-sky-retreat-wadi-rum/3.jpg",
+      "width": 1283,
+      "height": 2605,
+      "credit": "Aethera Sky Retreat Wadi Rum",
+      "creditUri": "https://maps.google.com/maps/contrib/105441061998970271549"
+    },
+    {
+      "file": "/hoteis/aethera-sky-retreat-wadi-rum/4.jpg",
+      "width": 1283,
+      "height": 1793,
+      "credit": "Aethera Sky Retreat Wadi Rum",
+      "creditUri": "https://maps.google.com/maps/contrib/105441061998970271549"
+    },
+    {
+      "file": "/hoteis/aethera-sky-retreat-wadi-rum/5.jpg",
+      "width": 969,
+      "height": 975,
+      "credit": "Aethera Sky Retreat Wadi Rum",
+      "creditUri": "https://maps.google.com/maps/contrib/105441061998970271549"
+    },
+    {
+      "file": "/hoteis/aethera-sky-retreat-wadi-rum/6.jpg",
+      "width": 1021,
+      "height": 991,
+      "credit": "Aethera Sky Retreat Wadi Rum",
+      "creditUri": "https://maps.google.com/maps/contrib/105441061998970271549"
+    },
+    {
+      "file": "/hoteis/aethera-sky-retreat-wadi-rum/7.jpg",
+      "width": 1284,
+      "height": 1775,
+      "credit": "Aethera Sky Retreat Wadi Rum",
+      "creditUri": "https://maps.google.com/maps/contrib/105441061998970271549"
+    },
+    {
+      "file": "/hoteis/aethera-sky-retreat-wadi-rum/8.jpg",
+      "width": 1190,
+      "height": 885,
+      "credit": "Aethera Sky Retreat Wadi Rum",
+      "creditUri": "https://maps.google.com/maps/contrib/105441061998970271549"
+    }
+  ]
+}

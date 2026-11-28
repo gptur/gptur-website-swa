@@ -1,0 +1,63 @@
+{
+  "query": "GHL Hotel Lago Titicaca Puno",
+  "name": "GHL Hotel Lago Titicaca",
+  "address": "Isla Esteves s/n Lago Titicaca Puno, Sesquicentenario, Puno, Peru",
+  "city": "Puno",
+  "country": "Peru",
+  "location": {
+    "latitude": -15.8280037,
+    "longitude": -69.9929638
+  },
+  "rating": 4.5,
+  "ratingCount": 1727,
+  "website": "https://www.ghllagotiticaca.com/?partner=4153&utm_source=google&utm_medium=mybusiness",
+  "phone": "+51 51 367780",
+  "summary": "Hotel refinado em uma ilha rochosa com Wi-Fi gratuito, bar e um restaurante sofisticado.",
+  "googleMaps": "https://maps.google.com/?cid=5196914340607571927&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJryx-QGtpXZER1zcM8A4mH0g",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/ghl-hotel-lago-titicaca/1.jpg",
+      "width": 1123,
+      "height": 592,
+      "credit": "GHL Hotel Lago Titicaca",
+      "creditUri": "https://maps.google.com/maps/contrib/103358974449540508590"
+    },
+    {
+      "file": "/hoteis/ghl-hotel-lago-titicaca/2.jpg",
+      "width": 3840,
+      "height": 2560,
+      "credit": "GHL Hotel Lago Titicaca",
+      "creditUri": "https://maps.google.com/maps/contrib/103358974449540508590"
+    },
+    {
+      "file": "/hoteis/ghl-hotel-lago-titicaca/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Lh Tsai",
+      "creditUri": "https://maps.google.com/maps/contrib/103283204621864983520"
+    },
+    {
+      "file": "/hoteis/ghl-hotel-lago-titicaca/4.jpg",
+      "width": 1123,
+      "height": 749,
+      "credit": "GHL Hotel Lago Titicaca",
+      "creditUri": "https://maps.google.com/maps/contrib/103358974449540508590"
+    },
+    {
+      "file": "/hoteis/ghl-hotel-lago-titicaca/5.jpg",
+      "width": 3840,
+      "height": 2560,
+      "credit": "GHL Hotel Lago Titicaca",
+      "creditUri": "https://maps.google.com/maps/contrib/103358974449540508590"
+    },
+    {
+      "file": "/hoteis/ghl-hotel-lago-titicaca/6.jpg",
+      "width": 3840,
+      "height": 2560,
+      "credit": "GHL Hotel Lago Titicaca",
+      "creditUri": "https://maps.google.com/maps/contrib/103358974449540508590"
+    }
+  ]
+}

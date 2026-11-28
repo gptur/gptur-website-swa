@@ -1,0 +1,63 @@
+{
+  "query": "Hyatt Centric San Juan Isla Verde San Juan Puerto Rico",
+  "name": "Hyatt Centric San Juan Isla Verde",
+  "address": "8020 José M. Tartak Ave, Carolina, 00979, Porto Rico",
+  "city": "Carolina",
+  "country": "Porto Rico",
+  "location": {
+    "latitude": 18.4407761,
+    "longitude": -66.0218957
+  },
+  "rating": 4.4,
+  "ratingCount": 134,
+  "website": "https://www.hyatt.com/hyatt-centric/en-US/sjuct-hyatt-centric-san-juan-isla-verde?src=corp_lclb_google_seo_sjuct&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+  "phone": "+1 787-253-9000",
+  "summary": "Bright quarters in a contemporary hotel near the beach featuring an outdoor pool & a restaurant.",
+  "googleMaps": "https://maps.google.com/?cid=3534383347061907970&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJeQpXs_1lA4wRAmKune2mDDE",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hyatt-centric-san-juan-isla-verde/1.jpg",
+      "width": 4800,
+      "height": 3201,
+      "credit": "Hyatt Centric San Juan Isla Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/116094405531499537073"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-juan-isla-verde/2.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Hyatt Centric San Juan Isla Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/116094405531499537073"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-juan-isla-verde/3.jpg",
+      "width": 4328,
+      "height": 2880,
+      "credit": "Hyatt Centric San Juan Isla Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/116094405531499537073"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-juan-isla-verde/4.jpg",
+      "width": 4000,
+      "height": 2668,
+      "credit": "Hyatt Centric San Juan Isla Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/116094405531499537073"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-juan-isla-verde/5.jpg",
+      "width": 4000,
+      "height": 2668,
+      "credit": "Hyatt Centric San Juan Isla Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/116094405531499537073"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-juan-isla-verde/6.jpg",
+      "width": 4800,
+      "height": 3201,
+      "credit": "Hyatt Centric San Juan Isla Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/116094405531499537073"
+    }
+  ]
+}

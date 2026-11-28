@@ -1,0 +1,90 @@
+{
+  "query": "Hotel Astoria Ipanema Rio de Janeiro",
+  "name": "Hotel Astoria Ipanema",
+  "address": "R. Visc. de Pirajá, 539 - Ipanema, Rio de Janeiro - RJ, 22410-003, Brasil",
+  "city": "Rio de Janeiro",
+  "country": "Brasil",
+  "location": {
+    "latitude": -22.984139499999998,
+    "longitude": -43.2111339
+  },
+  "rating": 3.8,
+  "ratingCount": 76,
+  "website": "http://www.astoriaipanema.com.br/",
+  "phone": "+55 21 3543-4200",
+  "googleMaps": "https://maps.google.com/?cid=9999957823057875104&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJaXXeAgfVmwARoNBAdKj8xoo",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/1.jpg",
+      "width": 1201,
+      "height": 1600,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/2.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/3.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/4.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/5.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/6.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/7.jpg",
+      "width": 1201,
+      "height": 1600,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/8.jpg",
+      "width": 1600,
+      "height": 1201,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/9.jpg",
+      "width": 3472,
+      "height": 4624,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    },
+    {
+      "file": "/hoteis/hotel-astoria-ipanema/10.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Hotel Astoria Ipanema",
+      "creditUri": "https://maps.google.com/maps/contrib/100142040825067443988"
+    }
+  ]
+}

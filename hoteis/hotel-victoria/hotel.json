@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Victoria Stavanger Stavanger",
+  "name": "Hotel Victoria",
+  "address": "Skansegata 1, 4006 Stavanger, Noruega",
+  "city": "Stavanger",
+  "country": "Noruega",
+  "location": {
+    "latitude": 58.97314240000001,
+    "longitude": 5.7300746
+  },
+  "rating": 4.4,
+  "ratingCount": 943,
+  "website": "http://www.hotel-victoria.no/",
+  "phone": "+47 51 86 70 00",
+  "summary": "Understated 1900 lodging opposite the harbor featuring a steakhouse & a bar, plus breakfast.",
+  "googleMaps": "https://maps.google.com/?cid=2498034330960316434&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ77Yxt0s1OkYREsieJf3MqiI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-victoria/1.jpg",
+      "width": 2500,
+      "height": 1667,
+      "credit": "Hotel Victoria",
+      "creditUri": "https://maps.google.com/maps/contrib/106898988903373648349"
+    },
+    {
+      "file": "/hoteis/hotel-victoria/2.jpg",
+      "width": 3840,
+      "height": 2160,
+      "credit": "Hotel Victoria",
+      "creditUri": "https://maps.google.com/maps/contrib/106898988903373648349"
+    },
+    {
+      "file": "/hoteis/hotel-victoria/3.jpg",
+      "width": 3840,
+      "height": 2160,
+      "credit": "Hotel Victoria",
+      "creditUri": "https://maps.google.com/maps/contrib/106898988903373648349"
+    },
+    {
+      "file": "/hoteis/hotel-victoria/4.jpg",
+      "width": 3840,
+      "height": 2160,
+      "credit": "Hotel Victoria",
+      "creditUri": "https://maps.google.com/maps/contrib/106898988903373648349"
+    },
+    {
+      "file": "/hoteis/hotel-victoria/5.jpg",
+      "width": 3840,
+      "height": 2160,
+      "credit": "Hotel Victoria",
+      "creditUri": "https://maps.google.com/maps/contrib/106898988903373648349"
+    },
+    {
+      "file": "/hoteis/hotel-victoria/6.jpg",
+      "width": 3840,
+      "height": 2160,
+      "credit": "Hotel Victoria",
+      "creditUri": "https://maps.google.com/maps/contrib/106898988903373648349"
+    }
+  ]
+}

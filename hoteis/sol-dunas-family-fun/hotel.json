@@ -1,0 +1,65 @@
+{
+  "query": "SOL by Melia Dunas Family Fun Santa Maria, Sal",
+  "name": "Sol Dunas Family Fun",
+  "address": "ZDTI Algodoeiro, Ilha Do Sal, Santa Maria 4111, Cabo Verde",
+  "city": "Santa Maria",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 16.617067,
+    "longitude": -22.919508
+  },
+  "rating": 3.8,
+  "ratingCount": 102,
+  "website": "https://www.melia.com/en/hotels/cape-verde/isla-de-sal/hotel-dunas-family-fun-7066?utm_campaign=google&utm_content=7066&utm_medium=organic&utm_source=directories",
+  "phone": "+238 242 23 40",
+  "googleMaps": "https://maps.google.com/?cid=11866062404099002137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJX8UyYB1cSwkRGU_wLuO4rKQ",
+  "otherMatches": [
+    "Melia Dunas Beach Resort & Spa — ZDTI Algodoeiro Santa Maria, Sal 4112, Cabo Verde",
+    "Hotel Dunas de Sal — Santa Maria, Cabo Verde"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/sol-dunas-family-fun/1.jpg",
+      "width": 923,
+      "height": 519,
+      "credit": "Sol Dunas Family Fun",
+      "creditUri": "https://maps.google.com/maps/contrib/107970199289267398966"
+    },
+    {
+      "file": "/hoteis/sol-dunas-family-fun/2.jpg",
+      "width": 3000,
+      "height": 1999,
+      "credit": "Sol Dunas Family Fun",
+      "creditUri": "https://maps.google.com/maps/contrib/107970199289267398966"
+    },
+    {
+      "file": "/hoteis/sol-dunas-family-fun/3.jpg",
+      "width": 3000,
+      "height": 1999,
+      "credit": "Sol Dunas Family Fun",
+      "creditUri": "https://maps.google.com/maps/contrib/107970199289267398966"
+    },
+    {
+      "file": "/hoteis/sol-dunas-family-fun/4.jpg",
+      "width": 3000,
+      "height": 2249,
+      "credit": "Sol Dunas Family Fun",
+      "creditUri": "https://maps.google.com/maps/contrib/107970199289267398966"
+    },
+    {
+      "file": "/hoteis/sol-dunas-family-fun/5.jpg",
+      "width": 1788,
+      "height": 1006,
+      "credit": "Sol Dunas Family Fun",
+      "creditUri": "https://maps.google.com/maps/contrib/107970199289267398966"
+    },
+    {
+      "file": "/hoteis/sol-dunas-family-fun/6.jpg",
+      "width": 4096,
+      "height": 3072,
+      "credit": "HUGO DIAS",
+      "creditUri": "https://maps.google.com/maps/contrib/101729322014179187971"
+    }
+  ]
+}

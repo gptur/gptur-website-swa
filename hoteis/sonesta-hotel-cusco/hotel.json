@@ -1,0 +1,63 @@
+{
+  "query": "Sonesta Hotel Cusco Cusco",
+  "name": "Sonesta Hotel Cusco",
+  "address": "Av. El Sol Nro 954, Cusco 08002, Peru",
+  "city": "Cusco",
+  "country": "Peru",
+  "location": {
+    "latitude": -13.524681,
+    "longitude": -71.973249
+  },
+  "rating": 4.6,
+  "ratingCount": 2140,
+  "website": "https://www.sonestacusco.com/?partner=4153&utm_source=google&utm_medium=mybusiness",
+  "phone": "+51 84 581200",
+  "summary": "Hotel casual com quartos modestos, bar, pizzaria e restaurante, além de Wi-Fi e café da manhã inclusos.",
+  "googleMaps": "https://maps.google.com/?cid=1381378008439390412&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJz6UDpgrWbZERzACR1fqjKxM",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/sonesta-hotel-cusco/1.jpg",
+      "width": 1200,
+      "height": 800,
+      "credit": "Sonesta Hotel Cusco",
+      "creditUri": "https://maps.google.com/maps/contrib/104225023380759740448"
+    },
+    {
+      "file": "/hoteis/sonesta-hotel-cusco/2.jpg",
+      "width": 4256,
+      "height": 2832,
+      "credit": "Sonesta Hotel Cusco",
+      "creditUri": "https://maps.google.com/maps/contrib/104225023380759740448"
+    },
+    {
+      "file": "/hoteis/sonesta-hotel-cusco/3.jpg",
+      "width": 3072,
+      "height": 4096,
+      "credit": "Tamaki Tamaki",
+      "creditUri": "https://maps.google.com/maps/contrib/114979971661656850492"
+    },
+    {
+      "file": "/hoteis/sonesta-hotel-cusco/4.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Christian Engl",
+      "creditUri": "https://maps.google.com/maps/contrib/108290550366183735002"
+    },
+    {
+      "file": "/hoteis/sonesta-hotel-cusco/5.jpg",
+      "width": 4800,
+      "height": 3828,
+      "credit": "Sonesta Hotel Cusco",
+      "creditUri": "https://maps.google.com/maps/contrib/104225023380759740448"
+    },
+    {
+      "file": "/hoteis/sonesta-hotel-cusco/6.jpg",
+      "width": 4800,
+      "height": 3227,
+      "credit": "Sonesta Hotel Cusco",
+      "creditUri": "https://maps.google.com/maps/contrib/104225023380759740448"
+    }
+  ]
+}

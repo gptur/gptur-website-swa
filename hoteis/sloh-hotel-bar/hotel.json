@@ -1,0 +1,62 @@
+{
+  "query": "Sloh Hotel & Bar Manila Medellin Medellin",
+  "name": "SLOH HOTEL & BAR",
+  "address": "Cl. 12 #43D - 114, Poblado, Medellín, El Poblado, Medellín, Antioquia, Colômbia",
+  "city": "Medellín",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 6.21397,
+    "longitude": -75.572585
+  },
+  "rating": 4.8,
+  "ratingCount": 238,
+  "website": "http://www.sloh.com.co/",
+  "phone": "+57 324 4550391",
+  "googleMaps": "https://maps.google.com/?cid=4049319861081529408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ4XZ66SwoRI4RQNyynfUSMjg",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/sloh-hotel-bar/1.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "SLOH HOTEL & BAR",
+      "creditUri": "https://maps.google.com/maps/contrib/113318667776190922176"
+    },
+    {
+      "file": "/hoteis/sloh-hotel-bar/2.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "SLOH HOTEL & BAR",
+      "creditUri": "https://maps.google.com/maps/contrib/113318667776190922176"
+    },
+    {
+      "file": "/hoteis/sloh-hotel-bar/3.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "SLOH HOTEL & BAR",
+      "creditUri": "https://maps.google.com/maps/contrib/113318667776190922176"
+    },
+    {
+      "file": "/hoteis/sloh-hotel-bar/4.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "SLOH HOTEL & BAR",
+      "creditUri": "https://maps.google.com/maps/contrib/113318667776190922176"
+    },
+    {
+      "file": "/hoteis/sloh-hotel-bar/5.jpg",
+      "width": 1000,
+      "height": 750,
+      "credit": "SLOH HOTEL & BAR",
+      "creditUri": "https://maps.google.com/maps/contrib/113318667776190922176"
+    },
+    {
+      "file": "/hoteis/sloh-hotel-bar/6.jpg",
+      "width": 1000,
+      "height": 1500,
+      "credit": "SLOH HOTEL & BAR",
+      "creditUri": "https://maps.google.com/maps/contrib/113318667776190922176"
+    }
+  ]
+}

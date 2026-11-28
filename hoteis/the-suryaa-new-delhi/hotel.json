@@ -1,0 +1,42 @@
+{
+  "query": "The Suryaa New Delhi",
+  "name": "The Suryaa New Delhi",
+  "address": "MMA Rd, New Friends Colony, New Delhi, Delhi 110025, Índia",
+  "city": "New Delhi",
+  "country": "Índia",
+  "location": {
+    "latitude": 28.561719,
+    "longitude": 77.2695916
+  },
+  "rating": 4.3,
+  "ratingCount": 20302,
+  "website": "https://www.thesuryaa.com/",
+  "phone": "+91 11 4780 8080",
+  "summary": "Relaxed rooms & suites in an upscale hotel offering 2 restaurants, an outdoor pool & a spa.",
+  "googleMaps": "https://maps.google.com/?cid=7590828184262649945&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJuXhKZJPjDDkRWaj_AQQKWGk",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/the-suryaa-new-delhi/1.jpg",
+      "width": 4800,
+      "height": 2700,
+      "credit": "The Suryaa New Delhi",
+      "creditUri": "https://maps.google.com/maps/contrib/101580054907248940167"
+    },
+    {
+      "file": "/hoteis/the-suryaa-new-delhi/2.jpg",
+      "width": 4608,
+      "height": 3072,
+      "credit": "The Suryaa New Delhi",
+      "creditUri": "https://maps.google.com/maps/contrib/101580054907248940167"
+    },
+    {
+      "file": "/hoteis/the-suryaa-new-delhi/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Jason",
+      "creditUri": "https://maps.google.com/maps/contrib/103708412111851432797"
+    }
+  ]
+}

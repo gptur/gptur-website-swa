@@ -1,0 +1,90 @@
+{
+  "query": "Atlantica Jungle Lodge Ilha Grande",
+  "name": "Atlantica Jungle Lodge",
+  "address": "Praia do Pouso, S/N - Praia de Lopes Mendes - Ilha Grande RJ - Enseada das Palmas, Angra dos Reis - RJ, 23968-000, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.1599301,
+    "longitude": -44.1378014
+  },
+  "rating": 4.8,
+  "ratingCount": 136,
+  "website": "http://www.atlanticajunglelodge.com.br/",
+  "summary": "Hospedaria tranquila que oferece quartos coloridos, bem como vistas para o mar e um restaurante/bar.",
+  "googleMaps": "https://maps.google.com/?cid=16948021042404528318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJpR9ycixcnAARvhBe9ld3M-s",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/1.jpg",
+      "width": 4800,
+      "height": 1800,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Thomas Stadler",
+      "creditUri": "https://maps.google.com/maps/contrib/115386516080279388859"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/4.jpg",
+      "width": 1536,
+      "height": 2048,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/7.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/8.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/9.jpg",
+      "width": 2048,
+      "height": 1536,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    },
+    {
+      "file": "/hoteis/atlantica-jungle-lodge/10.jpg",
+      "width": 4032,
+      "height": 2268,
+      "credit": "Atlantica Jungle Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/111973470860819352750"
+    }
+  ]
+}

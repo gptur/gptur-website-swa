@@ -1,0 +1,56 @@
+{
+  "query": "Hotel East 21 Tokyo Tokyo",
+  "name": "Hotel East 21 Tokyo",
+  "address": "6-chōme-3-3 Tōyō, Koto City, Tokyo 135-0016, Japão",
+  "city": "Koto City",
+  "country": "Japão",
+  "location": {
+    "latitude": 35.6744956,
+    "longitude": 139.8144117
+  },
+  "rating": 4.1,
+  "ratingCount": 4337,
+  "website": "https://www.hotel-east21.co.jp/",
+  "phone": "+81 3-5683-5683",
+  "summary": "Hotel de luxo com quartos arejados, 4 restaurantes, 2 piscinas e traslado gratuito para o Tokyo Disney Resort.",
+  "googleMaps": "https://maps.google.com/?cid=4052083195767800369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJiYfvh_2IGGARMcIRnDLkOzg",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-east-21-tokyo/1.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "José Luís Oviedo Sánchez",
+      "creditUri": "https://maps.google.com/maps/contrib/110209169767795089083"
+    },
+    {
+      "file": "/hoteis/hotel-east-21-tokyo/3.jpg",
+      "width": 4032,
+      "height": 1908,
+      "credit": "Kamoshita Ryuichi",
+      "creditUri": "https://maps.google.com/maps/contrib/107822203901236451720"
+    },
+    {
+      "file": "/hoteis/hotel-east-21-tokyo/4.jpg",
+      "width": 2560,
+      "height": 1707,
+      "credit": "yuki kanda",
+      "creditUri": "https://maps.google.com/maps/contrib/100699569924106624503"
+    },
+    {
+      "file": "/hoteis/hotel-east-21-tokyo/5.jpg",
+      "width": 2048,
+      "height": 1536,
+      "credit": "おく",
+      "creditUri": "https://maps.google.com/maps/contrib/117842145063325692147"
+    },
+    {
+      "file": "/hoteis/hotel-east-21-tokyo/6.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "늉늉",
+      "creditUri": "https://maps.google.com/maps/contrib/113163705420619096193"
+    }
+  ]
+}

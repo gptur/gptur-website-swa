@@ -1,0 +1,63 @@
+{
+  "query": "TRYP by Wyndham Santa Cruz Santa Cruz de la Sierra",
+  "name": "TRYP by Wyndham Santa Cruz",
+  "address": "9 Este 4, Santa Cruz de la Sierra, Bolívia",
+  "city": "Santa Cruz de la Sierra",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -17.7651726,
+    "longitude": -63.1951568
+  },
+  "rating": 4.6,
+  "ratingCount": 179,
+  "website": "https://www.wyndhamhotels.com/es-xl/tryp/santa-cruz-de-la-sierra-bolivia/tryp-santa-cruz/overview?CID=LC:v6v3hkulmqj2jri:54969&iata=00093796",
+  "phone": "+591 3 3412900",
+  "summary": "Quartos casuais com cozinha em um hotel all-suites informal com restaurante e piscina na cobertura.",
+  "googleMaps": "https://maps.google.com/?cid=9118500548938820483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJoS7FZazn8ZMRg-uz9-9ri34",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/tryp-by-wyndham-santa-cruz/1.jpg",
+      "width": 600,
+      "height": 400,
+      "credit": "TRYP by Wyndham Santa Cruz",
+      "creditUri": "https://maps.google.com/maps/contrib/111445444832315305761"
+    },
+    {
+      "file": "/hoteis/tryp-by-wyndham-santa-cruz/2.jpg",
+      "width": 600,
+      "height": 400,
+      "credit": "TRYP by Wyndham Santa Cruz",
+      "creditUri": "https://maps.google.com/maps/contrib/111445444832315305761"
+    },
+    {
+      "file": "/hoteis/tryp-by-wyndham-santa-cruz/3.jpg",
+      "width": 2268,
+      "height": 4032,
+      "credit": "Carlita Hurt",
+      "creditUri": "https://maps.google.com/maps/contrib/100410356538701582353"
+    },
+    {
+      "file": "/hoteis/tryp-by-wyndham-santa-cruz/4.jpg",
+      "width": 600,
+      "height": 400,
+      "credit": "TRYP by Wyndham Santa Cruz",
+      "creditUri": "https://maps.google.com/maps/contrib/111445444832315305761"
+    },
+    {
+      "file": "/hoteis/tryp-by-wyndham-santa-cruz/5.jpg",
+      "width": 711,
+      "height": 400,
+      "credit": "TRYP by Wyndham Santa Cruz",
+      "creditUri": "https://maps.google.com/maps/contrib/111445444832315305761"
+    },
+    {
+      "file": "/hoteis/tryp-by-wyndham-santa-cruz/6.jpg",
+      "width": 600,
+      "height": 400,
+      "credit": "TRYP by Wyndham Santa Cruz",
+      "creditUri": "https://maps.google.com/maps/contrib/111445444832315305761"
+    }
+  ]
+}

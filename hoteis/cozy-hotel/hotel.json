@@ -1,0 +1,63 @@
+{
+  "query": "Cozy Hotel KL Sentral Kuala Lumpur",
+  "name": "Cozy Hotel",
+  "address": "27, Jalan Thambipillay, Brickfields, 50470 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malásia",
+  "city": "Kuala Lumpur",
+  "country": "Malásia",
+  "location": {
+    "latitude": 3.1325099000000005,
+    "longitude": 101.68831999999999
+  },
+  "rating": 4.2,
+  "ratingCount": 895,
+  "website": "https://cozy-kl-sentral.hotels-kualalumpur.com/en/",
+  "phone": "+60 16-215 0400",
+  "summary": "Unassuming budget lodging offering straightforward rooms with minifridges & flat-screens.",
+  "googleMaps": "https://maps.google.com/?cid=14271282124788884023&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJaXC0wsFJzDERN2Js4XrHDcY",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/cozy-hotel/1.jpg",
+      "width": 3723,
+      "height": 2334,
+      "credit": "Cozy Hotel @ KL Sentral",
+      "creditUri": "https://maps.google.com/maps/contrib/109319885277629848683"
+    },
+    {
+      "file": "/hoteis/cozy-hotel/2.jpg",
+      "width": 3840,
+      "height": 2160,
+      "credit": "Cozy Hotel @ KL Sentral",
+      "creditUri": "https://maps.google.com/maps/contrib/109319885277629848683"
+    },
+    {
+      "file": "/hoteis/cozy-hotel/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Cozy Hotel @ KL Sentral",
+      "creditUri": "https://maps.google.com/maps/contrib/109319885277629848683"
+    },
+    {
+      "file": "/hoteis/cozy-hotel/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Cozy Hotel @ KL Sentral",
+      "creditUri": "https://maps.google.com/maps/contrib/109319885277629848683"
+    },
+    {
+      "file": "/hoteis/cozy-hotel/5.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Cozy Hotel @ KL Sentral",
+      "creditUri": "https://maps.google.com/maps/contrib/109319885277629848683"
+    },
+    {
+      "file": "/hoteis/cozy-hotel/6.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "羅主任",
+      "creditUri": "https://maps.google.com/maps/contrib/102877838678799564412"
+    }
+  ]
+}

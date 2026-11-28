@@ -1,0 +1,61 @@
+{
+  "query": "Hotel Rey David Uyuni",
+  "name": "Hotel Rey David",
+  "address": "Av. Potosí 734, Uyuni, Bolívia",
+  "city": "Uyuni",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -20.459126599999998,
+    "longitude": -66.820804
+  },
+  "rating": 4.4,
+  "ratingCount": 127,
+  "phone": "+591 74250556",
+  "googleMaps": "https://maps.google.com/?cid=11490126813254530671&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJHZocys27_5MRbzY6mHUhdZ8",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-rey-david/1.jpg",
+      "width": 912,
+      "height": 672,
+      "credit": "Hotel Rey David",
+      "creditUri": "https://maps.google.com/maps/contrib/100699674800584083771"
+    },
+    {
+      "file": "/hoteis/hotel-rey-david/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Giramondo",
+      "creditUri": "https://maps.google.com/maps/contrib/111930433382930889999"
+    },
+    {
+      "file": "/hoteis/hotel-rey-david/3.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Eric Scott",
+      "creditUri": "https://maps.google.com/maps/contrib/103850219386214874807"
+    },
+    {
+      "file": "/hoteis/hotel-rey-david/4.jpg",
+      "width": 1156,
+      "height": 867,
+      "credit": "Hotel Rey David",
+      "creditUri": "https://maps.google.com/maps/contrib/100699674800584083771"
+    },
+    {
+      "file": "/hoteis/hotel-rey-david/5.jpg",
+      "width": 960,
+      "height": 540,
+      "credit": "Hotel Rey David",
+      "creditUri": "https://maps.google.com/maps/contrib/100699674800584083771"
+    },
+    {
+      "file": "/hoteis/hotel-rey-david/6.jpg",
+      "width": 878,
+      "height": 666,
+      "credit": "Hotel Rey David",
+      "creditUri": "https://maps.google.com/maps/contrib/100699674800584083771"
+    }
+  ]
+}

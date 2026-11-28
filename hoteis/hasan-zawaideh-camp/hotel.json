@@ -1,0 +1,79 @@
+{
+  "query": "Hasan Zawaideh Camp Wadi Rum",
+  "name": "Hasan Zawaideh Camp",
+  "address": "Wadi Rum Protected Area, Ad-Disah, Jordânia",
+  "city": "Ad-Disah",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 29.6600148,
+    "longitude": 35.4870838
+  },
+  "rating": 4.5,
+  "ratingCount": 2288,
+  "website": "https://www.hasanzawaidehcamp.com/",
+  "phone": "+962 7 9631 8530",
+  "summary": "Unpretentious cabins & permanent tents in the desert, plus breakfast, dinner & tours.",
+  "googleMaps": "https://maps.google.com/?cid=7804851172268202472&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJW2mNj3XsABUR6FnWD8pmUGw",
+  "otherMatches": [
+    "hasan zawaideh luxury camp 2 — Wadi Rum Protected Area, Wadi Rum Village, Jordânia"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/hasan-zawaideh-camp/1.jpg",
+      "width": 1448,
+      "height": 1086,
+      "credit": "Hasan Zawaideh Camp",
+      "creditUri": "https://maps.google.com/maps/contrib/109156525021145592017"
+    },
+    {
+      "file": "/hoteis/hasan-zawaideh-camp/2.jpg",
+      "width": 1448,
+      "height": 1086,
+      "credit": "Hasan Zawaideh Camp",
+      "creditUri": "https://maps.google.com/maps/contrib/109156525021145592017"
+    },
+    {
+      "file": "/hoteis/hasan-zawaideh-camp/3.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Daniele Calisti",
+      "creditUri": "https://maps.google.com/maps/contrib/115101312839239722268"
+    },
+    {
+      "file": "/hoteis/hasan-zawaideh-camp/4.jpg",
+      "width": 1448,
+      "height": 1086,
+      "credit": "Hasan Zawaideh Camp",
+      "creditUri": "https://maps.google.com/maps/contrib/109156525021145592017"
+    },
+    {
+      "file": "/hoteis/hasan-zawaideh-camp/5.jpg",
+      "width": 1448,
+      "height": 1086,
+      "credit": "Hasan Zawaideh Camp",
+      "creditUri": "https://maps.google.com/maps/contrib/109156525021145592017"
+    },
+    {
+      "file": "/hoteis/hasan-zawaideh-camp/6.jpg",
+      "width": 1080,
+      "height": 718,
+      "credit": "Hasan Zawaideh Camp",
+      "creditUri": "https://maps.google.com/maps/contrib/109156525021145592017"
+    },
+    {
+      "file": "/hoteis/hasan-zawaideh-camp/7.jpg",
+      "width": 1448,
+      "height": 1086,
+      "credit": "Hasan Zawaideh Camp",
+      "creditUri": "https://maps.google.com/maps/contrib/109156525021145592017"
+    },
+    {
+      "file": "/hoteis/hasan-zawaideh-camp/8.jpg",
+      "width": 2048,
+      "height": 1578,
+      "credit": "Hasan Zawaideh Camp",
+      "creditUri": "https://maps.google.com/maps/contrib/109156525021145592017"
+    }
+  ]
+}

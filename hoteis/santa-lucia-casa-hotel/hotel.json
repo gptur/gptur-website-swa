@@ -1,0 +1,64 @@
+{
+  "query": "Santa Lucia Casa Hotel Villa de Leyva",
+  "name": "Santa Lucía Casa Hotel",
+  "address": "Cl. 10 #8-74, Villa de Leyva, Boyacá, Colômbia",
+  "city": "Villa de Leyva",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 5.6324897,
+    "longitude": -73.52702359999999
+  },
+  "rating": 4.5,
+  "ratingCount": 102,
+  "phone": "+57 313 8801022",
+  "googleMaps": "https://maps.google.com/?cid=6671983565194094866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJHTflLifXQY4REmmj7rOll1w",
+  "otherMatches": [
+    "Casa Hospedaje Santa Lucia de la Villa — Cra. 10 #8a - 40, Villa de Leyva, Boyacá, Colômbia",
+    "Hospedaje Santa Lucia de la Villa — Cl. 10A #10 08, Villa de Leyva, Boyacá, Colômbia"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/santa-lucia-casa-hotel/1.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "SANTA LUCÍA CASA HOTEL",
+      "creditUri": "https://maps.google.com/maps/contrib/101535366009248824206"
+    },
+    {
+      "file": "/hoteis/santa-lucia-casa-hotel/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "SANTA LUCÍA CASA HOTEL",
+      "creditUri": "https://maps.google.com/maps/contrib/101535366009248824206"
+    },
+    {
+      "file": "/hoteis/santa-lucia-casa-hotel/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "SANTA LUCÍA CASA HOTEL",
+      "creditUri": "https://maps.google.com/maps/contrib/101535366009248824206"
+    },
+    {
+      "file": "/hoteis/santa-lucia-casa-hotel/4.jpg",
+      "width": 1024,
+      "height": 768,
+      "credit": "SANTA LUCÍA CASA HOTEL",
+      "creditUri": "https://maps.google.com/maps/contrib/101535366009248824206"
+    },
+    {
+      "file": "/hoteis/santa-lucia-casa-hotel/5.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "SANTA LUCÍA CASA HOTEL",
+      "creditUri": "https://maps.google.com/maps/contrib/101535366009248824206"
+    },
+    {
+      "file": "/hoteis/santa-lucia-casa-hotel/6.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "SANTA LUCÍA CASA HOTEL",
+      "creditUri": "https://maps.google.com/maps/contrib/101535366009248824206"
+    }
+  ]
+}

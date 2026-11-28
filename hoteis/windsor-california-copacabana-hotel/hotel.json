@@ -1,0 +1,63 @@
+{
+  "query": "Windsor California Copacabana Rio de Janeiro",
+  "name": "Windsor California Copacabana Hotel",
+  "address": "Av. Atlântica, 2616 - Copacabana, Rio de Janeiro - RJ, 22041-001, Brasil",
+  "city": "Rio de Janeiro",
+  "country": "Brasil",
+  "location": {
+    "latitude": -22.972351000000003,
+    "longitude": -43.185863499999996
+  },
+  "rating": 4.6,
+  "ratingCount": 2013,
+  "website": "http://windsorhoteis.com/hotel/windsor-california-copacabana/",
+  "phone": "+55 21 2195-5600",
+  "summary": "Quartos tranquilos em hotel informal com vista para o mar, restaurante e piscina externa na cobertura.",
+  "googleMaps": "https://maps.google.com/?cid=3817083221299637168&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJY3RDCUXVmwARsCurS_cA-TQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/windsor-california-copacabana-hotel/1.jpg",
+      "width": 3543,
+      "height": 2362,
+      "credit": "Windsor California Copacabana Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110324162544630366469"
+    },
+    {
+      "file": "/hoteis/windsor-california-copacabana-hotel/2.jpg",
+      "width": 4624,
+      "height": 3468,
+      "credit": "Fred Sin",
+      "creditUri": "https://maps.google.com/maps/contrib/105633127081815998968"
+    },
+    {
+      "file": "/hoteis/windsor-california-copacabana-hotel/3.jpg",
+      "width": 3543,
+      "height": 2362,
+      "credit": "Windsor California Copacabana Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110324162544630366469"
+    },
+    {
+      "file": "/hoteis/windsor-california-copacabana-hotel/4.jpg",
+      "width": 3543,
+      "height": 2362,
+      "credit": "Windsor California Copacabana Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110324162544630366469"
+    },
+    {
+      "file": "/hoteis/windsor-california-copacabana-hotel/5.jpg",
+      "width": 3543,
+      "height": 2362,
+      "credit": "Windsor California Copacabana Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110324162544630366469"
+    },
+    {
+      "file": "/hoteis/windsor-california-copacabana-hotel/6.jpg",
+      "width": 3543,
+      "height": 2362,
+      "credit": "Windsor California Copacabana Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110324162544630366469"
+    }
+  ]
+}

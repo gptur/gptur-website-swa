@@ -1,0 +1,63 @@
+{
+  "query": "GHL San Lazaro Art Hotel Cartagena",
+  "name": "GHL San Lázaro Art Hotel",
+  "address": "El Espinal, Cra. 17 #31A-20, Espinal, Cartagena de Indias, Bolívar, Colômbia",
+  "city": "Cartagena de Indias",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 10.4234714,
+    "longitude": -75.5400605
+  },
+  "rating": 4.5,
+  "ratingCount": 735,
+  "website": "https://www.sanlazaroarthotel.com/?partner=4153utm_source=google&utm_medium=organic&utm_campaign=MyBusiness&utm",
+  "phone": "+57 605 6475000",
+  "summary": "Hotel casual, em frente ao castelo. Café da manhã incluso, restaurante e piscina externa na cobertura.",
+  "googleMaps": "https://maps.google.com/?cid=9566287948188436473&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJCbOMOZ0v9o4R-UffWjRIwoQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/ghl-san-lazaro-art-hotel/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "GHL San Lázaro Art Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/101499605375625063980"
+    },
+    {
+      "file": "/hoteis/ghl-san-lazaro-art-hotel/2.jpg",
+      "width": 4000,
+      "height": 2250,
+      "credit": "JARLAN ROMERO LAMBIS",
+      "creditUri": "https://maps.google.com/maps/contrib/110516843340219399168"
+    },
+    {
+      "file": "/hoteis/ghl-san-lazaro-art-hotel/3.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "GHL San Lázaro Art Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/101499605375625063980"
+    },
+    {
+      "file": "/hoteis/ghl-san-lazaro-art-hotel/4.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "GHL San Lázaro Art Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/101499605375625063980"
+    },
+    {
+      "file": "/hoteis/ghl-san-lazaro-art-hotel/5.jpg",
+      "width": 960,
+      "height": 540,
+      "credit": "Hotel San Lázaro Lifestyle",
+      "creditUri": "https://maps.google.com/maps/contrib/108784575796168744368"
+    },
+    {
+      "file": "/hoteis/ghl-san-lazaro-art-hotel/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "GHL San Lázaro Art Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/101499605375625063980"
+    }
+  ]
+}

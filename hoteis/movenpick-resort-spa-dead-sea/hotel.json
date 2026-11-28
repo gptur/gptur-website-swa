@@ -1,0 +1,77 @@
+{
+  "query": "Movenpick Resort & Spa Dead Sea Jordan",
+  "name": "Mövenpick Resort & Spa Dead Sea",
+  "address": "Dead Sea Road, Swemeh, Jordânia",
+  "city": "Swemeh",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 31.717053999999997,
+    "longitude": 35.587433
+  },
+  "rating": 4.7,
+  "ratingCount": 20350,
+  "website": "https://movenpick.accor.com/en/middle-east/jordan/dead-sea/resort-dead-sea.html?merchantid=seo-maps-JO-B4P9&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&utm_content=Dead-Sea",
+  "phone": "+962 5 356 1111",
+  "summary": "Posh beachfront resort with 4 restaurants, 5 bars & a 6,000 sq m wellness center.",
+  "googleMaps": "https://maps.google.com/?cid=12776326966189164474&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJO6f3SCifBBURugfzEa-hTrE",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/movenpick-resort-spa-dead-sea/1.jpg",
+      "width": 1700,
+      "height": 956,
+      "credit": "Mövenpick Resort & Spa Dead Sea",
+      "creditUri": "https://maps.google.com/maps/contrib/105134712576801558703"
+    },
+    {
+      "file": "/hoteis/movenpick-resort-spa-dead-sea/2.jpg",
+      "width": 4800,
+      "height": 2929,
+      "credit": "Mövenpick Resort & Spa Dead Sea",
+      "creditUri": "https://maps.google.com/maps/contrib/105134712576801558703"
+    },
+    {
+      "file": "/hoteis/movenpick-resort-spa-dead-sea/3.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "Mövenpick Resort & Spa Dead Sea",
+      "creditUri": "https://maps.google.com/maps/contrib/105134712576801558703"
+    },
+    {
+      "file": "/hoteis/movenpick-resort-spa-dead-sea/4.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "Mövenpick Resort & Spa Dead Sea",
+      "creditUri": "https://maps.google.com/maps/contrib/105134712576801558703"
+    },
+    {
+      "file": "/hoteis/movenpick-resort-spa-dead-sea/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Mövenpick Resort & Spa Dead Sea",
+      "creditUri": "https://maps.google.com/maps/contrib/105134712576801558703"
+    },
+    {
+      "file": "/hoteis/movenpick-resort-spa-dead-sea/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Mövenpick Resort & Spa Dead Sea",
+      "creditUri": "https://maps.google.com/maps/contrib/105134712576801558703"
+    },
+    {
+      "file": "/hoteis/movenpick-resort-spa-dead-sea/7.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Mövenpick Resort & Spa Dead Sea",
+      "creditUri": "https://maps.google.com/maps/contrib/105134712576801558703"
+    },
+    {
+      "file": "/hoteis/movenpick-resort-spa-dead-sea/8.jpg",
+      "width": 4053,
+      "height": 3027,
+      "credit": "Mövenpick Resort & Spa Dead Sea",
+      "creditUri": "https://maps.google.com/maps/contrib/105134712576801558703"
+    }
+  ]
+}

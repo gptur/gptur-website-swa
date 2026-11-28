@@ -1,0 +1,63 @@
+{
+  "query": "Hilton Cabo Verde Sal Resort Santa Maria, Sal",
+  "name": "Hilton Cabo Verde Sal Resort",
+  "address": "H3WM+29M, Avenida dos Hoteis, Santa Maria 4111, Cabo Verde",
+  "city": "Santa Maria",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 16.5949955,
+    "longitude": -22.917014299999998
+  },
+  "rating": 4.4,
+  "ratingCount": 1957,
+  "website": "https://www.hilton.com/en/hotels/sidcvhi-hilton-cabo-verde-sal-resort/?SEO_id=GMB-EMEA-HI-SIDCVHI",
+  "phone": "+238 334 44 44",
+  "summary": "Upmarket beach resort with a spa, an outdoor pool & a casino, plus dining & event/wedding venues.",
+  "googleMaps": "https://maps.google.com/?cid=1105689836773157660&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ0SdtyHJcSwkRHKufYAwzWA8",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hilton-cabo-verde-sal-resort/1.jpg",
+      "width": 2842,
+      "height": 1756,
+      "credit": "Hilton Cabo Verde Sal Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117912311758205285918"
+    },
+    {
+      "file": "/hoteis/hilton-cabo-verde-sal-resort/2.jpg",
+      "width": 2996,
+      "height": 2000,
+      "credit": "Hilton Cabo Verde Sal Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117912311758205285918"
+    },
+    {
+      "file": "/hoteis/hilton-cabo-verde-sal-resort/3.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Hilton Cabo Verde Sal Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117912311758205285918"
+    },
+    {
+      "file": "/hoteis/hilton-cabo-verde-sal-resort/4.jpg",
+      "width": 2500,
+      "height": 1668,
+      "credit": "Hilton Cabo Verde Sal Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117912311758205285918"
+    },
+    {
+      "file": "/hoteis/hilton-cabo-verde-sal-resort/5.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Hilton Cabo Verde Sal Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117912311758205285918"
+    },
+    {
+      "file": "/hoteis/hilton-cabo-verde-sal-resort/6.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Hilton Cabo Verde Sal Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/117912311758205285918"
+    }
+  ]
+}

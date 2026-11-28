@@ -1,0 +1,49 @@
+{
+  "query": "Hotel de Sal Atipax Uyuni",
+  "name": "HOTEL DE SAL ATIPAX",
+  "address": "CALLE MEXICO ESQUINA, Junín S/N, Uyuni, Bolívia",
+  "city": "Uyuni",
+  "country": "Bolívia",
+  "location": {
+    "latitude": -20.453816,
+    "longitude": -66.823228
+  },
+  "rating": 4.3,
+  "ratingCount": 6,
+  "phone": "+591 74226754",
+  "googleMaps": "https://maps.google.com/?cid=2088924358078265551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ84Gt18S6_5MRz3jq1aJZ_Rw",
+  "otherMatches": [
+    "HOTEL BOUTIQUE ATIPAX — Calle Mexico Esquina, Uyuni, Bolívia"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-de-sal-atipax/1.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Veronika Vasileva",
+      "creditUri": "https://maps.google.com/maps/contrib/103727549857579063760"
+    },
+    {
+      "file": "/hoteis/hotel-de-sal-atipax/2.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Veronika Vasileva",
+      "creditUri": "https://maps.google.com/maps/contrib/103727549857579063760"
+    },
+    {
+      "file": "/hoteis/hotel-de-sal-atipax/3.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Veronika Vasileva",
+      "creditUri": "https://maps.google.com/maps/contrib/103727549857579063760"
+    },
+    {
+      "file": "/hoteis/hotel-de-sal-atipax/4.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Veronika Vasileva",
+      "creditUri": "https://maps.google.com/maps/contrib/103727549857579063760"
+    }
+  ]
+}

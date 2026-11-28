@@ -1,0 +1,62 @@
+{
+  "query": "BON Tokyo Asakusa Tokyo",
+  "name": "BON Tokyo Asakusa",
+  "address": "1-chōme-10-12 Azumabashi, Sumida City, Tokyo 130-0001, Japão",
+  "city": "Sumida City",
+  "country": "Japão",
+  "location": {
+    "latitude": 35.7081246,
+    "longitude": 139.7992494
+  },
+  "rating": 4.3,
+  "ratingCount": 144,
+  "website": "https://www.bon-lodging.com/bon-tokyo-asakusa/",
+  "phone": "+81 3-5608-2542",
+  "googleMaps": "https://maps.google.com/?cid=4810270307101483137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJo8F9c-GPGGARgaBkwFuDwUI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/bon-tokyo-asakusa/1.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Foster Mak",
+      "creditUri": "https://maps.google.com/maps/contrib/115737220958786886993"
+    },
+    {
+      "file": "/hoteis/bon-tokyo-asakusa/2.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "BON東京浅草",
+      "creditUri": "https://maps.google.com/maps/contrib/108924604333375261238"
+    },
+    {
+      "file": "/hoteis/bon-tokyo-asakusa/3.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "BON東京浅草",
+      "creditUri": "https://maps.google.com/maps/contrib/108924604333375261238"
+    },
+    {
+      "file": "/hoteis/bon-tokyo-asakusa/4.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "BON東京浅草",
+      "creditUri": "https://maps.google.com/maps/contrib/108924604333375261238"
+    },
+    {
+      "file": "/hoteis/bon-tokyo-asakusa/5.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "BON東京浅草",
+      "creditUri": "https://maps.google.com/maps/contrib/108924604333375261238"
+    },
+    {
+      "file": "/hoteis/bon-tokyo-asakusa/6.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "BON東京浅草",
+      "creditUri": "https://maps.google.com/maps/contrib/108924604333375261238"
+    }
+  ]
+}

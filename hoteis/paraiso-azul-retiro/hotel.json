@@ -1,0 +1,28 @@
+{
+  "query": "Paraíso Azul Retiro Ilha Grande",
+  "name": "Paraíso Azul Retiro",
+  "address": "Praia Pequena da Freguesia de Santana, Lagoa Azul - Freguesia de Santana, Ilha Grande (Rio de Janeiro) - RJ, 28800-000, Brasil",
+  "city": "Ilha Grande (Rio de Janeiro)",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.0937861,
+    "longitude": -44.2405915
+  },
+  "rating": 4.8,
+  "ratingCount": 643,
+  "website": "http://www.paraisoazul.com.br/",
+  "phone": "+55 24 99831-0053",
+  "summary": "Acomodações aconchegantes em um hotel rústico e tranquilo com vista para o mar, piscina e sala de ioga.",
+  "googleMaps": "https://maps.google.com/?cid=14005620894098546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJC_s7_nxanAARcmRAugnCMQA",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/paraiso-azul-retiro/1.jpg",
+      "width": 1600,
+      "height": 1066,
+      "credit": "Paraíso Azul Retiro",
+      "creditUri": "https://maps.google.com/maps/contrib/111272272187575932036"
+    }
+  ]
+}

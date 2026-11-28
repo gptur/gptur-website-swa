@@ -1,0 +1,62 @@
+{
+  "query": "Alma San Juan Autograph Collection San Juan Puerto Rico",
+  "name": "Alma San Juan",
+  "address": "405 C. de San Francisco, San Juan, 00901, Porto Rico",
+  "city": "San Juan",
+  "country": "Porto Rico",
+  "location": {
+    "latitude": 18.4665774,
+    "longitude": -66.1122283
+  },
+  "rating": 4,
+  "ratingCount": 199,
+  "website": "https://www.marriott.com/en-us/hotels/sjuao-alma-san-juan-puerto-rico-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+  "phone": "+1 787-476-9998",
+  "googleMaps": "https://maps.google.com/?cid=13158566658743634429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJRSFgkfBvA4wR_Ym2t6ienLY",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/alma-san-juan/1.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Alma San Juan, Puerto Rico, Autograph Collection",
+      "creditUri": "https://maps.google.com/maps/contrib/112970966016160440689"
+    },
+    {
+      "file": "/hoteis/alma-san-juan/2.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Alma San Juan, Puerto Rico, Autograph Collection",
+      "creditUri": "https://maps.google.com/maps/contrib/112970966016160440689"
+    },
+    {
+      "file": "/hoteis/alma-san-juan/3.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Alma San Juan, Puerto Rico, Autograph Collection",
+      "creditUri": "https://maps.google.com/maps/contrib/112970966016160440689"
+    },
+    {
+      "file": "/hoteis/alma-san-juan/4.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Alma San Juan, Puerto Rico, Autograph Collection",
+      "creditUri": "https://maps.google.com/maps/contrib/112970966016160440689"
+    },
+    {
+      "file": "/hoteis/alma-san-juan/5.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Alma San Juan, Puerto Rico, Autograph Collection",
+      "creditUri": "https://maps.google.com/maps/contrib/112970966016160440689"
+    },
+    {
+      "file": "/hoteis/alma-san-juan/6.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Alma San Juan, Puerto Rico, Autograph Collection",
+      "creditUri": "https://maps.google.com/maps/contrib/112970966016160440689"
+    }
+  ]
+}

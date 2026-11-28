@@ -1,0 +1,62 @@
+{
+  "query": "Sensations Eco-Chic Hotel Pwani Mchangani Zanzibar",
+  "name": "Sensations Eco-Chic Hotel",
+  "address": "20, Pwani Mchangani, Tanzânia",
+  "city": "Pwani Mchangani",
+  "country": "Tanzânia",
+  "location": {
+    "latitude": -5.910486,
+    "longitude": 39.3553084
+  },
+  "rating": 4.6,
+  "ratingCount": 236,
+  "website": "https://www.sensations-zanzibar.com/?utm_source=google&utm_medium=organic&utm_campaign=googlemybusiness",
+  "phone": "+255 773 313 030",
+  "googleMaps": "https://maps.google.com/?cid=13362123705905785434&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJYROzA6bXQhgRWipXB7fMb7k",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/sensations-eco-chic-hotel/1.jpg",
+      "width": 1647,
+      "height": 1024,
+      "credit": "Sensations Eco-Chic Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107447985615980285434"
+    },
+    {
+      "file": "/hoteis/sensations-eco-chic-hotel/2.jpg",
+      "width": 1517,
+      "height": 1024,
+      "credit": "Sensations Eco-Chic Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107447985615980285434"
+    },
+    {
+      "file": "/hoteis/sensations-eco-chic-hotel/3.jpg",
+      "width": 2048,
+      "height": 1366,
+      "credit": "Sensations Eco-Chic Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107447985615980285434"
+    },
+    {
+      "file": "/hoteis/sensations-eco-chic-hotel/4.jpg",
+      "width": 1510,
+      "height": 1024,
+      "credit": "Sensations Eco-Chic Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107447985615980285434"
+    },
+    {
+      "file": "/hoteis/sensations-eco-chic-hotel/5.jpg",
+      "width": 1434,
+      "height": 1024,
+      "credit": "Sensations Eco-Chic Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107447985615980285434"
+    },
+    {
+      "file": "/hoteis/sensations-eco-chic-hotel/6.jpg",
+      "width": 1080,
+      "height": 723,
+      "credit": "Sensations Eco-Chic Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107447985615980285434"
+    }
+  ]
+}

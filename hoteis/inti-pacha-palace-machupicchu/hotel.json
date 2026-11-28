@@ -1,0 +1,62 @@
+{
+  "query": "Inti Pacha Palace Machupicchu Aguas Calientes",
+  "name": "Inti Pacha Palace Machupicchu",
+  "address": "Aymuraypa Tikan 112, Aguas Calientes 08681, Peru",
+  "city": "Aguas Calientes",
+  "country": "Peru",
+  "location": {
+    "latitude": -13.1557999,
+    "longitude": -72.5233138
+  },
+  "rating": 3.8,
+  "ratingCount": 114,
+  "website": "https://www.booking.com/hotel/pe/eco-machu-picchu-pueblo.en-gb.html?label=gen173nr-1BCAsosQFCF2Vjby1tYWNodS1waWNjaHUtcHVlYmxvSDNYBGixAYgBAZgBCbgBGMgBDNgBAegBAYgCAagCBLgC7eGerwbAAgHSAiRiOTc3NjU0OS1mMDMzLTQ4NDQtYjQ1Zi1mNTg0ODI5NTdhMGHYAgXgAgE&sid=92e96e553b90a4762160fdecc37e3d1d&dist=0&keep_landing=1&sb_price_type=total&type=total&",
+  "phone": "+51 900 208 759",
+  "googleMaps": "https://maps.google.com/?cid=6291328481397237582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJoZYcVbmbbZERTuf6wutJT1c",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/inti-pacha-palace-machupicchu/1.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Inti Pacha Palace Machupicchu",
+      "creditUri": "https://maps.google.com/maps/contrib/115770744726574287535"
+    },
+    {
+      "file": "/hoteis/inti-pacha-palace-machupicchu/2.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Inti Pacha Palace Machupicchu",
+      "creditUri": "https://maps.google.com/maps/contrib/115770744726574287535"
+    },
+    {
+      "file": "/hoteis/inti-pacha-palace-machupicchu/3.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Inti Pacha Palace Machupicchu",
+      "creditUri": "https://maps.google.com/maps/contrib/115770744726574287535"
+    },
+    {
+      "file": "/hoteis/inti-pacha-palace-machupicchu/4.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Inti Pacha Palace Machupicchu",
+      "creditUri": "https://maps.google.com/maps/contrib/115770744726574287535"
+    },
+    {
+      "file": "/hoteis/inti-pacha-palace-machupicchu/5.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Inti Pacha Palace Machupicchu",
+      "creditUri": "https://maps.google.com/maps/contrib/115770744726574287535"
+    },
+    {
+      "file": "/hoteis/inti-pacha-palace-machupicchu/6.jpg",
+      "width": 4624,
+      "height": 3468,
+      "credit": "Inti Pacha Palace Machupicchu",
+      "creditUri": "https://maps.google.com/maps/contrib/115770744726574287535"
+    }
+  ]
+}

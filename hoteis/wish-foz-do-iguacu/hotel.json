@@ -1,0 +1,63 @@
+{
+  "query": "Wish Foz do Iguaçu Foz do Iguaçu",
+  "name": "Wish Foz do Iguaçu",
+  "address": "Av. das Cataratas, 6845 - Tamandua, Foz do Iguaçu - PR, 85853-000, Brasil",
+  "city": "Foz do Iguaçu",
+  "country": "Brasil",
+  "location": {
+    "latitude": -25.5805632,
+    "longitude": -54.519928900000004
+  },
+  "rating": 4.7,
+  "ratingCount": 8295,
+  "website": "https://www.grupowish.com/wish-foz-do-iguacu-resort",
+  "phone": "+55 45 3521-3400",
+  "summary": "Quartos refinados em um resort de golfe sofisticado com restaurante de sushi e piscinas externas.",
+  "googleMaps": "https://maps.google.com/?cid=5873999287107807385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJcYi-TGSU9pQRmWj11jqjhFE",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/wish-foz-do-iguacu/1.jpg",
+      "width": 3543,
+      "height": 2365,
+      "credit": "Wish Foz do Iguaçu Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/104057370737096493835"
+    },
+    {
+      "file": "/hoteis/wish-foz-do-iguacu/2.jpg",
+      "width": 3543,
+      "height": 2365,
+      "credit": "Wish Foz do Iguaçu Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/104057370737096493835"
+    },
+    {
+      "file": "/hoteis/wish-foz-do-iguacu/3.jpg",
+      "width": 4800,
+      "height": 3599,
+      "credit": "Carmen Alemany",
+      "creditUri": "https://maps.google.com/maps/contrib/114005649685167280697"
+    },
+    {
+      "file": "/hoteis/wish-foz-do-iguacu/4.jpg",
+      "width": 3543,
+      "height": 2365,
+      "credit": "Wish Foz do Iguaçu Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/104057370737096493835"
+    },
+    {
+      "file": "/hoteis/wish-foz-do-iguacu/5.jpg",
+      "width": 3543,
+      "height": 2365,
+      "credit": "Wish Foz do Iguaçu Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/104057370737096493835"
+    },
+    {
+      "file": "/hoteis/wish-foz-do-iguacu/6.jpg",
+      "width": 3543,
+      "height": 2365,
+      "credit": "Wish Foz do Iguaçu Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/104057370737096493835"
+    }
+  ]
+}

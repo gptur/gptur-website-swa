@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Bristol Oslo Oslo",
+  "name": "Hotel Bristol",
+  "address": "Kristian IVs gate 7, 0164 Oslo, Noruega",
+  "city": "Oslo",
+  "country": "Noruega",
+  "location": {
+    "latitude": 59.91532169999999,
+    "longitude": 10.7393716
+  },
+  "rating": 4.5,
+  "ratingCount": 2329,
+  "website": "https://hotelbristol.no/?utm_source=google&utm_medium=infoboks&utm_campaign=GMB&utm_source=google&utm_medium=organic&utm_campaign=google-business-profile&utm_content=website",
+  "phone": "+47 22 82 60 00",
+  "summary": "Elegant rooms & suites in a refined lodging featuring 2 restaurants, 2 bars & a spa.",
+  "googleMaps": "https://maps.google.com/?cid=16865445524411098811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJyRUfGn1uQUYRu6Y59VgZDuo",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-bristol/1.jpg",
+      "width": 512,
+      "height": 768,
+      "credit": "Hotel Bristol",
+      "creditUri": "https://maps.google.com/maps/contrib/110960574478820293705"
+    },
+    {
+      "file": "/hoteis/hotel-bristol/2.jpg",
+      "width": 2048,
+      "height": 1367,
+      "credit": "Hotel Bristol",
+      "creditUri": "https://maps.google.com/maps/contrib/110960574478820293705"
+    },
+    {
+      "file": "/hoteis/hotel-bristol/3.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Hotel Bristol",
+      "creditUri": "https://maps.google.com/maps/contrib/110960574478820293705"
+    },
+    {
+      "file": "/hoteis/hotel-bristol/4.jpg",
+      "width": 4800,
+      "height": 3405,
+      "credit": "Hotel Bristol",
+      "creditUri": "https://maps.google.com/maps/contrib/110960574478820293705"
+    },
+    {
+      "file": "/hoteis/hotel-bristol/5.jpg",
+      "width": 2000,
+      "height": 3000,
+      "credit": "Hotel Bristol",
+      "creditUri": "https://maps.google.com/maps/contrib/110960574478820293705"
+    },
+    {
+      "file": "/hoteis/hotel-bristol/6.jpg",
+      "width": 1600,
+      "height": 1600,
+      "credit": "Hotel Bristol",
+      "creditUri": "https://maps.google.com/maps/contrib/110960574478820293705"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "query": "Ouril Mindelo Mindelo",
+  "name": "Ouril Hotel Mindelo",
+  "address": "Mindelo, Cabo Verde",
+  "city": "Mindelo",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 16.8891244,
+    "longitude": -24.9918718
+  },
+  "rating": 4.2,
+  "ratingCount": 289,
+  "website": "https://www.ourilhotel.com/ouril-hotel-mindelo/hotels/ouril-mindelo",
+  "phone": "+238 232 44 88",
+  "googleMaps": "https://maps.google.com/?cid=2382480998045597310&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJqeSYRGcfTwkRfj6gRNhFECE",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/ouril-hotel-mindelo/1.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "Ouril Hotel Mindelo",
+      "creditUri": "https://maps.google.com/maps/contrib/103076679418112471270"
+    },
+    {
+      "file": "/hoteis/ouril-hotel-mindelo/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Ouril Hotel Mindelo",
+      "creditUri": "https://maps.google.com/maps/contrib/103076679418112471270"
+    },
+    {
+      "file": "/hoteis/ouril-hotel-mindelo/3.jpg",
+      "width": 4000,
+      "height": 2252,
+      "credit": "Mariska Vos",
+      "creditUri": "https://maps.google.com/maps/contrib/106650785460763903851"
+    },
+    {
+      "file": "/hoteis/ouril-hotel-mindelo/4.jpg",
+      "width": 960,
+      "height": 720,
+      "credit": "Ouril Hotel Mindelo",
+      "creditUri": "https://maps.google.com/maps/contrib/103076679418112471270"
+    },
+    {
+      "file": "/hoteis/ouril-hotel-mindelo/5.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Ouril Hotel Mindelo",
+      "creditUri": "https://maps.google.com/maps/contrib/103076679418112471270"
+    },
+    {
+      "file": "/hoteis/ouril-hotel-mindelo/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Ouril Hotel Mindelo",
+      "creditUri": "https://maps.google.com/maps/contrib/103076679418112471270"
+    }
+  ]
+}

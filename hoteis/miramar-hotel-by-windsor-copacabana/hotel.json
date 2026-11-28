@@ -1,0 +1,91 @@
+{
+  "query": "Miramar by Windsor Copacabana Rio de Janeiro",
+  "name": "Miramar Hotel by Windsor Copacabana",
+  "address": "Av. Atlântica, 3668 - Copacabana, Rio de Janeiro - RJ, 22070-001, Brasil",
+  "city": "Rio de Janeiro",
+  "country": "Brasil",
+  "location": {
+    "latitude": -22.9809171,
+    "longitude": -43.190304499999996
+  },
+  "rating": 4.6,
+  "ratingCount": 3017,
+  "website": "https://windsorhoteis.com/hotel/miramar-by-windsor-copacabana/",
+  "phone": "+55 21 2195-6200",
+  "summary": "Quartos modernos em um hotel sofisticado de frente para o mar, com spa e piscina na cobertura.",
+  "googleMaps": "https://maps.google.com/?cid=14249667443227087301&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJDW3Z2T7VmwARxdH_qAr9wMU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/1.jpg",
+      "width": 1700,
+      "height": 1199,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/2.jpg",
+      "width": 2500,
+      "height": 1616,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/3.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Waldbed",
+      "creditUri": "https://maps.google.com/maps/contrib/105453225970290235575"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/4.jpg",
+      "width": 3543,
+      "height": 2362,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/5.jpg",
+      "width": 3543,
+      "height": 2362,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/6.jpg",
+      "width": 3000,
+      "height": 1918,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/7.jpg",
+      "width": 2362,
+      "height": 3543,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/8.jpg",
+      "width": 2362,
+      "height": 3543,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/9.jpg",
+      "width": 3141,
+      "height": 4694,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    },
+    {
+      "file": "/hoteis/miramar-hotel-by-windsor-copacabana/10.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Miramar Hotel by Windsor Copacabana",
+      "creditUri": "https://maps.google.com/maps/contrib/102428735954760603893"
+    }
+  ]
+}

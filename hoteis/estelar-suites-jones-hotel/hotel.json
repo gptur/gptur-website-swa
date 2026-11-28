@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Estelar Suites Jones Bogota",
+  "name": "ESTELAR Suites Jones Hotel",
+  "address": "Cl. 61 #5-39, Chapinero, Bogotá, Cundinamarca, Colômbia",
+  "city": "Bogotá",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 4.6459432,
+    "longitude": -74.0602341
+  },
+  "rating": 4.7,
+  "ratingCount": 3658,
+  "website": "https://www.estelarsuitesjones.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness&utm_content=SuitesJones&partner=6458",
+  "phone": "+57 601 3468246",
+  "summary": "Warm lodging offering a restaurant & a bar, as well as a fitness center & breakfast.",
+  "googleMaps": "https://maps.google.com/?cid=14867171644820705634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJbcB6rziaP44RYlFMYNfNUs4",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/estelar-suites-jones-hotel/1.jpg",
+      "width": 901,
+      "height": 768,
+      "credit": "ESTELAR Suites Jones Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107126351881723838614"
+    },
+    {
+      "file": "/hoteis/estelar-suites-jones-hotel/2.jpg",
+      "width": 887,
+      "height": 591,
+      "credit": "ESTELAR Suites Jones Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107126351881723838614"
+    },
+    {
+      "file": "/hoteis/estelar-suites-jones-hotel/3.jpg",
+      "width": 3456,
+      "height": 4608,
+      "credit": "Diego Rivadeneira",
+      "creditUri": "https://maps.google.com/maps/contrib/109676863172018672796"
+    },
+    {
+      "file": "/hoteis/estelar-suites-jones-hotel/4.jpg",
+      "width": 887,
+      "height": 591,
+      "credit": "ESTELAR Suites Jones Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107126351881723838614"
+    },
+    {
+      "file": "/hoteis/estelar-suites-jones-hotel/5.jpg",
+      "width": 1024,
+      "height": 682,
+      "credit": "ESTELAR Suites Jones Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107126351881723838614"
+    },
+    {
+      "file": "/hoteis/estelar-suites-jones-hotel/6.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "ESTELAR Suites Jones Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107126351881723838614"
+    }
+  ]
+}

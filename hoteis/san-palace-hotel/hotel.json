@@ -1,0 +1,62 @@
+{
+  "query": "San Palace Hotel & Rooftop Hanoi",
+  "name": "San Palace Hotel",
+  "address": "187 P. Hàng Bông, Hoàn Kiếm, Hà Nội 100000, Vietnã",
+  "city": "Hoàn Kiếm",
+  "country": "Vietnã",
+  "location": {
+    "latitude": 21.0289234,
+    "longitude": 105.8447628
+  },
+  "rating": 4.8,
+  "ratingCount": 651,
+  "website": "https://sanpalace.sanhotelseries.com/",
+  "phone": "+84 24 7300 9286",
+  "googleMaps": "https://maps.google.com/?cid=14645531301577315941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJQ9XZ-l6rNTERZVZhmR9hP8s",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/san-palace-hotel/1.jpg",
+      "width": 956,
+      "height": 956,
+      "credit": "San Palace Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110757344208291763534"
+    },
+    {
+      "file": "/hoteis/san-palace-hotel/2.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "San Palace Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110757344208291763534"
+    },
+    {
+      "file": "/hoteis/san-palace-hotel/3.jpg",
+      "width": 3468,
+      "height": 4624,
+      "credit": "Klaus Ostner",
+      "creditUri": "https://maps.google.com/maps/contrib/117325109856600605890"
+    },
+    {
+      "file": "/hoteis/san-palace-hotel/4.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "Nevaeh Hotel & Spa Hanoi",
+      "creditUri": "https://maps.google.com/maps/contrib/104382917346190959113"
+    },
+    {
+      "file": "/hoteis/san-palace-hotel/5.jpg",
+      "width": 765,
+      "height": 1020,
+      "credit": "San Palace Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110757344208291763534"
+    },
+    {
+      "file": "/hoteis/san-palace-hotel/6.jpg",
+      "width": 816,
+      "height": 1020,
+      "credit": "San Palace Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/110757344208291763534"
+    }
+  ]
+}

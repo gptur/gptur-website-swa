@@ -1,0 +1,63 @@
+{
+  "query": "SAVV Hotel George Town",
+  "name": "SAVV Hotel",
+  "address": "39C, Pengkalan Weld, George Town, 10300 George Town, Pulau Pinang, Malásia",
+  "city": "George Town",
+  "country": "Malásia",
+  "location": {
+    "latitude": 5.4135010999999995,
+    "longitude": 100.34028990000002
+  },
+  "rating": 4.7,
+  "ratingCount": 649,
+  "website": "https://savvhotel.com/",
+  "phone": "+60 19-239 7228",
+  "summary": "Stylish hotel offering chic rooms, some with terraces & strait views, plus a relaxed cafe & a pool.",
+  "googleMaps": "https://maps.google.com/?cid=4734379131938954600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJU4SWvo3DSjARaF0-l7zks0E",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/savv-hotel/1.jpg",
+      "width": 3089,
+      "height": 4633,
+      "credit": "SAVV Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107646482244050242602"
+    },
+    {
+      "file": "/hoteis/savv-hotel/2.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "SAVV Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107646482244050242602"
+    },
+    {
+      "file": "/hoteis/savv-hotel/3.jpg",
+      "width": 1019,
+      "height": 680,
+      "credit": "SAVV Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107646482244050242602"
+    },
+    {
+      "file": "/hoteis/savv-hotel/4.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "SAVV Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107646482244050242602"
+    },
+    {
+      "file": "/hoteis/savv-hotel/5.jpg",
+      "width": 4800,
+      "height": 3202,
+      "credit": "SAVV Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107646482244050242602"
+    },
+    {
+      "file": "/hoteis/savv-hotel/6.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "SAVV Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/107646482244050242602"
+    }
+  ]
+}

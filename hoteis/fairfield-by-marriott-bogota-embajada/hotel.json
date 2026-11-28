@@ -1,0 +1,62 @@
+{
+  "query": "Fairfield by Marriott Bogota Embajada Bogota",
+  "name": "Fairfield by Marriott Bogota Embajada",
+  "address": "Cra. 51 #24-35, Bogotá, Colômbia",
+  "city": "Bogotá",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 4.6390781,
+    "longitude": -74.0978416
+  },
+  "rating": 4.5,
+  "ratingCount": 429,
+  "website": "https://www.marriott.com/en-us/hotels/bogfi-fairfield-bogota-embajada/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+  "phone": "+57 601 4893000",
+  "googleMaps": "https://maps.google.com/?cid=6259474227036838752&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJxbzL2A-bP44RYFs-N6Ue3lY",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/fairfield-by-marriott-bogota-embajada/1.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Alejo Florez",
+      "creditUri": "https://maps.google.com/maps/contrib/117261351115470318908"
+    },
+    {
+      "file": "/hoteis/fairfield-by-marriott-bogota-embajada/2.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Diana Pico",
+      "creditUri": "https://maps.google.com/maps/contrib/111009296586300979268"
+    },
+    {
+      "file": "/hoteis/fairfield-by-marriott-bogota-embajada/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Manuel Perazzoli",
+      "creditUri": "https://maps.google.com/maps/contrib/103218116195632179781"
+    },
+    {
+      "file": "/hoteis/fairfield-by-marriott-bogota-embajada/4.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Edwin G",
+      "creditUri": "https://maps.google.com/maps/contrib/106532241902247301662"
+    },
+    {
+      "file": "/hoteis/fairfield-by-marriott-bogota-embajada/5.jpg",
+      "width": 3456,
+      "height": 4608,
+      "credit": "Gloria Quientero",
+      "creditUri": "https://maps.google.com/maps/contrib/117473032498155838048"
+    },
+    {
+      "file": "/hoteis/fairfield-by-marriott-bogota-embajada/6.jpg",
+      "width": 4080,
+      "height": 1884,
+      "credit": "Germán Jiménez Blanco",
+      "creditUri": "https://maps.google.com/maps/contrib/111476199653876002053"
+    }
+  ]
+}

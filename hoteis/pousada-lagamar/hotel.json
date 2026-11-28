@@ -1,0 +1,28 @@
+{
+  "query": "Pousada Lagamar Araçatiba Ilha Grande",
+  "name": "Pousada Lagamar",
+  "address": "Trilha 07 Praia Vermelha - Praia Vermelha da Ilha Grande, Angra dos Reis - RJ, 23968-970, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.1599506,
+    "longitude": -44.3472933
+  },
+  "rating": 4.6,
+  "ratingCount": 169,
+  "website": "http://pousadalagamar.com.br/",
+  "phone": "+55 24 99927-3973",
+  "summary": "Quartos e chalés arejados com vistas em um ambiente à beira-mar, café da manhã gratuito e restaurante.",
+  "googleMaps": "https://maps.google.com/?cid=9461048081793510059&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJy3pnK4xVnAARq2oxhhplTIM",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/pousada-lagamar/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Adri Vigil",
+      "creditUri": "https://maps.google.com/maps/contrib/111475065545925594611"
+    }
+  ]
+}

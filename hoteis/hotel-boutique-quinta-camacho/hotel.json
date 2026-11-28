@@ -1,0 +1,61 @@
+{
+  "query": "Hotel Boutique Quinta Camacho Bogota",
+  "name": "Hotel Boutique Quinta Camacho",
+  "address": "Cra. 12 #68-37, Bogotá, Colômbia",
+  "city": "Bogotá",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 4.6542096,
+    "longitude": -74.06204559999999
+  },
+  "rating": 4.5,
+  "ratingCount": 135,
+  "phone": "+57 315 2817874",
+  "googleMaps": "https://maps.google.com/?cid=7292696555383990327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ0ZleSaCbP44RN6hg9uDcNGU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-boutique-quinta-camacho/1.jpg",
+      "width": 1024,
+      "height": 768,
+      "credit": "Hotel Boutique Quinta Camacho",
+      "creditUri": "https://maps.google.com/maps/contrib/116016805526811875813"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-quinta-camacho/2.jpg",
+      "width": 1024,
+      "height": 768,
+      "credit": "Hotel Boutique Quinta Camacho",
+      "creditUri": "https://maps.google.com/maps/contrib/116016805526811875813"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-quinta-camacho/3.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Hotel Boutique Quinta Camacho",
+      "creditUri": "https://maps.google.com/maps/contrib/116016805526811875813"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-quinta-camacho/4.jpg",
+      "width": 1024,
+      "height": 768,
+      "credit": "Hotel Boutique Quinta Camacho",
+      "creditUri": "https://maps.google.com/maps/contrib/116016805526811875813"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-quinta-camacho/5.jpg",
+      "width": 1600,
+      "height": 1200,
+      "credit": "Hotel Boutique Quinta Camacho",
+      "creditUri": "https://maps.google.com/maps/contrib/116016805526811875813"
+    },
+    {
+      "file": "/hoteis/hotel-boutique-quinta-camacho/6.jpg",
+      "width": 4272,
+      "height": 2848,
+      "credit": "Hotel Boutique Quinta Camacho",
+      "creditUri": "https://maps.google.com/maps/contrib/116016805526811875813"
+    }
+  ]
+}

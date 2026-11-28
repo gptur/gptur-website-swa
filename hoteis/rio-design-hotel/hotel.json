@@ -1,0 +1,63 @@
+{
+  "query": "Rio Design Copacabana Hotel Rio de Janeiro",
+  "name": "Rio Design Hotel",
+  "address": "R. Francisco Sá, 17 - Copacabana, Rio de Janeiro - RJ, 22080-010, Brasil",
+  "city": "Rio de Janeiro",
+  "country": "Brasil",
+  "location": {
+    "latitude": -22.983009600000003,
+    "longitude": -43.190674099999995
+  },
+  "rating": 4.3,
+  "ratingCount": 1981,
+  "website": "http://www.riodesignhotel.com/",
+  "phone": "+55 21 3222-8800",
+  "summary": "Este hotel moderno com suítes elegantes oferece café da manhã gratuito, restaurante na cobertura e bar no lobby.",
+  "googleMaps": "https://maps.google.com/?cid=12869254494485076687&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJsXFynj7VmwARz9rhS8fGmLI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/rio-design-hotel/1.jpg",
+      "width": 4800,
+      "height": 3226,
+      "credit": "Rio Design Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/116161173590923762302"
+    },
+    {
+      "file": "/hoteis/rio-design-hotel/2.jpg",
+      "width": 4800,
+      "height": 3195,
+      "credit": "Rio Design Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/116161173590923762302"
+    },
+    {
+      "file": "/hoteis/rio-design-hotel/3.jpg",
+      "width": 2992,
+      "height": 2992,
+      "credit": "Polyanne Nogueira",
+      "creditUri": "https://maps.google.com/maps/contrib/115458920720801666366"
+    },
+    {
+      "file": "/hoteis/rio-design-hotel/4.jpg",
+      "width": 4442,
+      "height": 3017,
+      "credit": "Rio Design Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/116161173590923762302"
+    },
+    {
+      "file": "/hoteis/rio-design-hotel/5.jpg",
+      "width": 4800,
+      "height": 2905,
+      "credit": "Rio Design Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/116161173590923762302"
+    },
+    {
+      "file": "/hoteis/rio-design-hotel/6.jpg",
+      "width": 4800,
+      "height": 3202,
+      "credit": "Rio Design Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/116161173590923762302"
+    }
+  ]
+}

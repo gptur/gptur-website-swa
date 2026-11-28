@@ -1,0 +1,62 @@
+{
+  "query": "Casa Hotel San Pedro Villa de Leyva",
+  "name": "Casa San Pedro Hospedaje",
+  "address": "Villa de Leyva - Arcabuco #kilometro 2,5, Villa de Leyva, Boyacá, Colômbia",
+  "city": "Villa de Leyva",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 5.6575456,
+    "longitude": -73.51501410000002
+  },
+  "rating": 4.8,
+  "ratingCount": 221,
+  "website": "https://www.casahotelsanpedro.com.co/",
+  "phone": "+57 310 3217711",
+  "googleMaps": "https://maps.google.com/?cid=9110783573962788934&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJo4YyJ9TZQY4RRhCEt2MBcH4",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/casa-san-pedro-hospedaje/1.jpg",
+      "width": 3264,
+      "height": 1472,
+      "credit": "Casa Hotel San Pedro",
+      "creditUri": "https://maps.google.com/maps/contrib/104190649753238339332"
+    },
+    {
+      "file": "/hoteis/casa-san-pedro-hospedaje/2.jpg",
+      "width": 4800,
+      "height": 2700,
+      "credit": "CASA SAN PEDRO VILLA",
+      "creditUri": "https://maps.google.com/maps/contrib/100095152273159342154"
+    },
+    {
+      "file": "/hoteis/casa-san-pedro-hospedaje/3.jpg",
+      "width": 2160,
+      "height": 3840,
+      "credit": "Casa Hotel San Pedro",
+      "creditUri": "https://maps.google.com/maps/contrib/104190649753238339332"
+    },
+    {
+      "file": "/hoteis/casa-san-pedro-hospedaje/4.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "Casa Hotel San Pedro",
+      "creditUri": "https://maps.google.com/maps/contrib/104190649753238339332"
+    },
+    {
+      "file": "/hoteis/casa-san-pedro-hospedaje/5.jpg",
+      "width": 3971,
+      "height": 2978,
+      "credit": "Casa Hotel San Pedro",
+      "creditUri": "https://maps.google.com/maps/contrib/104190649753238339332"
+    },
+    {
+      "file": "/hoteis/casa-san-pedro-hospedaje/6.jpg",
+      "width": 3852,
+      "height": 2889,
+      "credit": "Casa Hotel San Pedro",
+      "creditUri": "https://maps.google.com/maps/contrib/104190649753238339332"
+    }
+  ]
+}

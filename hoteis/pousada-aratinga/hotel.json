@@ -1,0 +1,91 @@
+{
+  "query": "Aratinga Inn Abraão Ilha Grande",
+  "name": "Pousada Aratinga",
+  "address": "Parque Estadual de Ilha Grande - R. das Flores, 232 - Vila do Abraão, Angra dos Reis - RJ, 23968-000, Brasil",
+  "city": "Angra dos Reis",
+  "country": "Brasil",
+  "location": {
+    "latitude": -23.1437058,
+    "longitude": -44.1670199
+  },
+  "rating": 4.8,
+  "ratingCount": 163,
+  "website": "https://pousadaaratinga.com.br/",
+  "phone": "+55 24 98836-0400",
+  "summary": "Quartos aconchegantes e chalés de madeira com pátio ou varanda em uma pousada com vista para o mar e um spa.",
+  "googleMaps": "https://maps.google.com/?cid=12048356478736919154&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJEaynughcnAARcupj6mFcNKc",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/pousada-aratinga/1.jpg",
+      "width": 800,
+      "height": 600,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/2.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/3.jpg",
+      "width": 2252,
+      "height": 4000,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/4.jpg",
+      "width": 900,
+      "height": 1600,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/5.jpg",
+      "width": 614,
+      "height": 819,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/6.jpg",
+      "width": 690,
+      "height": 368,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/7.jpg",
+      "width": 2252,
+      "height": 4000,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/8.jpg",
+      "width": 614,
+      "height": 819,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/9.jpg",
+      "width": 2252,
+      "height": 4000,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    },
+    {
+      "file": "/hoteis/pousada-aratinga/10.jpg",
+      "width": 1440,
+      "height": 960,
+      "credit": "Pousada Aratinga",
+      "creditUri": "https://maps.google.com/maps/contrib/117327985523280347263"
+    }
+  ]
+}

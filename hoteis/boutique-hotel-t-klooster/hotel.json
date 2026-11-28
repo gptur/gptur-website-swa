@@ -1,0 +1,63 @@
+{
+  "query": "Boutique Hotel 't Klooster Willemstad",
+  "name": "Boutique Hotel 't Klooster",
+  "address": "12 Abraham de Veerstraat, Willemstad, Curaçao",
+  "city": "Willemstad",
+  "country": "Curaçao",
+  "location": {
+    "latitude": 12.1035144,
+    "longitude": -68.92563
+  },
+  "rating": 4.5,
+  "ratingCount": 298,
+  "website": "http://hotelklooster.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+  "phone": "+599 9 698 2650",
+  "summary": "Low-key hotel featuring a bar & an outdoor plunge pool, plus a courtyard with tropical gardens.",
+  "googleMaps": "https://maps.google.com/?cid=4993823612477458907&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJlSTT5GGChI4R20mt_B2gTUU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/boutique-hotel-t-klooster/1.jpg",
+      "width": 2160,
+      "height": 3840,
+      "credit": "walter kuijpers",
+      "creditUri": "https://maps.google.com/maps/contrib/109878883734021050987"
+    },
+    {
+      "file": "/hoteis/boutique-hotel-t-klooster/2.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Anne B",
+      "creditUri": "https://maps.google.com/maps/contrib/112575330711992183578"
+    },
+    {
+      "file": "/hoteis/boutique-hotel-t-klooster/3.jpg",
+      "width": 4000,
+      "height": 2252,
+      "credit": "Freek!",
+      "creditUri": "https://maps.google.com/maps/contrib/106510332303478692087"
+    },
+    {
+      "file": "/hoteis/boutique-hotel-t-klooster/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Lover of Life",
+      "creditUri": "https://maps.google.com/maps/contrib/105657298198880630587"
+    },
+    {
+      "file": "/hoteis/boutique-hotel-t-klooster/5.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Jeroen Rougoor",
+      "creditUri": "https://maps.google.com/maps/contrib/115573626458524631864"
+    },
+    {
+      "file": "/hoteis/boutique-hotel-t-klooster/6.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Danny Driessen",
+      "creditUri": "https://maps.google.com/maps/contrib/104389548167589667293"
+    }
+  ]
+}

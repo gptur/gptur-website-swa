@@ -1,0 +1,63 @@
+{
+  "query": "The Villa Langkawi Langkawi",
+  "name": "The Villa Langkawi",
+  "address": "Lot 993, Jalan Pantai Tengah, Mukim Kedawang, 07000 Langkawi, Kedah, Malásia",
+  "city": "Langkawi",
+  "country": "Malásia",
+  "location": {
+    "latitude": 6.2877551,
+    "longitude": 99.734818
+  },
+  "rating": 3.9,
+  "ratingCount": 721,
+  "website": "http://thevillalangkawi.com/",
+  "phone": "+60 4-953 1688",
+  "summary": "Streamlined rooms & suites in a casual hotel with breakfast, a restaurant & an outdoor pool.",
+  "googleMaps": "https://maps.google.com/?cid=13695551272970662525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJN9KZ0cSHSzARfbKQFFJfEL4",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/the-villa-langkawi/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "The Villa Langkawi",
+      "creditUri": "https://maps.google.com/maps/contrib/108155268835597445170"
+    },
+    {
+      "file": "/hoteis/the-villa-langkawi/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "The Villa Langkawi",
+      "creditUri": "https://maps.google.com/maps/contrib/108155268835597445170"
+    },
+    {
+      "file": "/hoteis/the-villa-langkawi/3.jpg",
+      "width": 1552,
+      "height": 899,
+      "credit": "The Villa Langkawi",
+      "creditUri": "https://maps.google.com/maps/contrib/108155268835597445170"
+    },
+    {
+      "file": "/hoteis/the-villa-langkawi/4.jpg",
+      "width": 1560,
+      "height": 1040,
+      "credit": "The Villa Langkawi",
+      "creditUri": "https://maps.google.com/maps/contrib/108155268835597445170"
+    },
+    {
+      "file": "/hoteis/the-villa-langkawi/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "The Villa Langkawi",
+      "creditUri": "https://maps.google.com/maps/contrib/108155268835597445170"
+    },
+    {
+      "file": "/hoteis/the-villa-langkawi/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "The Villa Langkawi",
+      "creditUri": "https://maps.google.com/maps/contrib/108155268835597445170"
+    }
+  ]
+}

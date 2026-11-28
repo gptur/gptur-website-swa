@@ -1,0 +1,62 @@
+{
+  "query": "Cocli Hotel Boutique Salento Salento Colombia",
+  "name": "Cocli Hotel Boutique Salento",
+  "address": "Cra. 4 #1-17, Salento, Quindío, Colômbia",
+  "city": "Salento",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 4.6404219,
+    "longitude": -75.5680991
+  },
+  "rating": 4.7,
+  "ratingCount": 106,
+  "website": "https://coclihotelboutiquesalento.warmer.com.co/",
+  "phone": "+57 310 2752762",
+  "googleMaps": "https://maps.google.com/?cid=15351359031622625396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJCTMDMACNOI4RdOhZS7T7CtU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/cocli-hotel-boutique-salento/1.jpg",
+      "width": 3600,
+      "height": 2400,
+      "credit": "Cocli Hotel Boutique Salento",
+      "creditUri": "https://maps.google.com/maps/contrib/114107640861298297857"
+    },
+    {
+      "file": "/hoteis/cocli-hotel-boutique-salento/2.jpg",
+      "width": 3840,
+      "height": 4800,
+      "credit": "Cocli Hotel Boutique Salento",
+      "creditUri": "https://maps.google.com/maps/contrib/114107640861298297857"
+    },
+    {
+      "file": "/hoteis/cocli-hotel-boutique-salento/3.jpg",
+      "width": 3120,
+      "height": 4160,
+      "credit": "Finca hotel villa salome",
+      "creditUri": "https://maps.google.com/maps/contrib/113200844273061802659"
+    },
+    {
+      "file": "/hoteis/cocli-hotel-boutique-salento/4.jpg",
+      "width": 3600,
+      "height": 2405,
+      "credit": "Cocli Hotel Boutique Salento",
+      "creditUri": "https://maps.google.com/maps/contrib/114107640861298297857"
+    },
+    {
+      "file": "/hoteis/cocli-hotel-boutique-salento/5.jpg",
+      "width": 3840,
+      "height": 4800,
+      "credit": "Cocli Hotel Boutique Salento",
+      "creditUri": "https://maps.google.com/maps/contrib/114107640861298297857"
+    },
+    {
+      "file": "/hoteis/cocli-hotel-boutique-salento/6.jpg",
+      "width": 2268,
+      "height": 4032,
+      "credit": "Cocli Hotel Boutique Salento",
+      "creditUri": "https://maps.google.com/maps/contrib/114107640861298297857"
+    }
+  ]
+}

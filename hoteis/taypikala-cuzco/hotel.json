@@ -1,0 +1,63 @@
+{
+  "query": "Taypikala Hotel Cusco Centro Historico Cusco",
+  "name": "TAYPIKALA CUZCO",
+  "address": "Inticahuarina 620, Cusco 08002, Peru",
+  "city": "Cusco",
+  "country": "Peru",
+  "location": {
+    "latitude": -13.520999699999999,
+    "longitude": -71.9742907
+  },
+  "rating": 4.3,
+  "ratingCount": 689,
+  "website": "https://www.taypikala.com/?partner=8950utm_source=google&utm_medium=organic&utm_campaign=MyBusiness&utm",
+  "phone": "+51 84 234911",
+  "summary": "Acomodações aconchegantes, algumas com banheira de hidromassagem, em um hotel despretensioso com um restaurante simples.",
+  "googleMaps": "https://maps.google.com/?cid=9098373518088411435&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJp-x3wQrWbZERKxl7a4LqQ34",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/taypikala-cuzco/1.jpg",
+      "width": 3000,
+      "height": 2099,
+      "credit": "Taypikala Hotel Cusco Centro Historico",
+      "creditUri": "https://maps.google.com/maps/contrib/103916526760276198218"
+    },
+    {
+      "file": "/hoteis/taypikala-cuzco/2.jpg",
+      "width": 2700,
+      "height": 1932,
+      "credit": "Taypikala Hotel Cusco Centro Historico",
+      "creditUri": "https://maps.google.com/maps/contrib/103916526760276198218"
+    },
+    {
+      "file": "/hoteis/taypikala-cuzco/3.jpg",
+      "width": 2756,
+      "height": 1868,
+      "credit": "Taypikala Hotel Cusco Centro Historico",
+      "creditUri": "https://maps.google.com/maps/contrib/103916526760276198218"
+    },
+    {
+      "file": "/hoteis/taypikala-cuzco/4.jpg",
+      "width": 2765,
+      "height": 1832,
+      "credit": "Taypikala Hotel Cusco Centro Historico",
+      "creditUri": "https://maps.google.com/maps/contrib/103916526760276198218"
+    },
+    {
+      "file": "/hoteis/taypikala-cuzco/5.jpg",
+      "width": 2614,
+      "height": 2192,
+      "credit": "Taypikala Hotel Cusco Centro Historico",
+      "creditUri": "https://maps.google.com/maps/contrib/103916526760276198218"
+    },
+    {
+      "file": "/hoteis/taypikala-cuzco/6.jpg",
+      "width": 4200,
+      "height": 2103,
+      "credit": "Taypikala Hotel Cusco Centro Historico",
+      "creditUri": "https://maps.google.com/maps/contrib/103916526760276198218"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "query": "Riu Palace Swahili Nungwi Zanzibar",
+  "name": "Hotel Riu Palace Swahili",
+  "address": "778W+X86, 11 Nungwi Rd, Nungwi, Tanzânia",
+  "city": "Nungwi",
+  "country": "Tanzânia",
+  "location": {
+    "latitude": -5.7424992,
+    "longitude": 39.291051599999996
+  },
+  "rating": 4.6,
+  "ratingCount": 378,
+  "website": "https://www.riu.com/en/hotel/tanzania/zanzibar/hotel-riu-palace-swahili?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=XSW",
+  "googleMaps": "https://maps.google.com/?cid=5219619630799239429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJlzFOIQAfQxgRBblxRGbQb0g",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-riu-palace-swahili/1.jpg",
+      "width": 1800,
+      "height": 1013,
+      "credit": "Hotel Riu Palace Swahili",
+      "creditUri": "https://maps.google.com/maps/contrib/103149135250441137835"
+    },
+    {
+      "file": "/hoteis/hotel-riu-palace-swahili/2.jpg",
+      "width": 1800,
+      "height": 1200,
+      "credit": "Hotel Riu Palace Swahili",
+      "creditUri": "https://maps.google.com/maps/contrib/103149135250441137835"
+    },
+    {
+      "file": "/hoteis/hotel-riu-palace-swahili/3.jpg",
+      "width": 1800,
+      "height": 1201,
+      "credit": "Hotel Riu Palace Swahili",
+      "creditUri": "https://maps.google.com/maps/contrib/103149135250441137835"
+    },
+    {
+      "file": "/hoteis/hotel-riu-palace-swahili/4.jpg",
+      "width": 1800,
+      "height": 1201,
+      "credit": "Hotel Riu Palace Swahili",
+      "creditUri": "https://maps.google.com/maps/contrib/103149135250441137835"
+    },
+    {
+      "file": "/hoteis/hotel-riu-palace-swahili/5.jpg",
+      "width": 1800,
+      "height": 1201,
+      "credit": "Hotel Riu Palace Swahili",
+      "creditUri": "https://maps.google.com/maps/contrib/103149135250441137835"
+    },
+    {
+      "file": "/hoteis/hotel-riu-palace-swahili/6.jpg",
+      "width": 1800,
+      "height": 1201,
+      "credit": "Hotel Riu Palace Swahili",
+      "creditUri": "https://maps.google.com/maps/contrib/103149135250441137835"
+    }
+  ]
+}

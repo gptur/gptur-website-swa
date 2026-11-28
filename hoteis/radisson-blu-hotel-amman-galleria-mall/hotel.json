@@ -1,0 +1,76 @@
+{
+  "query": "Radisson Blu Hotel Amman Galleria Amman",
+  "name": "Radisson Blu Hotel, Amman Galleria Mall",
+  "address": "Building 56, Abd Ar-Rahim Al-Hajj Muhammad St., عمّان، Jordânia",
+  "city": "عمّان",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 31.959445599999995,
+    "longitude": 35.8625532
+  },
+  "rating": 4.6,
+  "ratingCount": 3253,
+  "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-amman-galleria-mall?cid=a:se+b:gmb+c:emea+i:local+e:rdb+d:mea+h:JOAMMACM",
+  "phone": "+962 7 9333 3366",
+  "googleMaps": "https://maps.google.com/?cid=7307351988201621811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJAdFph-ahHBURM4mA0ertaGU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/radisson-blu-hotel-amman-galleria-mall/1.jpg",
+      "width": 1999,
+      "height": 1125,
+      "credit": "Radisson Blu Hotel, Amman Galleria Mall",
+      "creditUri": "https://maps.google.com/maps/contrib/117245305053720769789"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-amman-galleria-mall/2.jpg",
+      "width": 1023,
+      "height": 682,
+      "credit": "Radisson Blu Hotel, Amman Galleria Mall",
+      "creditUri": "https://maps.google.com/maps/contrib/117245305053720769789"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-amman-galleria-mall/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Giorgos Boukouvalas",
+      "creditUri": "https://maps.google.com/maps/contrib/114693029579609808303"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-amman-galleria-mall/4.jpg",
+      "width": 1536,
+      "height": 1024,
+      "credit": "Radisson Blu Hotel, Amman Galleria Mall",
+      "creditUri": "https://maps.google.com/maps/contrib/117245305053720769789"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-amman-galleria-mall/5.jpg",
+      "width": 1535,
+      "height": 1024,
+      "credit": "Radisson Blu Hotel, Amman Galleria Mall",
+      "creditUri": "https://maps.google.com/maps/contrib/117245305053720769789"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-amman-galleria-mall/6.jpg",
+      "width": 1024,
+      "height": 623,
+      "credit": "Radisson Blu Hotel, Amman Galleria Mall",
+      "creditUri": "https://maps.google.com/maps/contrib/117245305053720769789"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-amman-galleria-mall/7.jpg",
+      "width": 1023,
+      "height": 682,
+      "credit": "Radisson Blu Hotel, Amman Galleria Mall",
+      "creditUri": "https://maps.google.com/maps/contrib/117245305053720769789"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-amman-galleria-mall/8.jpg",
+      "width": 1536,
+      "height": 1024,
+      "credit": "Radisson Blu Hotel, Amman Galleria Mall",
+      "creditUri": "https://maps.google.com/maps/contrib/117245305053720769789"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "query": "Flåmsbrygga Hotel Flåm",
+  "name": "Flåmsbrygga Hotel",
+  "address": "A-Feltvegen 25, 5743 Flåm, Noruega",
+  "city": "Aurland",
+  "country": "Noruega",
+  "location": {
+    "latitude": 60.8638878,
+    "longitude": 7.1176306
+  },
+  "rating": 4.4,
+  "ratingCount": 1482,
+  "website": "http://www.flamsbrygga.no/",
+  "phone": "+47 57 63 20 50",
+  "summary": "Refined hotel with a rustic vibe, offering cozy quarters, 2 restaurants & a microbrewery.",
+  "googleMaps": "https://maps.google.com/?cid=6366278705430958104&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJh8UjZs4TPkYRGJBYqsCQWVg",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/flamsbrygga-hotel/1.jpg",
+      "width": 3175,
+      "height": 2381,
+      "credit": "Flåmsbrygga Hotell",
+      "creditUri": "https://maps.google.com/maps/contrib/104487006832606404229"
+    },
+    {
+      "file": "/hoteis/flamsbrygga-hotel/2.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Flåmsbrygga Hotell",
+      "creditUri": "https://maps.google.com/maps/contrib/104487006832606404229"
+    },
+    {
+      "file": "/hoteis/flamsbrygga-hotel/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Ky Travels",
+      "creditUri": "https://maps.google.com/maps/contrib/116909197233623538421"
+    },
+    {
+      "file": "/hoteis/flamsbrygga-hotel/4.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "Flåmsbrygga Hotell",
+      "creditUri": "https://maps.google.com/maps/contrib/104487006832606404229"
+    },
+    {
+      "file": "/hoteis/flamsbrygga-hotel/5.jpg",
+      "width": 1920,
+      "height": 1280,
+      "credit": "Flåmsbrygga Hotell",
+      "creditUri": "https://maps.google.com/maps/contrib/104487006832606404229"
+    },
+    {
+      "file": "/hoteis/flamsbrygga-hotel/6.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "Flåmsbrygga Hotell",
+      "creditUri": "https://maps.google.com/maps/contrib/104487006832606404229"
+    }
+  ]
+}

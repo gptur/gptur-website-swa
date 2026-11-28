@@ -1,0 +1,63 @@
+{
+  "query": "Inkaterra Machu Picchu Pueblo Hotel Machu Picchu",
+  "name": "Inkaterra Machu Picchu Pueblo Hotel",
+  "address": "Machu Picchu pueblo 08681, Peru",
+  "city": "Machu Picchu pueblo",
+  "country": "Peru",
+  "location": {
+    "latitude": -13.1576835,
+    "longitude": -72.5226461
+  },
+  "rating": 4.5,
+  "ratingCount": 948,
+  "website": "http://www.inkaterra.com/inkaterra/inkaterra-machu-picchu-pueblo-hotel/",
+  "phone": "+51 1 6100400",
+  "summary": "Hotel premium estilo vilarejo com quartos luxuosos, dois restaurantes refinados e spa.",
+  "googleMaps": "https://maps.google.com/?cid=9280732260605553928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ0zIUloGabZERCO3m0NHIy4A",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/inkaterra-machu-picchu-pueblo-hotel/1.jpg",
+      "width": 4800,
+      "height": 2700,
+      "credit": "Inkaterra Machu Picchu Pueblo Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118234763012043402167"
+    },
+    {
+      "file": "/hoteis/inkaterra-machu-picchu-pueblo-hotel/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Inkaterra Machu Picchu Pueblo Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118234763012043402167"
+    },
+    {
+      "file": "/hoteis/inkaterra-machu-picchu-pueblo-hotel/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Wu Claire",
+      "creditUri": "https://maps.google.com/maps/contrib/100827709588358376751"
+    },
+    {
+      "file": "/hoteis/inkaterra-machu-picchu-pueblo-hotel/4.jpg",
+      "width": 2048,
+      "height": 1152,
+      "credit": "Americo Muñoz Cuela",
+      "creditUri": "https://maps.google.com/maps/contrib/106491958686865990247"
+    },
+    {
+      "file": "/hoteis/inkaterra-machu-picchu-pueblo-hotel/5.jpg",
+      "width": 4800,
+      "height": 3520,
+      "credit": "Inkaterra Machu Picchu Pueblo Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118234763012043402167"
+    },
+    {
+      "file": "/hoteis/inkaterra-machu-picchu-pueblo-hotel/6.jpg",
+      "width": 2048,
+      "height": 1536,
+      "credit": "Inkaterra Machu Picchu Pueblo Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/118234763012043402167"
+    }
+  ]
+}

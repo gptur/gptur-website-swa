@@ -1,0 +1,62 @@
+{
+  "query": "Barcelo Praia Cape Verde Praia, Cabo Verde",
+  "name": "Barceló Praia Cape Verde",
+  "address": "WF3Q+X72, Av. Rotary International, Praia 7600, Cabo Verde",
+  "city": "Praia",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 14.9047266,
+    "longitude": -23.5112866
+  },
+  "rating": 4.7,
+  "ratingCount": 529,
+  "website": "https://www.barcelo.com/pt-pt/barcelo-praia-cape-verde/?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=46179",
+  "phone": "+238 350 07 85",
+  "googleMaps": "https://maps.google.com/?cid=2647864388918387032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJG7nKomKZNQkRWCHj-qEavyQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/barcelo-praia-cape-verde/1.jpg",
+      "width": 1752,
+      "height": 1168,
+      "credit": "Barceló Praia Cape Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/101419349641759871465"
+    },
+    {
+      "file": "/hoteis/barcelo-praia-cape-verde/2.jpg",
+      "width": 2000,
+      "height": 1333,
+      "credit": "Barceló Praia Cape Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/101419349641759871465"
+    },
+    {
+      "file": "/hoteis/barcelo-praia-cape-verde/3.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "Nelly David",
+      "creditUri": "https://maps.google.com/maps/contrib/100345725904422480388"
+    },
+    {
+      "file": "/hoteis/barcelo-praia-cape-verde/4.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "Barceló Praia Cape Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/101419349641759871465"
+    },
+    {
+      "file": "/hoteis/barcelo-praia-cape-verde/5.jpg",
+      "width": 1008,
+      "height": 567,
+      "credit": "Barceló Praia Cape Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/101419349641759871465"
+    },
+    {
+      "file": "/hoteis/barcelo-praia-cape-verde/6.jpg",
+      "width": 3504,
+      "height": 2336,
+      "credit": "Barceló Praia Cape Verde",
+      "creditUri": "https://maps.google.com/maps/contrib/101419349641759871465"
+    }
+  ]
+}

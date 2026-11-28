@@ -1,0 +1,63 @@
+{
+  "query": "Melia Tortuga Beach Santa Maria",
+  "name": "Meliá Tortuga Beach - All Inclusive",
+  "address": "ZDTI de Ponta Preta, Urbanização da Cabocan, 4111, Cabo Verde",
+  "city": "Nossa Senhora das Dores",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 16.612549599999998,
+    "longitude": -22.9275056
+  },
+  "rating": 4.3,
+  "ratingCount": 2485,
+  "website": "https://www.melia.com/en/hotels/cape-verde/isla-de-sal/melia-tortuga-beach?utm_campaign=google&utm_content=7062&utm_medium=organic&utm_source=directories",
+  "phone": "+238 242 92 00",
+  "summary": "Hotel sofisticado à beira-mar com 3 bares, 4 piscinas exteriores, spa, 4 restaurantes e ginásio.",
+  "googleMaps": "https://maps.google.com/?cid=13006935670297214606&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJVwJWth9cSwkRjj5sFBTrgbQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/melia-tortuga-beach-all-inclusive/1.jpg",
+      "width": 1788,
+      "height": 1006,
+      "credit": "Meliá Tortuga Beach - All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/104035011229077002919"
+    },
+    {
+      "file": "/hoteis/melia-tortuga-beach-all-inclusive/2.jpg",
+      "width": 1079,
+      "height": 720,
+      "credit": "Meliá Tortuga Beach - All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/104035011229077002919"
+    },
+    {
+      "file": "/hoteis/melia-tortuga-beach-all-inclusive/3.jpg",
+      "width": 3000,
+      "height": 2000,
+      "credit": "Meliá Tortuga Beach - All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/104035011229077002919"
+    },
+    {
+      "file": "/hoteis/melia-tortuga-beach-all-inclusive/4.jpg",
+      "width": 1079,
+      "height": 720,
+      "credit": "Meliá Tortuga Beach - All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/104035011229077002919"
+    },
+    {
+      "file": "/hoteis/melia-tortuga-beach-all-inclusive/5.jpg",
+      "width": 1079,
+      "height": 720,
+      "credit": "Meliá Tortuga Beach - All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/104035011229077002919"
+    },
+    {
+      "file": "/hoteis/melia-tortuga-beach-all-inclusive/6.jpg",
+      "width": 1079,
+      "height": 720,
+      "credit": "Meliá Tortuga Beach - All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/104035011229077002919"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Casa La Fe Cartagena Colombia",
+  "name": "Hotel Casa La Fe",
+  "address": "Carrera 7 (Cll 2da de Badillo) #36-125, El Centro, Cartagena de Indias, Bolívar, Colômbia",
+  "city": "Cartagena de Indias",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 10.4264043,
+    "longitude": -75.5484615
+  },
+  "rating": 4.8,
+  "ratingCount": 381,
+  "website": "http://www.casalafe.com/",
+  "phone": "+57 315 4486426",
+  "summary": "Quartos refinados em uma construção de 1800, com piscina na cobertura e café da manhã incluso em um pátio.",
+  "googleMaps": "https://maps.google.com/?cid=11428821938535138163&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJfTwbIp8v9o4RcwOUJwBVm54",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-casa-la-fe/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Casa La Fe",
+      "creditUri": "https://maps.google.com/maps/contrib/117144570069026886969"
+    },
+    {
+      "file": "/hoteis/hotel-casa-la-fe/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Casa La Fe",
+      "creditUri": "https://maps.google.com/maps/contrib/117144570069026886969"
+    },
+    {
+      "file": "/hoteis/hotel-casa-la-fe/3.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Casa La Fe",
+      "creditUri": "https://maps.google.com/maps/contrib/117144570069026886969"
+    },
+    {
+      "file": "/hoteis/hotel-casa-la-fe/4.jpg",
+      "width": 4800,
+      "height": 2676,
+      "credit": "Hotel Casa La Fe",
+      "creditUri": "https://maps.google.com/maps/contrib/117144570069026886969"
+    },
+    {
+      "file": "/hoteis/hotel-casa-la-fe/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Casa La Fe",
+      "creditUri": "https://maps.google.com/maps/contrib/117144570069026886969"
+    },
+    {
+      "file": "/hoteis/hotel-casa-la-fe/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Hotel Casa La Fe",
+      "creditUri": "https://maps.google.com/maps/contrib/117144570069026886969"
+    }
+  ]
+}

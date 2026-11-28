@@ -1,0 +1,63 @@
+{
+  "query": "Ciqala Suites Hotel San Juan Puerto Rico",
+  "name": "Ciqala Suites Hotel",
+  "address": "752 Av. Manuel Fernández Juncos, San Juan, 00907, Porto Rico",
+  "city": "San Juan",
+  "country": "Porto Rico",
+  "location": {
+    "latitude": 18.4524912,
+    "longitude": -66.08428169999999
+  },
+  "rating": 4,
+  "ratingCount": 1090,
+  "website": "http://www.ciqalasuites.com/",
+  "phone": "+1 787-998-1159",
+  "summary": "Polished suites & apartments in a modern property with a rooftop pool, plus free breakfast & snacks.",
+  "googleMaps": "https://maps.google.com/?cid=11487330030891502818&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ0ZVYLSRvA4wR4gz39Mwxa58",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/ciqala-suites-hotel/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Ciqala Suites Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/103013526541196528426"
+    },
+    {
+      "file": "/hoteis/ciqala-suites-hotel/2.jpg",
+      "width": 4200,
+      "height": 2700,
+      "credit": "Ciqala Suites Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/103013526541196528426"
+    },
+    {
+      "file": "/hoteis/ciqala-suites-hotel/3.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "April Tomascik",
+      "creditUri": "https://maps.google.com/maps/contrib/117100719838995837212"
+    },
+    {
+      "file": "/hoteis/ciqala-suites-hotel/4.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "E Berrios",
+      "creditUri": "https://maps.google.com/maps/contrib/104493274649256791003"
+    },
+    {
+      "file": "/hoteis/ciqala-suites-hotel/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Ciqala Suites Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/103013526541196528426"
+    },
+    {
+      "file": "/hoteis/ciqala-suites-hotel/6.jpg",
+      "width": 4200,
+      "height": 2400,
+      "credit": "Ciqala Suites Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/103013526541196528426"
+    }
+  ]
+}

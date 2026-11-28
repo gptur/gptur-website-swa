@@ -1,0 +1,76 @@
+{
+  "query": "Kaya Hotel Amman Amman",
+  "name": "Kaya Hotel Amman",
+  "address": "Ar-Razi St., عمّان، Jordânia",
+  "city": "عمّان",
+  "country": "Jordânia",
+  "location": {
+    "latitude": 31.963895299999997,
+    "longitude": 35.916452
+  },
+  "rating": 4.5,
+  "ratingCount": 1038,
+  "website": "https://kayahotel.com.jo/",
+  "phone": "+962 6 464 8883",
+  "googleMaps": "https://maps.google.com/?cid=4921583108941283429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJt9RO0VNfGxURZQACDcP5TEQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/kaya-hotel-amman/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Kaya Hotel Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/102543371290163820095"
+    },
+    {
+      "file": "/hoteis/kaya-hotel-amman/2.jpg",
+      "width": 1024,
+      "height": 768,
+      "credit": "Kaya Hotel Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/102543371290163820095"
+    },
+    {
+      "file": "/hoteis/kaya-hotel-amman/3.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Kaya Hotel Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/102543371290163820095"
+    },
+    {
+      "file": "/hoteis/kaya-hotel-amman/4.jpg",
+      "width": 960,
+      "height": 1280,
+      "credit": "Kaya Hotel Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/102543371290163820095"
+    },
+    {
+      "file": "/hoteis/kaya-hotel-amman/5.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Kaya Hotel Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/102543371290163820095"
+    },
+    {
+      "file": "/hoteis/kaya-hotel-amman/6.jpg",
+      "width": 853,
+      "height": 1280,
+      "credit": "Kaya Hotel Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/102543371290163820095"
+    },
+    {
+      "file": "/hoteis/kaya-hotel-amman/7.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Kaya Hotel Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/102543371290163820095"
+    },
+    {
+      "file": "/hoteis/kaya-hotel-amman/8.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Kaya Hotel Amman",
+      "creditUri": "https://maps.google.com/maps/contrib/102543371290163820095"
+    }
+  ]
+}

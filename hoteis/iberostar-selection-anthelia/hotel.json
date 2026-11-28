@@ -1,0 +1,63 @@
+{
+  "query": "Iberostar Selection Anthelia Adeje",
+  "name": "Iberostar Selection Anthelia",
+  "address": "C. Londres, 15, 38660 Costa Adeje, Santa Cruz de Tenerife, Espanha",
+  "city": "Costa Adeje",
+  "country": "Espanha",
+  "location": {
+    "latitude": 28.0895917,
+    "longitude": -16.7375807
+  },
+  "rating": 4.8,
+  "ratingCount": 4984,
+  "website": "https://www.iberostar.com/en/hotels/tenerife/iberostar-selection-anthelia/?utm_source=gmb&utm_medium=organic&utm_campaign=IBSVOL_EMEA_SEOLOC_GMB_NA_EN_ESP_CAN_TFE_ANT_PULL_NA_NA_NA_NA_NA",
+  "phone": "+34 922 71 33 35",
+  "summary": "Contemporary rooms & suites in a laid-back resort featuring ocean views, 5 restaurants & 3 bars.",
+  "googleMaps": "https://maps.google.com/?cid=2675981067323761072&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJmXfOj06XagwRsOGAT5r-IiU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/iberostar-selection-anthelia/1.jpg",
+      "width": 1750,
+      "height": 1165,
+      "credit": "Iberostar Selection Anthelia",
+      "creditUri": "https://maps.google.com/maps/contrib/117010777395966019073"
+    },
+    {
+      "file": "/hoteis/iberostar-selection-anthelia/2.jpg",
+      "width": 3360,
+      "height": 2240,
+      "credit": "Iberostar Selection Anthelia",
+      "creditUri": "https://maps.google.com/maps/contrib/117010777395966019073"
+    },
+    {
+      "file": "/hoteis/iberostar-selection-anthelia/3.jpg",
+      "width": 3608,
+      "height": 2408,
+      "credit": "Iberostar Selection Anthelia",
+      "creditUri": "https://maps.google.com/maps/contrib/117010777395966019073"
+    },
+    {
+      "file": "/hoteis/iberostar-selection-anthelia/4.jpg",
+      "width": 1680,
+      "height": 1120,
+      "credit": "Iberostar Selection Anthelia",
+      "creditUri": "https://maps.google.com/maps/contrib/117010777395966019073"
+    },
+    {
+      "file": "/hoteis/iberostar-selection-anthelia/5.jpg",
+      "width": 2428,
+      "height": 1820,
+      "credit": "Iberostar Selection Anthelia",
+      "creditUri": "https://maps.google.com/maps/contrib/117010777395966019073"
+    },
+    {
+      "file": "/hoteis/iberostar-selection-anthelia/6.jpg",
+      "width": 3360,
+      "height": 2240,
+      "credit": "Iberostar Selection Anthelia",
+      "creditUri": "https://maps.google.com/maps/contrib/117010777395966019073"
+    }
+  ]
+}
