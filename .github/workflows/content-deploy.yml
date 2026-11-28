@@ -1,0 +1,28 @@
+# Publica o conteúdo (fotos dos hotéis dos orçamentos, em hoteis/) em content.gptur.pt.
+# Corre só na branch "content", para não disparar os outros workflows deste repositório (que correm na main).
+name: Conteúdos (content.gptur.pt)
+
+on:
+  push:
+    branches:
+      - content
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    name: Publicar em content.gptur.pt
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Publicar
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN_LIVELY_SEA_0CFCEA10F }}
+          action: "upload"
+          app_location: "/"
+          api_location: ""
+          output_location: "."
+          skip_app_build: true
+          production_branch: "content"
