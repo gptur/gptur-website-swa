@@ -12,10 +12,24 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     name: Publicar em content.gptur.pt
+    # a static web app só aceita deploys do GitHub com identificação OIDC (deploymentAuthPolicy: GitHub)
+    permissions:
+      id-token: write
+      contents: read
     steps:
       - uses: actions/checkout@v4
         with:
           lfs: false
+      - name: Install OIDC Client from Core Package
+        run: npm install @actions/core@1.6.0 @actions/http-client
+      - name: Get Id Token
+        uses: actions/github-script@v6
+        id: idtoken
+        with:
+          script: |
+            const coredemo = require('@actions/core')
+            return await coredemo.getIDToken()
+          result-encoding: string
       - name: Publicar
         uses: Azure/static-web-apps-deploy@v1
         with:
@@ -26,3 +40,4 @@ jobs:
           output_location: "."
           skip_app_build: true
           production_branch: "content"
+          github_id_token: ${{ steps.idtoken.outputs.result }}
