@@ -1,0 +1,56 @@
+{
+  "query": "Estelar Milla de Oro Medellin",
+  "name": "ESTELAR Milla de Oro Hotel",
+  "address": "Cl. 3 Sur #43a-64, El Poblado, Medellín, El Poblado, Medellín, Antioquia, Colômbia",
+  "city": "Medellín",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 6.2013194,
+    "longitude": -75.5732173
+  },
+  "rating": 4.7,
+  "ratingCount": 2725,
+  "website": "https://www.estelarmilladeoro.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness&utm_content=MillaOro&partner=6458",
+  "phone": "+57 604 3696300",
+  "summary": "Upmarket lodging with an airy restaurant & a lobby bar, plus a spa & a terrace with hot tubs.",
+  "googleMaps": "https://maps.google.com/?cid=12186951970245451779&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJpdroO3mCRo4RAyA6aT_AIKk",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/estelar-milla-de-oro-hotel/1.jpg",
+      "width": 1500,
+      "height": 1001,
+      "credit": "ESTELAR Milla de Oro Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/112120582795553084717"
+    },
+    {
+      "file": "/hoteis/estelar-milla-de-oro-hotel/2.jpg",
+      "width": 4160,
+      "height": 2340,
+      "credit": "Orlando “Monoreplicante” Rodríguez",
+      "creditUri": "https://maps.google.com/maps/contrib/105415176363292906664"
+    },
+    {
+      "file": "/hoteis/estelar-milla-de-oro-hotel/3.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Angélica Isabel Rodriguez",
+      "creditUri": "https://maps.google.com/maps/contrib/113413691098897767886"
+    },
+    {
+      "file": "/hoteis/estelar-milla-de-oro-hotel/4.jpg",
+      "width": 1500,
+      "height": 1000,
+      "credit": "ESTELAR Milla de Oro Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/112120582795553084717"
+    },
+    {
+      "file": "/hoteis/estelar-milla-de-oro-hotel/5.jpg",
+      "width": 1500,
+      "height": 1001,
+      "credit": "ESTELAR Milla de Oro Hotel",
+      "creditUri": "https://maps.google.com/maps/contrib/112120582795553084717"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "query": "Decameron Baru Baru Cartagena",
+  "name": "Decameron Barú, A Trademark All Inclusive",
+  "address": "Km 7 Sector, Portonaito, Cartagena de Indias, Bolívar, Colômbia",
+  "city": "Portonaito",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 10.242355199999999,
+    "longitude": -75.6052101
+  },
+  "rating": 4.5,
+  "ratingCount": 10622,
+  "website": "https://www.decameron.com/es/hoteles/baru/decameron-baru/?partner=8945&utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
+  "phone": "+57 314 3866379",
+  "summary": "Quartos em propriedade casual com tudo incluído, praia privativa, restaurantes e esportes aquáticos.",
+  "googleMaps": "https://maps.google.com/?cid=11261424230694796098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJSaUTZjMk9o4RQjuKF6ydSJw",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/decameron-baru-a-trademark-all-inclusive/1.jpg",
+      "width": 798,
+      "height": 400,
+      "credit": "Decameron Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/108362428637651736904"
+    },
+    {
+      "file": "/hoteis/decameron-baru-a-trademark-all-inclusive/2.jpg",
+      "width": 2560,
+      "height": 1800,
+      "credit": "Decameron Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/101108801895953729892"
+    },
+    {
+      "file": "/hoteis/decameron-baru-a-trademark-all-inclusive/3.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Helmuth Trefftz",
+      "creditUri": "https://maps.google.com/maps/contrib/101397599829006652299"
+    },
+    {
+      "file": "/hoteis/decameron-baru-a-trademark-all-inclusive/4.jpg",
+      "width": 2560,
+      "height": 1800,
+      "credit": "Decameron Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/101108801895953729892"
+    },
+    {
+      "file": "/hoteis/decameron-baru-a-trademark-all-inclusive/5.jpg",
+      "width": 2560,
+      "height": 1800,
+      "credit": "Decameron Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/101108801895953729892"
+    }
+  ]
+}

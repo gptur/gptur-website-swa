@@ -1,0 +1,56 @@
+{
+  "query": "NH Collection Bogota Andino Royal Bogota",
+  "name": "Hotel NH Collection Bogotá Andino Royal",
+  "address": "Ac. 85 #1228, Bogotá, Colômbia",
+  "city": "Bogotá",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 4.668787399999999,
+    "longitude": -74.0524124
+  },
+  "rating": 4.6,
+  "ratingCount": 1468,
+  "website": "https://www.nh-hotels.com/en/hotel/nh-collection-bogota-andino-royal?utm_campaign=local-gmb&utm_medium=organic_search&utm_source=google_gmb",
+  "phone": "+57 601 6513131",
+  "summary": "Trendy rooms & suites in an upscale hotel with complimentary Wi-Fi, a bar & a rooftop terrace.",
+  "googleMaps": "https://maps.google.com/?cid=18008745152782931928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJDUefE5eaP44R2BcqUk3q6_k",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-nh-collection-bogota-andino-royal/1.jpg",
+      "width": 1840,
+      "height": 1228,
+      "credit": "Hotel NH Collection Bogotá Andino Royal",
+      "creditUri": "https://maps.google.com/maps/contrib/101295655266350988421"
+    },
+    {
+      "file": "/hoteis/hotel-nh-collection-bogota-andino-royal/2.jpg",
+      "width": 1000,
+      "height": 667,
+      "credit": "Hotel NH Collection Bogotá Andino Royal",
+      "creditUri": "https://maps.google.com/maps/contrib/101295655266350988421"
+    },
+    {
+      "file": "/hoteis/hotel-nh-collection-bogota-andino-royal/3.jpg",
+      "width": 1000,
+      "height": 667,
+      "credit": "Hotel NH Collection Bogotá Andino Royal",
+      "creditUri": "https://maps.google.com/maps/contrib/101295655266350988421"
+    },
+    {
+      "file": "/hoteis/hotel-nh-collection-bogota-andino-royal/4.jpg",
+      "width": 1000,
+      "height": 667,
+      "credit": "Hotel NH Collection Bogotá Andino Royal",
+      "creditUri": "https://maps.google.com/maps/contrib/101295655266350988421"
+    },
+    {
+      "file": "/hoteis/hotel-nh-collection-bogota-andino-royal/5.jpg",
+      "width": 667,
+      "height": 1000,
+      "credit": "Hotel NH Collection Bogotá Andino Royal",
+      "creditUri": "https://maps.google.com/maps/contrib/101295655266350988421"
+    }
+  ]
+}

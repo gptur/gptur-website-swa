@@ -1,0 +1,56 @@
+{
+  "query": "El Marques Hotel Boutique by GEH Cartagena",
+  "name": "El Marqués By GEH Suites",
+  "address": "Calle Nuestra Señora del Carmen #33- 41, El Centro, Cartagena de Indias, Bolívar, Colômbia",
+  "city": "Cartagena de Indias",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 10.4235819,
+    "longitude": -75.5522379
+  },
+  "rating": 4.3,
+  "ratingCount": 328,
+  "website": "https://www.elmarqueshotelboutique.com/es",
+  "phone": "+57 333 6025669",
+  "summary": "Hotel refinado da era colonial, com um restaurante elegante, uma adega e uma piscina externa.",
+  "googleMaps": "https://maps.google.com/?cid=13078457827858739200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJVVVVwLkl9o4RAHByDxoEgLU",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/el-marques-by-geh-suites/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "El Marqués By GEH Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/100273014787557172945"
+    },
+    {
+      "file": "/hoteis/el-marques-by-geh-suites/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "El Marqués By GEH Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/100273014787557172945"
+    },
+    {
+      "file": "/hoteis/el-marques-by-geh-suites/3.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "El Marqués By GEH Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/100273014787557172945"
+    },
+    {
+      "file": "/hoteis/el-marques-by-geh-suites/4.jpg",
+      "width": 2000,
+      "height": 1500,
+      "credit": "El Marqués By GEH Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/100273014787557172945"
+    },
+    {
+      "file": "/hoteis/el-marques-by-geh-suites/5.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "El Marqués By GEH Suites",
+      "creditUri": "https://maps.google.com/maps/contrib/100273014787557172945"
+    }
+  ]
+}
