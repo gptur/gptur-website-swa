@@ -1,0 +1,63 @@
+{
+  "query": "Melia Dunas Beach Resort Spa Santa Maria Sal",
+  "name": "Melia Dunas Beach Resort & Spa",
+  "address": "ZDTI Algodoeiro Santa Maria, Sal 4112, Cabo Verde",
+  "city": "Sal",
+  "country": "Cabo Verde",
+  "location": {
+    "latitude": 16.616246999999998,
+    "longitude": -22.924059
+  },
+  "rating": 3.9,
+  "ratingCount": 4400,
+  "website": "https://www.melia.com/en/hotels/cape-verde/isla-de-sal/melia-dunas-beach-resort-spa?utm_campaign=google&utm_content=7063&utm_medium=organic&utm_source=directories",
+  "phone": "+238 242 23 40",
+  "summary": "Estância turística de luxo com tudo incluído com vários bares e restaurantes, spa e piscinas.",
+  "googleMaps": "https://maps.google.com/?cid=14898498871470550611&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJq3Xb_B1cSwkRU26PuMkZws4",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/melia-dunas-beach-resort-spa/1.jpg",
+      "width": 1078,
+      "height": 720,
+      "credit": "Meliá Dunas Beach Resort & Spa All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/111119999555035090987"
+    },
+    {
+      "file": "/hoteis/melia-dunas-beach-resort-spa/2.jpg",
+      "width": 1078,
+      "height": 720,
+      "credit": "Meliá Dunas Beach Resort & Spa All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/111119999555035090987"
+    },
+    {
+      "file": "/hoteis/melia-dunas-beach-resort-spa/3.jpg",
+      "width": 1785,
+      "height": 1005,
+      "credit": "Meliá Dunas Beach Resort & Spa All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/111119999555035090987"
+    },
+    {
+      "file": "/hoteis/melia-dunas-beach-resort-spa/4.jpg",
+      "width": 1078,
+      "height": 720,
+      "credit": "Meliá Dunas Beach Resort & Spa All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/111119999555035090987"
+    },
+    {
+      "file": "/hoteis/melia-dunas-beach-resort-spa/5.jpg",
+      "width": 3000,
+      "height": 2005,
+      "credit": "Meliá Dunas Beach Resort & Spa All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/111119999555035090987"
+    },
+    {
+      "file": "/hoteis/melia-dunas-beach-resort-spa/6.jpg",
+      "width": 1079,
+      "height": 720,
+      "credit": "Meliá Dunas Beach Resort & Spa All Inclusive",
+      "creditUri": "https://maps.google.com/maps/contrib/111119999555035090987"
+    }
+  ]
+}
