@@ -1,0 +1,56 @@
+{
+  "query": "Charleston Santa Teresa Cartagena Cartagena",
+  "name": "Hotel Charleston Santa Teresa",
+  "address": "Cra. 3 #31-23, El Centro, Cartagena de Indias, Bolívar, Colômbia",
+  "city": "Cartagena de Indias",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 10.422267399999999,
+    "longitude": -75.5525837
+  },
+  "rating": 4.7,
+  "ratingCount": 1736,
+  "website": "https://www.hotelcharlestonsantateresa.com/?utm_source=yext&utm_medium=referral",
+  "phone": "+57 605 6649494",
+  "summary": "Acomodações sofisticadas em um edifício de estilo colonial com três restaurantes, um spa tranquilo e piscina.",
+  "googleMaps": "https://maps.google.com/?cid=10320571907180606986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJj911a50v9o4RCjZgBngJOo8",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-charleston-santa-teresa/1.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "Hotel Charleston Santa Teresa",
+      "creditUri": "https://maps.google.com/maps/contrib/106192022316192040315"
+    },
+    {
+      "file": "/hoteis/hotel-charleston-santa-teresa/2.jpg",
+      "width": 1800,
+      "height": 1201,
+      "credit": "Hotel Charleston Santa Teresa",
+      "creditUri": "https://maps.google.com/maps/contrib/106192022316192040315"
+    },
+    {
+      "file": "/hoteis/hotel-charleston-santa-teresa/3.jpg",
+      "width": 4800,
+      "height": 3135,
+      "credit": "Hotel Charleston Santa Teresa",
+      "creditUri": "https://maps.google.com/maps/contrib/106192022316192040315"
+    },
+    {
+      "file": "/hoteis/hotel-charleston-santa-teresa/4.jpg",
+      "width": 3071,
+      "height": 2048,
+      "credit": "Hotel Charleston Santa Teresa",
+      "creditUri": "https://maps.google.com/maps/contrib/106192022316192040315"
+    },
+    {
+      "file": "/hoteis/hotel-charleston-santa-teresa/5.jpg",
+      "width": 4800,
+      "height": 3204,
+      "credit": "Hotel Charleston Santa Teresa",
+      "creditUri": "https://maps.google.com/maps/contrib/106192022316192040315"
+    }
+  ]
+}

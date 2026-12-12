@@ -1,0 +1,56 @@
+{
+  "query": "Los Sueños Marriott Ocean & Golf Resort Herradura",
+  "name": "Los Suenos Marriott Ocean & Golf Resort",
+  "address": "800 meters west of Herradura entrance, Puntarenas Province, Playa Herradura, 60101, Costa Rica",
+  "city": "Playa Herradura",
+  "country": "Costa Rica",
+  "location": {
+    "latitude": 9.6529829,
+    "longitude": -84.65976479999999
+  },
+  "rating": 4.7,
+  "ratingCount": 6622,
+  "website": "https://www.marriott.com/en-us/hotels/sjols-los-suenos-marriott-ocean-and-golf-resort/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+  "phone": "+506 2630 9000",
+  "summary": "Upscale rooms & suites, plus 5 restaurants, a golf course, a spa & direct beach access.",
+  "googleMaps": "https://maps.google.com/?cid=6908302414882267159&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJK_dD4CXECo8RF-AH0HE4318",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/los-suenos-marriott-ocean-golf-resort/1.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Los Suenos Marriott Ocean & Golf Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/101077587846629224600"
+    },
+    {
+      "file": "/hoteis/los-suenos-marriott-ocean-golf-resort/2.jpg",
+      "width": 1440,
+      "height": 810,
+      "credit": "Los Suenos Marriott Ocean & Golf Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/101077587846629224600"
+    },
+    {
+      "file": "/hoteis/los-suenos-marriott-ocean-golf-resort/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Francine Peace",
+      "creditUri": "https://maps.google.com/maps/contrib/117757267107810751908"
+    },
+    {
+      "file": "/hoteis/los-suenos-marriott-ocean-golf-resort/4.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Los Suenos Marriott Ocean & Golf Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/101077587846629224600"
+    },
+    {
+      "file": "/hoteis/los-suenos-marriott-ocean-golf-resort/5.jpg",
+      "width": 1024,
+      "height": 683,
+      "credit": "Los Suenos Marriott Ocean & Golf Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/101077587846629224600"
+    }
+  ]
+}

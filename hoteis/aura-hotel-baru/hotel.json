@@ -1,0 +1,56 @@
+{
+  "query": "Aura Hotel Baru Baru",
+  "name": "Aura Hotel Barú",
+  "address": "Ensenada del Cholón, Km 26, Cartagena de Indias, Isla Barú, Cartagena de Indias, Bolívar, Colômbia",
+  "city": "Cartagena de Indias",
+  "country": "Colômbia",
+  "location": {
+    "latitude": 10.158851300000002,
+    "longitude": -75.667811
+  },
+  "rating": 4.5,
+  "ratingCount": 984,
+  "website": "http://www.aurahotelbaru.com/",
+  "phone": "+57 314 5066520",
+  "summary": "Bright seaside hotel with airy rooms, plus a restaurant, activities & a beach bar.",
+  "googleMaps": "https://maps.google.com/?cid=16476562773369246853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJoXXysKyHWI4RhVQZuouCqOQ",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/aura-hotel-baru/1.jpg",
+      "width": 1920,
+      "height": 1080,
+      "credit": "Aura Hotel Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/108014154265625905694"
+    },
+    {
+      "file": "/hoteis/aura-hotel-baru/2.jpg",
+      "width": 1920,
+      "height": 1080,
+      "credit": "Aura Hotel Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/108014154265625905694"
+    },
+    {
+      "file": "/hoteis/aura-hotel-baru/3.jpg",
+      "width": 1920,
+      "height": 1080,
+      "credit": "Aura Hotel Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/108014154265625905694"
+    },
+    {
+      "file": "/hoteis/aura-hotel-baru/4.jpg",
+      "width": 1920,
+      "height": 1102,
+      "credit": "Aura Hotel Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/108014154265625905694"
+    },
+    {
+      "file": "/hoteis/aura-hotel-baru/5.jpg",
+      "width": 1920,
+      "height": 1080,
+      "credit": "Aura Hotel Barú",
+      "creditUri": "https://maps.google.com/maps/contrib/108014154265625905694"
+    }
+  ]
+}

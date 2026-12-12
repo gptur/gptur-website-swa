@@ -1,0 +1,56 @@
+{
+  "query": "Crocs Resort & Casino Jaco Jaco",
+  "name": "Croc’s Resort & Casino",
+  "address": "Av. Pastor Díaz, Provincia de Puntarenas, Jacó, Barrio Los Faroles, 61101, Costa Rica",
+  "city": "Jacó",
+  "country": "Costa Rica",
+  "location": {
+    "latitude": 9.6228739,
+    "longitude": -84.6408258
+  },
+  "rating": 4.5,
+  "ratingCount": 3535,
+  "website": "https://www.crocsresortcasino.com/",
+  "phone": "+1 800-809-5506",
+  "summary": "Upmarket resort on the beach offering a pool & a spa, plus 4 restaurants, a casino & a nightclub.",
+  "googleMaps": "https://maps.google.com/?cid=12861809492339952980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJxUuruRvHoY8RVI2rp5ZTfrI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/croc-s-resort-casino/1.jpg",
+      "width": 4800,
+      "height": 2400,
+      "credit": "Croc’s Resort & Casino",
+      "creditUri": "https://maps.google.com/maps/contrib/108919685678903877931"
+    },
+    {
+      "file": "/hoteis/croc-s-resort-casino/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Croc’s Resort & Casino",
+      "creditUri": "https://maps.google.com/maps/contrib/108919685678903877931"
+    },
+    {
+      "file": "/hoteis/croc-s-resort-casino/3.jpg",
+      "width": 1800,
+      "height": 1200,
+      "credit": "Croc’s Resort & Casino",
+      "creditUri": "https://maps.google.com/maps/contrib/108919685678903877931"
+    },
+    {
+      "file": "/hoteis/croc-s-resort-casino/4.jpg",
+      "width": 4800,
+      "height": 2400,
+      "credit": "Croc’s Resort & Casino",
+      "creditUri": "https://maps.google.com/maps/contrib/108919685678903877931"
+    },
+    {
+      "file": "/hoteis/croc-s-resort-casino/5.jpg",
+      "width": 800,
+      "height": 533,
+      "credit": "Croc’s Resort & Casino",
+      "creditUri": "https://maps.google.com/maps/contrib/108919685678903877931"
+    }
+  ]
+}

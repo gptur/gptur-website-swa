@@ -1,0 +1,55 @@
+{
+  "query": "Hyatt Centric San Jose Escazu Escazu",
+  "name": "Hyatt Centric San José Escazú",
+  "address": "Plaza Tempo, Autop. Próspero Fernández, San José, 10201, Costa Rica",
+  "city": "San José",
+  "country": "Costa Rica",
+  "location": {
+    "latitude": 9.9408677,
+    "longitude": -84.144959
+  },
+  "rating": 4.6,
+  "ratingCount": 189,
+  "website": "https://www.hyatt.com/hyatt-centric/en-US/sjoct-hyatt-centric-san-jose-escazu?src=corp_lclb_google_seo_sjoct&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+  "phone": "+506 2207 1234",
+  "googleMaps": "https://maps.google.com/?cid=6012508295352996119&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ47xjmbT7oI8RF9GaYXC4cFM",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hyatt-centric-san-jose-escazu/1.jpg",
+      "width": 2880,
+      "height": 2168,
+      "credit": "Hyatt Centric San José Escazú",
+      "creditUri": "https://maps.google.com/maps/contrib/109269431847737106918"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-jose-escazu/2.jpg",
+      "width": 2880,
+      "height": 1920,
+      "credit": "Hyatt Centric San José Escazú",
+      "creditUri": "https://maps.google.com/maps/contrib/109269431847737106918"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-jose-escazu/3.jpg",
+      "width": 2880,
+      "height": 1920,
+      "credit": "Hyatt Centric San José Escazú",
+      "creditUri": "https://maps.google.com/maps/contrib/109269431847737106918"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-jose-escazu/4.jpg",
+      "width": 2880,
+      "height": 1892,
+      "credit": "Hyatt Centric San José Escazú",
+      "creditUri": "https://maps.google.com/maps/contrib/109269431847737106918"
+    },
+    {
+      "file": "/hoteis/hyatt-centric-san-jose-escazu/5.jpg",
+      "width": 2880,
+      "height": 1897,
+      "credit": "Hyatt Centric San José Escazú",
+      "creditUri": "https://maps.google.com/maps/contrib/109269431847737106918"
+    }
+  ]
+}
