@@ -1,0 +1,62 @@
+{
+  "query": "Mantasaly Resort Diego Suarez",
+  "name": "Mantasaly Resort",
+  "address": "Andovokonko Bay, Ankorikakely, CR Ramena, Antsiranana 713, Madagascar",
+  "city": "Antsiranana",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -12.289612000000002,
+    "longitude": 49.396175
+  },
+  "rating": 3.9,
+  "ratingCount": 127,
+  "website": "https://mantasaly.com/",
+  "phone": "+261 32 03 166 02",
+  "googleMaps": "https://maps.google.com/?cid=3458634905288569695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ-xJdcfriaiIRX_N9KR-K_y8",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/mantasaly-resort/1.jpg",
+      "width": 4800,
+      "height": 3197,
+      "credit": "Mantasaly Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/100321663799787076106"
+    },
+    {
+      "file": "/hoteis/mantasaly-resort/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Mantasaly Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/100321663799787076106"
+    },
+    {
+      "file": "/hoteis/mantasaly-resort/3.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Mantasaly Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/100321663799787076106"
+    },
+    {
+      "file": "/hoteis/mantasaly-resort/4.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Mantasaly Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/100321663799787076106"
+    },
+    {
+      "file": "/hoteis/mantasaly-resort/5.jpg",
+      "width": 1671,
+      "height": 941,
+      "credit": "Mantasaly Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/100321663799787076106"
+    },
+    {
+      "file": "/hoteis/mantasaly-resort/6.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Mantasaly Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/100321663799787076106"
+    }
+  ]
+}

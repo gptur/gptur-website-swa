@@ -1,0 +1,62 @@
+{
+  "query": "Komba on the Rocks Lodge Nosy Komba",
+  "name": "Komba on the Rocks Lodge",
+  "address": "Komba on the Rocks Nosy Komba, 207, Madagascar",
+  "city": "Nosy-Be",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -13.471542099999999,
+    "longitude": 48.371537499999995
+  },
+  "rating": 5,
+  "ratingCount": 43,
+  "website": "http://www.kombaontherocks.com/",
+  "phone": "+261 32 80 569 35",
+  "googleMaps": "https://maps.google.com/?cid=16356631505482894166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJpWy9xx3DEyIRVktFbrFt_uI",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/komba-on-the-rocks-lodge/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Komba on the Rocks",
+      "creditUri": "https://maps.google.com/maps/contrib/118163459130599451605"
+    },
+    {
+      "file": "/hoteis/komba-on-the-rocks-lodge/2.jpg",
+      "width": 2907,
+      "height": 3795,
+      "credit": "Komba on the Rocks",
+      "creditUri": "https://maps.google.com/maps/contrib/118163459130599451605"
+    },
+    {
+      "file": "/hoteis/komba-on-the-rocks-lodge/3.jpg",
+      "width": 2604,
+      "height": 4624,
+      "credit": "Komba on the Rocks",
+      "creditUri": "https://maps.google.com/maps/contrib/118163459130599451605"
+    },
+    {
+      "file": "/hoteis/komba-on-the-rocks-lodge/4.jpg",
+      "width": 2250,
+      "height": 4000,
+      "credit": "Komba on the Rocks",
+      "creditUri": "https://maps.google.com/maps/contrib/118163459130599451605"
+    },
+    {
+      "file": "/hoteis/komba-on-the-rocks-lodge/5.jpg",
+      "width": 2250,
+      "height": 4000,
+      "credit": "Komba on the Rocks",
+      "creditUri": "https://maps.google.com/maps/contrib/118163459130599451605"
+    },
+    {
+      "file": "/hoteis/komba-on-the-rocks-lodge/6.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Komba on the Rocks",
+      "creditUri": "https://maps.google.com/maps/contrib/118163459130599451605"
+    }
+  ]
+}

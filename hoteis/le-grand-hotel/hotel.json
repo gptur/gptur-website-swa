@@ -1,0 +1,63 @@
+{
+  "query": "Le Grand Hotel Diego Diego Suarez",
+  "name": "Le Grand Hotel",
+  "address": "77 Rue Colbert, Antsiranana 201, Madagascar",
+  "city": "Antsiranana",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -12.2765423,
+    "longitude": 49.292110099999995
+  },
+  "rating": 3.7,
+  "ratingCount": 238,
+  "website": "https://www.facebook.com/grandhoteldiego/",
+  "phone": "+261 32 40 881 43",
+  "summary": "Relaxed hotel offering warmly decorated rooms & suites, plus dining, an outdoor pool & a spa.",
+  "googleMaps": "https://maps.google.com/?cid=9657601009779996137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ5UnriIccayIR6fVjQvOwBoY",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/le-grand-hotel/1.jpg",
+      "width": 3456,
+      "height": 2304,
+      "credit": "Dr. Thomas Liptak",
+      "creditUri": "https://maps.google.com/maps/contrib/102276012572215644024"
+    },
+    {
+      "file": "/hoteis/le-grand-hotel/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "JM DPY",
+      "creditUri": "https://maps.google.com/maps/contrib/105594229759313370599"
+    },
+    {
+      "file": "/hoteis/le-grand-hotel/3.jpg",
+      "width": 2981,
+      "height": 1468,
+      "credit": "Roberto Sbraccia",
+      "creditUri": "https://maps.google.com/maps/contrib/117504330110080692485"
+    },
+    {
+      "file": "/hoteis/le-grand-hotel/4.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Edyta Morawska",
+      "creditUri": "https://maps.google.com/maps/contrib/101926516343744679780"
+    },
+    {
+      "file": "/hoteis/le-grand-hotel/5.jpg",
+      "width": 4624,
+      "height": 3468,
+      "credit": "Irek F",
+      "creditUri": "https://maps.google.com/maps/contrib/100055993732790875045"
+    },
+    {
+      "file": "/hoteis/le-grand-hotel/6.jpg",
+      "width": 3968,
+      "height": 2976,
+      "credit": "Giuliano Guerretta",
+      "creditUri": "https://maps.google.com/maps/contrib/109116526882758824535"
+    }
+  ]
+}

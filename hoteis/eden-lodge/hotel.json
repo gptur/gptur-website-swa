@@ -1,0 +1,63 @@
+{
+  "query": "Eden Lodge Nosy Be",
+  "name": "Eden Lodge",
+  "address": "Baobab Beach, Pointe d'Anjanojano, Andranira (Nosy Be) 207, Madagascar",
+  "city": "Andranira (Nosy Be)",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -13.59987,
+    "longitude": 48.136994099999995
+  },
+  "rating": 4.6,
+  "ratingCount": 41,
+  "website": "http://www.edenlodge.net/",
+  "phone": "+261 20 86 931 19",
+  "summary": "Secluded all-inclusive resort offering rustic cottages next to the beach, plus water sports.",
+  "googleMaps": "https://maps.google.com/?cid=3215815911419707933&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJAQAAAMC5EyIRHYI4h4jfoCw",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/eden-lodge/1.jpg",
+      "width": 3504,
+      "height": 2336,
+      "credit": "Eden Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/109664072676890159722"
+    },
+    {
+      "file": "/hoteis/eden-lodge/2.jpg",
+      "width": 1900,
+      "height": 1267,
+      "credit": "Eden Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/109664072676890159722"
+    },
+    {
+      "file": "/hoteis/eden-lodge/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Martin Weland",
+      "creditUri": "https://maps.google.com/maps/contrib/111110593505867218405"
+    },
+    {
+      "file": "/hoteis/eden-lodge/4.jpg",
+      "width": 1900,
+      "height": 1267,
+      "credit": "Eden Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/109664072676890159722"
+    },
+    {
+      "file": "/hoteis/eden-lodge/5.jpg",
+      "width": 1900,
+      "height": 1267,
+      "credit": "Eden Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/109664072676890159722"
+    },
+    {
+      "file": "/hoteis/eden-lodge/6.jpg",
+      "width": 1900,
+      "height": 1267,
+      "credit": "Eden Lodge",
+      "creditUri": "https://maps.google.com/maps/contrib/109664072676890159722"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "query": "Radisson Blu Hotel Antananarivo Waterfront Antananarivo",
+  "name": "Radisson Blu Hotel, Antananarivo Waterfront",
+  "address": "Zone Tana Waterfront, Tananarive 101, Madagascar",
+  "city": "Tananarive",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -18.8902563,
+    "longitude": 47.5246662
+  },
+  "rating": 4.6,
+  "ratingCount": 674,
+  "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-antananarivo-waterfront?cid=a:se+b:gmb+c:emea+i:local+e:rdb+d:mea+h:MGTNRWT2",
+  "phone": "+261 20 22 692 00",
+  "googleMaps": "https://maps.google.com/?cid=18345993167886050714&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJW4rIqYaB8CERmmWXv5UPmv4",
+  "otherMatches": [
+    "Radisson Hotel Tamboho Waterfront Antananarivo — Zone Tana Waterfront, Tananarive 101, Madagascar"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/radisson-blu-hotel-antananarivo-waterfront/1.jpg",
+      "width": 1023,
+      "height": 766,
+      "credit": "Radisson Blu Hotel, Antananarivo Waterfront",
+      "creditUri": "https://maps.google.com/maps/contrib/104510258193700974222"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-antananarivo-waterfront/2.jpg",
+      "width": 4096,
+      "height": 2304,
+      "credit": "Jean-Pascal",
+      "creditUri": "https://maps.google.com/maps/contrib/102943615837888649151"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-antananarivo-waterfront/3.jpg",
+      "width": 3840,
+      "height": 2560,
+      "credit": "Radisson Blu Hotel, Antananarivo Waterfront",
+      "creditUri": "https://maps.google.com/maps/contrib/104510258193700974222"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-antananarivo-waterfront/4.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Radisson Blu Hotel, Antananarivo Waterfront",
+      "creditUri": "https://maps.google.com/maps/contrib/104510258193700974222"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-antananarivo-waterfront/5.jpg",
+      "width": 1023,
+      "height": 682,
+      "credit": "Radisson Blu Hotel, Antananarivo Waterfront",
+      "creditUri": "https://maps.google.com/maps/contrib/104510258193700974222"
+    },
+    {
+      "file": "/hoteis/radisson-blu-hotel-antananarivo-waterfront/6.jpg",
+      "width": 3840,
+      "height": 2560,
+      "credit": "Radisson Blu Hotel, Antananarivo Waterfront",
+      "creditUri": "https://maps.google.com/maps/contrib/104510258193700974222"
+    }
+  ]
+}

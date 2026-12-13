@@ -1,0 +1,61 @@
+{
+  "query": "Villa c'est la vie Nosy Komba",
+  "name": "Villa c'est la vie",
+  "address": "Bureau DHL Nosy komba, 207, Madagascar",
+  "city": "Nosy-Be",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -13.4842236,
+    "longitude": 48.329882999999995
+  },
+  "rating": 4.9,
+  "ratingCount": 62,
+  "phone": "+261 32 78 874 42",
+  "googleMaps": "https://maps.google.com/?cid=5261415308072245137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJTWEyVgzDEyIRkddytVhNBEk",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/villa-c-est-la-vie/1.jpg",
+      "width": 806,
+      "height": 487,
+      "credit": "Villa c'est la vie",
+      "creditUri": "https://maps.google.com/maps/contrib/110293685913184441501"
+    },
+    {
+      "file": "/hoteis/villa-c-est-la-vie/2.jpg",
+      "width": 1200,
+      "height": 1600,
+      "credit": "Jessica Richnow",
+      "creditUri": "https://maps.google.com/maps/contrib/109661769551561938767"
+    },
+    {
+      "file": "/hoteis/villa-c-est-la-vie/3.jpg",
+      "width": 844,
+      "height": 484,
+      "credit": "Villa c'est la vie",
+      "creditUri": "https://maps.google.com/maps/contrib/110293685913184441501"
+    },
+    {
+      "file": "/hoteis/villa-c-est-la-vie/4.jpg",
+      "width": 1080,
+      "height": 1853,
+      "credit": "Villa c'est la vie",
+      "creditUri": "https://maps.google.com/maps/contrib/110293685913184441501"
+    },
+    {
+      "file": "/hoteis/villa-c-est-la-vie/5.jpg",
+      "width": 1080,
+      "height": 1752,
+      "credit": "Villa c'est la vie",
+      "creditUri": "https://maps.google.com/maps/contrib/110293685913184441501"
+    },
+    {
+      "file": "/hoteis/villa-c-est-la-vie/6.jpg",
+      "width": 3264,
+      "height": 1836,
+      "credit": "Olivier Maitre",
+      "creditUri": "https://maps.google.com/maps/contrib/107243146237290945469"
+    }
+  ]
+}

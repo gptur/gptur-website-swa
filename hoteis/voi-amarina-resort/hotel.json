@@ -1,0 +1,62 @@
+{
+  "query": "VOI Amarina Resort Nosy Be",
+  "name": "VOI Amarina Resort",
+  "address": "Hellville 207, BP202, Madagascar",
+  "city": "BP202",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -13.2176984,
+    "longitude": 48.246972799999995
+  },
+  "rating": 4.6,
+  "ratingCount": 447,
+  "website": "https://www.voihotels.com/resort/voi-amarina?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile&utm_content=amarina_resort",
+  "phone": "+261 38 94 120 80",
+  "googleMaps": "https://maps.google.com/?cid=687662494948073887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ00q6-FKlEyIRnyG9UGURiwk",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/voi-amarina-resort/1.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "VOI Amarina Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/107020051447553611607"
+    },
+    {
+      "file": "/hoteis/voi-amarina-resort/2.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Francesco Miola",
+      "creditUri": "https://maps.google.com/maps/contrib/116195397874348335160"
+    },
+    {
+      "file": "/hoteis/voi-amarina-resort/3.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "VOI Amarina Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/107020051447553611607"
+    },
+    {
+      "file": "/hoteis/voi-amarina-resort/4.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Francesca Borza",
+      "creditUri": "https://maps.google.com/maps/contrib/101388370028830928021"
+    },
+    {
+      "file": "/hoteis/voi-amarina-resort/5.jpg",
+      "width": 2048,
+      "height": 1365,
+      "credit": "VOI Amarina Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/107020051447553611607"
+    },
+    {
+      "file": "/hoteis/voi-amarina-resort/6.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "VOI Amarina Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/107020051447553611607"
+    }
+  ]
+}

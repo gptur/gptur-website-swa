@@ -1,0 +1,63 @@
+{
+  "query": "Iharana Bush Camp Ankarana",
+  "name": "Iharana Bush Camp",
+  "address": "Massif de l'Ankarana, 204 Diégo-Suarez, Antsiranana, Madagascar, Diego Suarez 204, Madagascar",
+  "city": "Diego Suarez",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -12.9304651,
+    "longitude": 49.1567516
+  },
+  "rating": 4,
+  "ratingCount": 21,
+  "phone": "+261 32 11 062 96",
+  "googleMaps": "https://maps.google.com/?cid=9241719108353723753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJp_0d91vCFCIRaQ1dd5AuQYA",
+  "otherMatches": [
+    "Iharana Bush Camp — c/o Océane Aventures, 22 Rue Andrianary Ratianarivo, Ampasamadinika, Antananarivo 101, Madagascar"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/iharana-bush-camp/1.jpg",
+      "width": 4656,
+      "height": 2620,
+      "credit": "Bruno Carregosa",
+      "creditUri": "https://maps.google.com/maps/contrib/105514189016710438888"
+    },
+    {
+      "file": "/hoteis/iharana-bush-camp/2.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Hanitra Manuella RAKOTOBE",
+      "creditUri": "https://maps.google.com/maps/contrib/112960571026718123607"
+    },
+    {
+      "file": "/hoteis/iharana-bush-camp/3.jpg",
+      "width": 750,
+      "height": 688,
+      "credit": "Office Régional du Tourisme de Diégo Suarez",
+      "creditUri": "https://maps.google.com/maps/contrib/107557581241555301193"
+    },
+    {
+      "file": "/hoteis/iharana-bush-camp/4.jpg",
+      "width": 2590,
+      "height": 3454,
+      "credit": "Stephane Dujardin",
+      "creditUri": "https://maps.google.com/maps/contrib/100629958604503514132"
+    },
+    {
+      "file": "/hoteis/iharana-bush-camp/5.jpg",
+      "width": 2048,
+      "height": 2731,
+      "credit": "Office Régional du Tourisme de Diégo Suarez",
+      "creditUri": "https://maps.google.com/maps/contrib/107557581241555301193"
+    },
+    {
+      "file": "/hoteis/iharana-bush-camp/6.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Stephane Dujardin",
+      "creditUri": "https://maps.google.com/maps/contrib/100629958604503514132"
+    }
+  ]
+}

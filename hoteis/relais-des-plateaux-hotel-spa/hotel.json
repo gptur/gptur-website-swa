@@ -1,0 +1,63 @@
+{
+  "query": "Relais des Plateaux Antananarivo",
+  "name": "Relais des Plateaux Hotel & Spa",
+  "address": "Lot 66 B, Talatamaty, Madagascar",
+  "city": "Talatamaty",
+  "country": "Madagascar",
+  "location": {
+    "latitude": -18.834139999999998,
+    "longitude": 47.463051799999995
+  },
+  "rating": 4.2,
+  "ratingCount": 519,
+  "website": "http://www.relais-des-plateaux.com/",
+  "phone": "+261 32 05 678 93",
+  "summary": "Unfussy rooms in a relaxed hotel with dining, a bar & a heated outdoor pool, plus free breakfast.",
+  "googleMaps": "https://maps.google.com/?cid=2006274514496246994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ-RfTEMSB8CER0tR3jgq41xs",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/relais-des-plateaux-hotel-spa/1.jpg",
+      "width": 1745,
+      "height": 2272,
+      "credit": "Relais des Plateaux Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/105413669619921824666"
+    },
+    {
+      "file": "/hoteis/relais-des-plateaux-hotel-spa/2.jpg",
+      "width": 2048,
+      "height": 1366,
+      "credit": "Relais des Plateaux Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/105413669619921824666"
+    },
+    {
+      "file": "/hoteis/relais-des-plateaux-hotel-spa/3.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Sylvain Stepak",
+      "creditUri": "https://maps.google.com/maps/contrib/115190372727857491783"
+    },
+    {
+      "file": "/hoteis/relais-des-plateaux-hotel-spa/4.jpg",
+      "width": 4000,
+      "height": 2252,
+      "credit": "Kasia Szu",
+      "creditUri": "https://maps.google.com/maps/contrib/101011149703525251629"
+    },
+    {
+      "file": "/hoteis/relais-des-plateaux-hotel-spa/5.jpg",
+      "width": 2832,
+      "height": 4256,
+      "credit": "Relais des Plateaux Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/105413669619921824666"
+    },
+    {
+      "file": "/hoteis/relais-des-plateaux-hotel-spa/6.jpg",
+      "width": 1500,
+      "height": 1000,
+      "credit": "Relais des Plateaux Hotel & Spa",
+      "creditUri": "https://maps.google.com/maps/contrib/105413669619921824666"
+    }
+  ]
+}
