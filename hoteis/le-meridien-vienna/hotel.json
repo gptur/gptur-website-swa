@@ -1,0 +1,63 @@
+{
+  "query": "Le Méridien Vienna Vienna",
+  "name": "Le Méridien Vienna",
+  "address": "Robert-Stolz-Platz 1, 1010 Wien, Áustria",
+  "city": "Wien",
+  "country": "Áustria",
+  "location": {
+    "latitude": 48.202629800000004,
+    "longitude": 16.3659918
+  },
+  "rating": 4.4,
+  "ratingCount": 3305,
+  "website": "https://www.marriott.com/en-us/hotels/viemd-le-meridien-vienna/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+  "phone": "+43 1 588900",
+  "summary": "Contemporary quarters in a hip property with dining, a champagne bar & a lounge with live DJs.",
+  "googleMaps": "https://maps.google.com/?cid=3943181330287564410&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ3fbpbZsHbUcReha-LIf-uDY",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/le-meridien-vienna/1.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Le Méridien Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/114057914044007632215"
+    },
+    {
+      "file": "/hoteis/le-meridien-vienna/2.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Le Méridien Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/114057914044007632215"
+    },
+    {
+      "file": "/hoteis/le-meridien-vienna/3.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Le Méridien Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/114057914044007632215"
+    },
+    {
+      "file": "/hoteis/le-meridien-vienna/4.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Le Méridien Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/114057914044007632215"
+    },
+    {
+      "file": "/hoteis/le-meridien-vienna/5.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Le Méridien Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/114057914044007632215"
+    },
+    {
+      "file": "/hoteis/le-meridien-vienna/6.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Le Méridien Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/114057914044007632215"
+    }
+  ]
+}

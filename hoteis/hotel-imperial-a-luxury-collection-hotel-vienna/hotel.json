@@ -1,0 +1,63 @@
+{
+  "query": "Hotel Imperial, a Luxury Collection Hotel, Vienna Vienna",
+  "name": "Hotel Imperial, a Luxury Collection Hotel, Vienna",
+  "address": "Kärntner Ring 16, 1010 Wien, Áustria",
+  "city": "Wien",
+  "country": "Áustria",
+  "location": {
+    "latitude": 48.20111,
+    "longitude": 16.3728713
+  },
+  "rating": 4.7,
+  "ratingCount": 1938,
+  "website": "https://www.marriott.com/en-us/hotels/vieil-hotel-imperial-a-luxury-collection-hotel-vienna/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+  "phone": "+43 1 501100",
+  "summary": "Aposentos de luxo num hotel imponente do século XIX com restaurante sofisticado, bar com piano e ginásio.",
+  "googleMaps": "https://maps.google.com/?cid=16927670692967278447&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJs8GwaZ0HbUcRb-caAc8q6-o",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hotel-imperial-a-luxury-collection-hotel-vienna/1.jpg",
+      "width": 569,
+      "height": 320,
+      "credit": "Hotel Imperial, a Luxury Collection Hotel, Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/113920798406498277613"
+    },
+    {
+      "file": "/hoteis/hotel-imperial-a-luxury-collection-hotel-vienna/2.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Ty",
+      "creditUri": "https://maps.google.com/maps/contrib/114668184467568690579"
+    },
+    {
+      "file": "/hoteis/hotel-imperial-a-luxury-collection-hotel-vienna/3.jpg",
+      "width": 3468,
+      "height": 4624,
+      "credit": "Erwin Kainer",
+      "creditUri": "https://maps.google.com/maps/contrib/118425329056844257100"
+    },
+    {
+      "file": "/hoteis/hotel-imperial-a-luxury-collection-hotel-vienna/4.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Hotel Imperial, a Luxury Collection Hotel, Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/113920798406498277613"
+    },
+    {
+      "file": "/hoteis/hotel-imperial-a-luxury-collection-hotel-vienna/5.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Hotel Imperial, a Luxury Collection Hotel, Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/113920798406498277613"
+    },
+    {
+      "file": "/hoteis/hotel-imperial-a-luxury-collection-hotel-vienna/6.jpg",
+      "width": 480,
+      "height": 320,
+      "credit": "Hotel Imperial, a Luxury Collection Hotel, Vienna",
+      "creditUri": "https://maps.google.com/maps/contrib/113920798406498277613"
+    }
+  ]
+}
