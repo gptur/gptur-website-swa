@@ -1,0 +1,54 @@
+{
+  "query": "Echeng Hotel Chengdu Chunxi Road Taikoo Li Chengdu",
+  "name": "Echeng Hotel",
+  "address": "M35F+GW6, Luomashi, Jinjiang District, Chengdu, Sichuan, China, 610000",
+  "city": "Chengdu",
+  "country": "China",
+  "location": {
+    "latitude": 30.65878,
+    "longitude": 104.07476299999999
+  },
+  "rating": 4.6,
+  "ratingCount": 33,
+  "phone": "+86 180 7832 1427",
+  "googleMaps": "https://maps.google.com/?cid=8916616271007096161&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJY9tl7zjF7zYRYZ3Yl0Evvns",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/echeng-hotel/1.jpg",
+      "width": 4080,
+      "height": 3072,
+      "credit": "DataPixel",
+      "creditUri": "https://maps.google.com/maps/contrib/107090603145835214835"
+    },
+    {
+      "file": "/hoteis/echeng-hotel/2.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Weerawit Luewanichwong",
+      "creditUri": "https://maps.google.com/maps/contrib/109469723989510367973"
+    },
+    {
+      "file": "/hoteis/echeng-hotel/3.jpg",
+      "width": 4096,
+      "height": 3072,
+      "credit": "William Ng",
+      "creditUri": "https://maps.google.com/maps/contrib/102019354588258312236"
+    },
+    {
+      "file": "/hoteis/echeng-hotel/4.jpg",
+      "width": 4096,
+      "height": 3072,
+      "credit": "William Ng",
+      "creditUri": "https://maps.google.com/maps/contrib/102019354588258312236"
+    },
+    {
+      "file": "/hoteis/echeng-hotel/5.jpg",
+      "width": 4096,
+      "height": 3072,
+      "credit": "William Ng",
+      "creditUri": "https://maps.google.com/maps/contrib/102019354588258312236"
+    }
+  ]
+}

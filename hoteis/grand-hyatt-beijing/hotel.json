@@ -1,0 +1,56 @@
+{
+  "query": "Grand Hyatt Beijing Beijing",
+  "name": "Grand Hyatt Beijing",
+  "address": "1 Dong Chang An Jie, Dong Cheng Qu, China, 100006",
+  "city": "Bei Jing Shi",
+  "country": "China",
+  "location": {
+    "latitude": 39.909802,
+    "longitude": 116.414521
+  },
+  "rating": 4.3,
+  "ratingCount": 346,
+  "website": "https://www.hyatt.com/zh-CN/hotel/china/grand-hyatt-beijing/beigh",
+  "phone": "+86 10 8518 1234",
+  "summary": "Modern rooms & suites in an elegant option featuring 5 restaurants, a spa & a fitness center.",
+  "googleMaps": "https://maps.google.com/?cid=4681092870218537582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ-7gW7stS8DURblr9-SmV9kA",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/grand-hyatt-beijing/1.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Hub Shaw",
+      "creditUri": "https://maps.google.com/maps/contrib/116874460108884519449"
+    },
+    {
+      "file": "/hoteis/grand-hyatt-beijing/2.jpg",
+      "width": 4800,
+      "height": 2529,
+      "credit": "Jan Kužník",
+      "creditUri": "https://maps.google.com/maps/contrib/108480046061850412261"
+    },
+    {
+      "file": "/hoteis/grand-hyatt-beijing/3.jpg",
+      "width": 2048,
+      "height": 1536,
+      "credit": "Vicente Russo",
+      "creditUri": "https://maps.google.com/maps/contrib/102603386697776799663"
+    },
+    {
+      "file": "/hoteis/grand-hyatt-beijing/4.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Tom Zhou",
+      "creditUri": "https://maps.google.com/maps/contrib/118215519041868550457"
+    },
+    {
+      "file": "/hoteis/grand-hyatt-beijing/5.jpg",
+      "width": 720,
+      "height": 480,
+      "credit": "All is There",
+      "creditUri": "https://maps.google.com/maps/contrib/104778639249309513365"
+    }
+  ]
+}

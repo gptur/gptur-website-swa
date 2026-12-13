@@ -1,0 +1,56 @@
+{
+  "query": "The Ritz-Carlton Chengdu Chengdu",
+  "name": "The Ritz-Carlton, Chengdu",
+  "address": "269 Shun Cheng Da Jie, Luomashi, Qing Yang Qu, Cheng Du Shi, Si Chuan Sheng, China, 610017",
+  "city": "Cheng Du Shi",
+  "country": "China",
+  "location": {
+    "latitude": 30.663912999999997,
+    "longitude": 104.069935
+  },
+  "rating": 4.1,
+  "ratingCount": 277,
+  "website": "http://ritzcarltonchengdu.cn/",
+  "phone": "+86 28 8358 8888",
+  "summary": "Posh hotel featuring 3 restaurants, a tapas bar & a cocktail lounge, plus a spa with an indoor pool.",
+  "googleMaps": "https://maps.google.com/?cid=16268108148086189017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJg_gH_TPF7zYR2atQJivuw-E",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/the-ritz-carlton-chengdu/1.jpg",
+      "width": 4080,
+      "height": 3072,
+      "credit": "Kiko",
+      "creditUri": "https://maps.google.com/maps/contrib/112820651938687190500"
+    },
+    {
+      "file": "/hoteis/the-ritz-carlton-chengdu/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "片岡和絋",
+      "creditUri": "https://maps.google.com/maps/contrib/104927498312246335110"
+    },
+    {
+      "file": "/hoteis/the-ritz-carlton-chengdu/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Truly Excellent Hotels & More",
+      "creditUri": "https://maps.google.com/maps/contrib/107422647015981027160"
+    },
+    {
+      "file": "/hoteis/the-ritz-carlton-chengdu/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Truly Excellent Hotels & More",
+      "creditUri": "https://maps.google.com/maps/contrib/107422647015981027160"
+    },
+    {
+      "file": "/hoteis/the-ritz-carlton-chengdu/5.jpg",
+      "width": 3929,
+      "height": 2252,
+      "credit": "Ken Beckett",
+      "creditUri": "https://maps.google.com/maps/contrib/106567627753682295702"
+    }
+  ]
+}

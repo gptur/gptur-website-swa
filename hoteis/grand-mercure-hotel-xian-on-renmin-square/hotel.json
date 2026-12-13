@@ -1,0 +1,55 @@
+{
+  "query": "Grand Mercure Xian on Renmin Square Xi'an",
+  "name": "Grand Mercure Hotel Xian On Renmin Square",
+  "address": "319 Dongxin Street Xian Shaanxi 710004, 新城区西安市 China, 710006",
+  "city": "西安市",
+  "country": "China",
+  "location": {
+    "latitude": 34.266272,
+    "longitude": 108.9588654
+  },
+  "rating": 4.1,
+  "ratingCount": 154,
+  "phone": "+86 29 8792 8888",
+  "summary": "Contemporary hotel featuring polished rooms & suites, in addition to a gym & meeting facilities.",
+  "googleMaps": "https://maps.google.com/?cid=1820179255125198373&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJX-xQukd6YzYRJcZFiWOTQhk",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/grand-mercure-hotel-xian-on-renmin-square/1.jpg",
+      "width": 1440,
+      "height": 1919,
+      "credit": "Oleg Naumov",
+      "creditUri": "https://maps.google.com/maps/contrib/107182732838234952924"
+    },
+    {
+      "file": "/hoteis/grand-mercure-hotel-xian-on-renmin-square/2.jpg",
+      "width": 4160,
+      "height": 3120,
+      "credit": "Yasuhiro Shimono",
+      "creditUri": "https://maps.google.com/maps/contrib/117152957772632780400"
+    },
+    {
+      "file": "/hoteis/grand-mercure-hotel-xian-on-renmin-square/3.jpg",
+      "width": 4160,
+      "height": 3120,
+      "credit": "Sao",
+      "creditUri": "https://maps.google.com/maps/contrib/104552481800040594863"
+    },
+    {
+      "file": "/hoteis/grand-mercure-hotel-xian-on-renmin-square/4.jpg",
+      "width": 1440,
+      "height": 1440,
+      "credit": "Oleg Naumov",
+      "creditUri": "https://maps.google.com/maps/contrib/107182732838234952924"
+    },
+    {
+      "file": "/hoteis/grand-mercure-hotel-xian-on-renmin-square/5.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Lucia Campos",
+      "creditUri": "https://maps.google.com/maps/contrib/111054176721231814476"
+    }
+  ]
+}

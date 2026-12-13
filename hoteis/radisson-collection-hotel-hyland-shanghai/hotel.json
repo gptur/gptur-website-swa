@@ -1,0 +1,55 @@
+{
+  "query": "Radisson Collection Hyland Shanghai Shanghai",
+  "name": "Radisson Collection Hotel, Hyland Shanghai",
+  "address": "505 Nan Jing Dong Lu, Huang Pu Qu, Shang Hai Shi, China, 200001",
+  "city": "Shang Hai Shi",
+  "country": "China",
+  "location": {
+    "latitude": 31.2357876,
+    "longitude": 121.48082380000001
+  },
+  "rating": 4.3,
+  "ratingCount": 1130,
+  "website": "https://www.radissonhotels.com/zh-cn/hotels/radisson-collection-hyland-shanghai",
+  "phone": "+86 21 6351 5888",
+  "googleMaps": "https://maps.google.com/?cid=17832848321116307559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJlefcV1twsjURZwCPyRABe_c",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/radisson-collection-hotel-hyland-shanghai/1.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "ChingHua Chuang",
+      "creditUri": "https://maps.google.com/maps/contrib/117856380800681949908"
+    },
+    {
+      "file": "/hoteis/radisson-collection-hotel-hyland-shanghai/2.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "NNchan",
+      "creditUri": "https://maps.google.com/maps/contrib/109253360858384867527"
+    },
+    {
+      "file": "/hoteis/radisson-collection-hotel-hyland-shanghai/3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Bowling Za Zaza",
+      "creditUri": "https://maps.google.com/maps/contrib/107959930175522205228"
+    },
+    {
+      "file": "/hoteis/radisson-collection-hotel-hyland-shanghai/4.jpg",
+      "width": 2736,
+      "height": 3648,
+      "credit": "Morpheus_BIP",
+      "creditUri": "https://maps.google.com/maps/contrib/102918493017285916311"
+    },
+    {
+      "file": "/hoteis/radisson-collection-hotel-hyland-shanghai/5.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Aliaksei Ilaryionau",
+      "creditUri": "https://maps.google.com/maps/contrib/102792150429789931394"
+    }
+  ]
+}

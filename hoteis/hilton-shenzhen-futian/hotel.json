@@ -1,0 +1,56 @@
+{
+  "query": "Hilton Shenzhen Futian Shenzhen",
+  "name": "Hilton Shenzhen Futian",
+  "address": "大中华国际金融中心B座, 1003 Shen Nan Da Dao, Fu Tian Qu, Shen Zhen Shi, Guang Dong Sheng, China, 518000",
+  "city": "Shen Zhen Shi",
+  "country": "China",
+  "location": {
+    "latitude": 22.5392783,
+    "longitude": 114.0700126
+  },
+  "rating": 4.2,
+  "ratingCount": 417,
+  "website": "https://www.hilton.com.cn/zh-CN/hotel/shenzhen/hilton-shenzhen-SZXSFHI/?_gl=1*1l8a7ti*_gcl_aw*R0NMLjE3MjIzODkxODMuQ2p3S0NBanducUsxQmhCdkVpd0FpN28wWC10aWFON29aMUZsZEdXOU1EcU9GRExxNThEQWcwU1pOQ0pWRUlzVC04TlFtSFJyUWhFQlhCb0NucHdRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3MjIzODkxODMuQ2p3S0NBanducUsxQmhCdkVpd0FpN28wWC10aWFON29aMUZsZEdXOU1EcU9GRExxNThEQWcwU1pOQ0pWRUlzVC04TlFtSFJyUWhFQlhCb0NucHdRQXZEX0J3RQ..*_gcl_au*MTMzNzI4NDQwMC4xNzIxOTc4NDA5",
+  "phone": "+86 755 2130 8888",
+  "summary": "Polished rooms & suites in an upscale business hotel with an outdoor pool, a gym & several eateries.",
+  "googleMaps": "https://maps.google.com/?cid=9956003258796074274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJJR_oehH0AzQRIuUr9zbUKoo",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/hilton-shenzhen-futian/1.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "지구별 여행자 habbung1214",
+      "creditUri": "https://maps.google.com/maps/contrib/112796439569917602702"
+    },
+    {
+      "file": "/hoteis/hilton-shenzhen-futian/2.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Ahmed taha",
+      "creditUri": "https://maps.google.com/maps/contrib/103347205043582217499"
+    },
+    {
+      "file": "/hoteis/hilton-shenzhen-futian/3.jpg",
+      "width": 900,
+      "height": 1600,
+      "credit": "Francis Tang",
+      "creditUri": "https://maps.google.com/maps/contrib/109921771498723721045"
+    },
+    {
+      "file": "/hoteis/hilton-shenzhen-futian/4.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Linna",
+      "creditUri": "https://maps.google.com/maps/contrib/111539152139409713483"
+    },
+    {
+      "file": "/hoteis/hilton-shenzhen-futian/5.jpg",
+      "width": 4064,
+      "height": 3048,
+      "credit": "homing Li",
+      "creditUri": "https://maps.google.com/maps/contrib/103273035727592470451"
+    }
+  ]
+}

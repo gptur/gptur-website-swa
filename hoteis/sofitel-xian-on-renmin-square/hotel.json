@@ -1,0 +1,56 @@
+{
+  "query": "Sofitel Xian on Renmin Square Xi'an",
+  "name": "Sofitel Xian On Renmin Square",
+  "address": "319 Dong Xin Jie, BeiYuanMen XiaoChi YiTiao Jie, Xin Cheng Qu, Xi An Shi, Shan Xi Sheng, China, 710004",
+  "city": "Xi An Shi",
+  "country": "China",
+  "location": {
+    "latitude": 34.2643,
+    "longitude": 108.95880000000001
+  },
+  "rating": 4.5,
+  "ratingCount": 162,
+  "website": "http://www.sofitel.com/zh/hotel-5949-%E8%A5%BF%E5%AE%89%E7%B4%A2%E8%8F%B2%E7%89%B9%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%8E%A6/index.shtml",
+  "phone": "+86 29 8792 8888",
+  "summary": "High-end hotel offering international dining, a trendy bar, a heated indoor pool & bike rentals.",
+  "googleMaps": "https://maps.google.com/?cid=967449657427764033&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJX-xQukd6YzYRQSMOcVYSbQ0",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/sofitel-xian-on-renmin-square/1.jpg",
+      "width": 4800,
+      "height": 3199,
+      "credit": "WindyLDN",
+      "creditUri": "https://maps.google.com/maps/contrib/115974469024547216161"
+    },
+    {
+      "file": "/hoteis/sofitel-xian-on-renmin-square/2.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Sheldon S",
+      "creditUri": "https://maps.google.com/maps/contrib/110807822859803047024"
+    },
+    {
+      "file": "/hoteis/sofitel-xian-on-renmin-square/3.jpg",
+      "width": 1280,
+      "height": 720,
+      "credit": "Moses Heryanto - TX TRAVEL Bogor",
+      "creditUri": "https://maps.google.com/maps/contrib/108093140316923495936"
+    },
+    {
+      "file": "/hoteis/sofitel-xian-on-renmin-square/4.jpg",
+      "width": 4096,
+      "height": 3072,
+      "credit": "Chen Chen",
+      "creditUri": "https://maps.google.com/maps/contrib/102775096541554499712"
+    },
+    {
+      "file": "/hoteis/sofitel-xian-on-renmin-square/5.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Nattakun Maksap",
+      "creditUri": "https://maps.google.com/maps/contrib/108409805517340345469"
+    }
+  ]
+}

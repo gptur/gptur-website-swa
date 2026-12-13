@@ -1,0 +1,56 @@
+{
+  "query": "The Westin Chongqing Liberation Square Chongqing",
+  "name": "The Westin Chongqing Liberation Square",
+  "address": "222  Xin Hua Lu, Yu Zhong Qu, Chong Qing Shi, China, 400010",
+  "city": "Chong Qing Shi",
+  "country": "China",
+  "location": {
+    "latitude": 29.556599999999996,
+    "longitude": 106.57991899999999
+  },
+  "rating": 4.5,
+  "ratingCount": 145,
+  "website": "https://www.marriott.com.cn/hotels/ckgwi-the-westin-chongqing-liberation-square/overview/",
+  "phone": "+86 23 6380 6666",
+  "summary": "High-end hotel offering chic rooms & suites, as well as 4 restaurants, a spa & 2 pools.",
+  "googleMaps": "https://maps.google.com/?cid=4854817343731305285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJa-9IA4c0kzYRRYuC9qbGX0M",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/the-westin-chongqing-liberation-square/1.jpg",
+      "width": 3780,
+      "height": 3024,
+      "credit": "Anthony Lee",
+      "creditUri": "https://maps.google.com/maps/contrib/114051829421915243371"
+    },
+    {
+      "file": "/hoteis/the-westin-chongqing-liberation-square/2.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Ivan Lam",
+      "creditUri": "https://maps.google.com/maps/contrib/113920869674179365936"
+    },
+    {
+      "file": "/hoteis/the-westin-chongqing-liberation-square/3.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "Patrick Schmid",
+      "creditUri": "https://maps.google.com/maps/contrib/101364997988159429654"
+    },
+    {
+      "file": "/hoteis/the-westin-chongqing-liberation-square/4.jpg",
+      "width": 4800,
+      "height": 2925,
+      "credit": "Ivan Lam",
+      "creditUri": "https://maps.google.com/maps/contrib/113920869674179365936"
+    },
+    {
+      "file": "/hoteis/the-westin-chongqing-liberation-square/5.jpg",
+      "width": 1919,
+      "height": 1080,
+      "credit": "Cultured Wanderer",
+      "creditUri": "https://maps.google.com/maps/contrib/107143605139432796924"
+    }
+  ]
+}

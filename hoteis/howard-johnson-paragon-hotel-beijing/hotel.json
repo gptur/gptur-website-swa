@@ -1,0 +1,55 @@
+{
+  "query": "Howard Johnson Paragon Hotel Beijing Beijing",
+  "name": "Howard Johnson Paragon Hotel Beijing",
+  "address": "China, Bei Jing Shi, Dong Cheng Qu, 建国门内大街建国门内大街甲18号 邮政编码: 100005",
+  "city": "Bei Jing Shi",
+  "country": "China",
+  "location": {
+    "latitude": 39.905854,
+    "longitude": 116.428447
+  },
+  "rating": 4.4,
+  "ratingCount": 357,
+  "phone": "+86 10 6526 6688",
+  "summary": "Refined rooms & suites at an upmarket business hotel offering 2 restaurants, a lounge & a gym.",
+  "googleMaps": "https://maps.google.com/?cid=2878879740457159983&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJmen7PstS8DURL40E-d7V8yc",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/howard-johnson-paragon-hotel-beijing/1.jpg",
+      "width": 4608,
+      "height": 3456,
+      "credit": "Travel bug",
+      "creditUri": "https://maps.google.com/maps/contrib/101829212160232821118"
+    },
+    {
+      "file": "/hoteis/howard-johnson-paragon-hotel-beijing/2.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Raoul",
+      "creditUri": "https://maps.google.com/maps/contrib/111061558923967021456"
+    },
+    {
+      "file": "/hoteis/howard-johnson-paragon-hotel-beijing/3.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Rares Andrei Sandru",
+      "creditUri": "https://maps.google.com/maps/contrib/101821845339142359265"
+    },
+    {
+      "file": "/hoteis/howard-johnson-paragon-hotel-beijing/4.jpg",
+      "width": 4096,
+      "height": 3072,
+      "credit": "Joanna Joanna",
+      "creditUri": "https://maps.google.com/maps/contrib/101487883811018313328"
+    },
+    {
+      "file": "/hoteis/howard-johnson-paragon-hotel-beijing/5.jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Vasile Dorin (V451)",
+      "creditUri": "https://maps.google.com/maps/contrib/109769750197655913860"
+    }
+  ]
+}

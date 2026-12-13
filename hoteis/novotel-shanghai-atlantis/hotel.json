@@ -1,0 +1,55 @@
+{
+  "query": "Novotel Atlantis Shanghai Shanghai",
+  "name": "Novotel Shanghai Atlantis",
+  "address": "728 Pu Dong Da Dao, Pu Dong Xin Qu, Shang Hai Shi, China, 200120",
+  "city": "Shang Hai Shi",
+  "country": "China",
+  "location": {
+    "latitude": 31.239471899999998,
+    "longitude": 121.5248297
+  },
+  "rating": 4.6,
+  "ratingCount": 1190,
+  "phone": "+86 21 5036 6666",
+  "summary": "Contemporary, high-rise business hotel with 4 restaurants & 3 bars, plus a spa & an indoor pool.",
+  "googleMaps": "https://maps.google.com/?cid=618160872651248385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJGWZyNSdxsjURAVNs3AkmlAg",
+  "otherMatches": [],
+  "photos": [
+    {
+      "file": "/hoteis/novotel-shanghai-atlantis/1.jpg",
+      "width": 4096,
+      "height": 2304,
+      "credit": "Green Tea",
+      "creditUri": "https://maps.google.com/maps/contrib/109731226643072433352"
+    },
+    {
+      "file": "/hoteis/novotel-shanghai-atlantis/2.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "김선명",
+      "creditUri": "https://maps.google.com/maps/contrib/109673313353307316572"
+    },
+    {
+      "file": "/hoteis/novotel-shanghai-atlantis/3.jpg",
+      "width": 3264,
+      "height": 2448,
+      "credit": "Samrita Kulkarni",
+      "creditUri": "https://maps.google.com/maps/contrib/101120352951912046459"
+    },
+    {
+      "file": "/hoteis/novotel-shanghai-atlantis/4.jpg",
+      "width": 4000,
+      "height": 3000,
+      "credit": "MARK S",
+      "creditUri": "https://maps.google.com/maps/contrib/115904143396383604155"
+    },
+    {
+      "file": "/hoteis/novotel-shanghai-atlantis/5.jpg",
+      "width": 4128,
+      "height": 3096,
+      "credit": "Ishu Bhardwaj",
+      "creditUri": "https://maps.google.com/maps/contrib/115848935210420714395"
+    }
+  ]
+}

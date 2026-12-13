@@ -1,0 +1,57 @@
+{
+  "query": "Pagoda Hotel Chongqing Jiefangbei Hongya Cave Chongqing",
+  "name": "Pagoda Hotel Chongqing Jiefangbei",
+  "address": "235-1 Min Sheng Lu, Yu Zhong Qu, Chong Qing Shi, China, 400000",
+  "city": "Chong Qing Shi",
+  "country": "China",
+  "location": {
+    "latitude": 29.557000000000002,
+    "longitude": 106.57124999999999
+  },
+  "rating": 4.6,
+  "ratingCount": 26,
+  "phone": "+86 23 8903 6888",
+  "googleMaps": "https://maps.google.com/?cid=13291864035788153289&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJV4faJoU0kzYRyWHxz-ovdrg",
+  "otherMatches": [
+    "Pagoda Hotel Chongqing Jiefangbei — 235-1 Min Sheng Lu, Yu Zhong Qu, Chong Qing Shi, China, 400000",
+    "Pagoda Hotel Chongqing International Land-sea — HG29+77G, Hualong Bridge, Street, Chongqing, China, 400015"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/pagoda-hotel-chongqing-jiefangbei/1.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "David Bianchi",
+      "creditUri": "https://maps.google.com/maps/contrib/108878454857321210089"
+    },
+    {
+      "file": "/hoteis/pagoda-hotel-chongqing-jiefangbei/2.jpg",
+      "width": 2252,
+      "height": 4000,
+      "credit": "Worldwide Honest Reviews",
+      "creditUri": "https://maps.google.com/maps/contrib/118113216413534536100"
+    },
+    {
+      "file": "/hoteis/pagoda-hotel-chongqing-jiefangbei/3.jpg",
+      "width": 4080,
+      "height": 3072,
+      "credit": "WARMEST WAR (WARMEST)",
+      "creditUri": "https://maps.google.com/maps/contrib/116435067263627888588"
+    },
+    {
+      "file": "/hoteis/pagoda-hotel-chongqing-jiefangbei/4.jpg",
+      "width": 3072,
+      "height": 4080,
+      "credit": "WARMEST WAR (WARMEST)",
+      "creditUri": "https://maps.google.com/maps/contrib/116435067263627888588"
+    },
+    {
+      "file": "/hoteis/pagoda-hotel-chongqing-jiefangbei/5.jpg",
+      "width": 3024,
+      "height": 4032,
+      "credit": "Ana T",
+      "creditUri": "https://maps.google.com/maps/contrib/108819876629614838514"
+    }
+  ]
+}
