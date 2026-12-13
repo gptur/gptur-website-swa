@@ -1,0 +1,66 @@
+{
+  "query": "Pickalbatros Palace Aqua Park Hurghada Hurghada",
+  "name": "Pickalbatros Palace Resort - Hurghada",
+  "address": "Villages Road، Hurghada 1, Red Sea Governorate 84511, Egito",
+  "city": "Hurghada 1",
+  "country": "Egito",
+  "location": {
+    "latitude": 27.1203449,
+    "longitude": 33.8250145
+  },
+  "rating": 4.6,
+  "ratingCount": 15412,
+  "website": "https://www.pickalbatros.com/palace-resort-hurghada",
+  "phone": "+20 65 3464168",
+  "summary": "Upmarket all-inclusive resort by the sea featuring an outdoor pool & a spa, plus 6 restaurants.",
+  "googleMaps": "https://maps.google.com/?cid=6584324634574938830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJQ-PXUamBUhQRzmKxsV44YFs",
+  "otherMatches": [
+    "Pickalbatros Aqua Park Resort - Hurghada — Villages Road, Hurghada 1, Red Sea Governorate 1962021, Egito",
+    "Pickalbatros Aqua Vista Resort - Hurghada — Villages Road, Hurghada 1, Red Sea Governorate 84511, Egito"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/pickalbatros-palace-resort-hurghada/1.jpg",
+      "width": 4800,
+      "height": 3200,
+      "credit": "Pickalbatros Palace Resort - Hurghada",
+      "creditUri": "https://maps.google.com/maps/contrib/104949723233901485020"
+    },
+    {
+      "file": "/hoteis/pickalbatros-palace-resort-hurghada/2.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "Pickalbatros Palace Resort - Hurghada",
+      "creditUri": "https://maps.google.com/maps/contrib/104949723233901485020"
+    },
+    {
+      "file": "/hoteis/pickalbatros-palace-resort-hurghada/3.jpg",
+      "width": 4800,
+      "height": 3600,
+      "credit": "Jarosław Cząstka",
+      "creditUri": "https://maps.google.com/maps/contrib/101893718111567680486"
+    },
+    {
+      "file": "/hoteis/pickalbatros-palace-resort-hurghada/4.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "A. K.",
+      "creditUri": "https://maps.google.com/maps/contrib/110773929491859020913"
+    },
+    {
+      "file": "/hoteis/pickalbatros-palace-resort-hurghada/5.jpg",
+      "width": 4800,
+      "height": 3154,
+      "credit": "Pickalbatros Palace Resort - Hurghada",
+      "creditUri": "https://maps.google.com/maps/contrib/104949723233901485020"
+    },
+    {
+      "file": "/hoteis/pickalbatros-palace-resort-hurghada/6.jpg",
+      "width": 4800,
+      "height": 3203,
+      "credit": "Pickalbatros Palace Resort - Hurghada",
+      "creditUri": "https://maps.google.com/maps/contrib/104949723233901485020"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "query": "Sunrise Serano Aqua Park Resort Hurghada",
+  "name": "SUNRISE Serano Aqua Park Resort",
+  "address": "Al hayaa, Hurghada 2, Red Sea Governorate 1982123, Egito",
+  "city": "Hurghada 2",
+  "country": "Egito",
+  "location": {
+    "latitude": 27.3052074,
+    "longitude": 33.7260754
+  },
+  "rating": 4.7,
+  "ratingCount": 512,
+  "website": "https://www.sunrise-resorts.com/serano-aqua-park-resort",
+  "phone": "+20 65 3502600",
+  "googleMaps": "https://maps.google.com/?cid=4886691102859009171&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "placeId": "ChIJ788GVsljUhQRkxz50KoD0UM",
+  "otherMatches": [
+    "SUNRISE Serano Club Resort — Al hayaa, Hurghada 2, Red Sea Governorate 1982123, Egito",
+    "Sunrise solara aqua park — KM 11 Ahia Road, North, Hurghada, Red Sea Governorate 1982123, Egito"
+  ],
+  "photos": [
+    {
+      "file": "/hoteis/sunrise-serano-aqua-park-resort/1.jpg",
+      "width": 1534,
+      "height": 1025,
+      "credit": "SUNRISE Serano Aqua Park Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/116665296029899245211"
+    },
+    {
+      "file": "/hoteis/sunrise-serano-aqua-park-resort/2.jpg",
+      "width": 4220,
+      "height": 2819,
+      "credit": "SUNRISE Serano Aqua Park Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/116665296029899245211"
+    },
+    {
+      "file": "/hoteis/sunrise-serano-aqua-park-resort/3.jpg",
+      "width": 3600,
+      "height": 4800,
+      "credit": "moataz alsayed",
+      "creditUri": "https://maps.google.com/maps/contrib/111498407626616700069"
+    },
+    {
+      "file": "/hoteis/sunrise-serano-aqua-park-resort/4.jpg",
+      "width": 1534,
+      "height": 1025,
+      "credit": "SUNRISE Serano Aqua Park Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/116665296029899245211"
+    },
+    {
+      "file": "/hoteis/sunrise-serano-aqua-park-resort/5.jpg",
+      "width": 1534,
+      "height": 1025,
+      "credit": "SUNRISE Serano Aqua Park Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/116665296029899245211"
+    },
+    {
+      "file": "/hoteis/sunrise-serano-aqua-park-resort/6.jpg",
+      "width": 1534,
+      "height": 1025,
+      "credit": "SUNRISE Serano Aqua Park Resort",
+      "creditUri": "https://maps.google.com/maps/contrib/116665296029899245211"
+    }
+  ]
+}
